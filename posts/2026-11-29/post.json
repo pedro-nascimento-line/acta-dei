@@ -1,0 +1,113 @@
+{
+  "tipo": "santo",
+  "titulo": "Advento: a espera que abre o ano litúrgico",
+  "subtitulo": "Saragoça, Espanha · ano 380",
+  "status": null,
+  "imagem": "imagem.jpg",
+  "imagem_wikipedia": "en:Advent",
+  "imagem_busca": [
+    "Advent wreath",
+    "Catedral del Salvador de Zaragoza",
+    "Basilique Saint-Martin de Tours"
+  ],
+  "cards": [
+    {
+      "kicker": "A ORIGEM",
+      "texto": "Não se sabe com certeza quando o Advento começou. A Catholic Encyclopedia, de 1907, não encontra provas de uma preparação para o Natal antes do fim do século IV. O documento mais antigo que ela cita é o sínodo de Saragoça, na Espanha, no ano 380.\n\nO quarto cânon desse sínodo mandava que, de 17 de dezembro até a Epifania, ninguém deixasse de ir à igreja. O nome do tempo vem do latim adventus, de ad-venio: vir, chegar."
+    },
+    {
+      "kicker": "A QUARESMA DE SÃO MARTINHO",
+      "texto": "A partir do século V, a preparação ganhou a forma de quarenta dias de penitência. O período começava na festa de São Martinho de Tours, em 11 de novembro, e passou a ser chamado de Jejum ou Quaresma de São Martinho.\n\nVários sínodos fixaram leis de jejum para esse tempo. Uns o faziam começar em 11 de novembro, outros em 15 de novembro ou no equinócio de outono. Outros sínodos proibiram a celebração de casamentos durante o período."
+    },
+    {
+      "kicker": "QUATRO DOMINGOS",
+      "texto": "Na liturgia romana, o Advento chegou a ter mais de quatro semanas: o Sacramentário Gelasiano registra cinco domingos. As homilias de São Gregório Magno, papa de 590 a 604, começam com um sermão para o segundo domingo do Advento.\n\nCom o tempo, o número caiu para quatro domingos. As fontes divergem sobre quem fez a redução: a Catholic Encyclopedia a atribui a São Gregório VII, papa de 1073 a 1085; outras fontes, a São Gregório Magno, no século VI."
+    }
+  ],
+  "decisao": "As Normas Universais sobre o Ano Litúrgico e o Calendário, ligadas ao calendário aprovado por Paulo VI na carta apostólica Mysterii Paschalis, de 14 de fevereiro de 1969, dão ao Advento dupla característica: prepara a solenidade do Natal e volta o espírito para a segunda vinda de Cristo no fim dos tempos. Começa nas Primeiras Vésperas do domingo que cai em 30 de novembro ou no mais próximo dessa data e termina antes das Primeiras Vésperas do Natal. São quatro domingos; de 17 a 24 de dezembro, os dias preparam mais diretamente o Natal. Em 2026, o Advento começa hoje, 29 de novembro.",
+  "fontes": [
+    "New Advent — Catholic Encyclopedia, Advent (F. Mershman), 1907",
+    "Catholic Culture — Normas Universais sobre o Ano Litúrgico e o Calendário, 1969",
+    "Opus Dei — O que é o Advento?, 2 dez 2023",
+    "Aleteia — Did St. Gregory the Great invent the season of Advent?, 29 nov 2022"
+  ],
+  "fontes_links": [
+    "https://www.newadvent.org/cathen/01165a.htm",
+    "https://www.catholicculture.org/culture/library/view.cfm?id=10842",
+    "https://opusdei.org/pt-pt/article/o-que-e-o-advento/",
+    "https://aleteia.org/2022/11/29/did-st-gregory-the-great-invent-the-season-of-advent/"
+  ],
+  "reel": [
+    {
+      "kicker": "29 DE NOVEMBRO",
+      "texto": "Para a Santa Igreja Católica, o ano não começa em janeiro. Começa hoje, no primeiro domingo do Advento.",
+      "imagem": "Advent wreath"
+    },
+    {
+      "texto": "O registro mais antigo vem de Saragoça, na Espanha, no ano 380. De dezessete de dezembro à Epifania, todos à igreja.",
+      "imagem": "Catedral del Salvador de Zaragoza"
+    },
+    {
+      "texto": "Depois vieram quarenta dias de jejum a partir da festa de São Martinho. Em Roma, o tempo ficou em quatro domingos.",
+      "imagem": "Basilique Saint-Martin de Tours"
+    },
+    {
+      "texto": "Em 1969, sob Paulo Sexto, as normas atuais: o Advento prepara o Natal e a segunda vinda de Cristo.",
+      "imagem": "Pope Paul VI"
+    }
+  ],
+  "imagens_reel": {
+    "artigos": [
+      "it:Avvento",
+      "en:Advent",
+      "es:Catedral del Salvador de Zaragoza",
+      "fr:Basilique Saint-Martin de Tours"
+    ],
+    "categorias": [
+      "Advent",
+      "Cathedral of the Savior of Zaragoza",
+      "Basilique Saint-Martin de Tours",
+      "Paulus VI"
+    ],
+    "termos": [
+      "Advent wreath",
+      "Catedral del Salvador Zaragoza",
+      "Basilique Saint-Martin Tours"
+    ],
+    "citacao": "Pope Paul VI"
+  },
+  "evangelho": {
+    "referencia": "Marcos 13,33-37",
+    "versiculo": "Cuidado! Ficai atentos, porque não sabeis quando chegará o momento.",
+    "celebracao": "1º Domingo do Advento · Ano B",
+    "leituras": "Is 63,16b-17.19b; 64,2b-7 · Sl 79(80) · 1Cor 1,3-9 · Mc 13,33-37",
+    "fato": "Jesus pede vigilância: o momento é desconhecido. O trecho fecha o discurso que Marcos situa no monte das Oliveiras, diante do Templo. Hoje começa um novo ano litúrgico, o ano B.\n\nPelas normas aprovadas no tempo de Paulo VI, em 1969, o Advento começa no domingo que cai em 30 de novembro ou no mais próximo dessa data. Tem dupla característica: prepara o Natal e volta o olhar para a segunda vinda de Cristo.",
+    "fato_fonte": "Catholic Culture — Normas Universais sobre o Ano Litúrgico e o Calendário, 1969 · Vatican News — Palavra do dia, 1º Domingo do Advento, ano B (3 dez 2023)"
+  },
+  "stories": {
+    "manha": {
+      "nome": "Todos os Santos da Ordem Franciscana",
+      "anos": "29 nov 1223 · REGRA APROVADA",
+      "padroeiro": "Frades Menores, Clarissas e Franciscanos Seculares · Hoje: 1º Domingo do Advento",
+      "linhas": [
+        "Em 29 de novembro de 1223, no Latrão, Honório III aprovou a Regra de São Francisco com a bula Solet annuere.",
+        "Por isso, nesta data, a família franciscana celebra todos os seus santos e beatos, inspirados em Francisco.",
+        "A Regra tem doze capítulos. O primeiro resume a vida dos frades: observar o santo Evangelho de Jesus Cristo."
+      ],
+      "imagem_wikipedia": "en:Franciscans",
+      "imagem": "santo.jpg",
+      "imagem_busca": [
+        "Regula bullata",
+        "Francis of Assisi"
+      ]
+    },
+    "tarde": {
+      "kicker": "UM DETALHE A MAIS",
+      "texto": "Pelas normas de 1969, os dias de 17 a 24 de dezembro preparam mais diretamente o Natal. A mesma data, 17 de dezembro, já aparece em Saragoça, em 380."
+    },
+    "noite": {
+      "citacao": "O Advento é um tempo de piedosa e alegre expectativa.",
+      "autor": "NORMAS DO ANO LITÚRGICO · PAULO VI, 1969"
+    }
+  }
+}
