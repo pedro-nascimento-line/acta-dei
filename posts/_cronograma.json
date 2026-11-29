@@ -1,17 +1,6 @@
 {
-  "gerado_em": "2026-11-28",
+  "gerado_em": "2026-11-29",
   "dias": [
-    {
-      "data": "2026-11-28",
-      "dia_semana": "sáb",
-      "tipo": "milagre",
-      "feed": "Kibeho, 1981: a única aparição aprovada na África",
-      "id_milagre": "kibeho",
-      "santo_story": "Beata Nhá Chica (Francisca de Paula de Jesus)",
-      "tambem_hoje": [
-        "Santa Catarina Labouré"
-      ]
-    },
     {
       "data": "2026-11-29",
       "dia_semana": "dom",
@@ -25,8 +14,8 @@
       "data": "2026-11-30",
       "dia_semana": "seg",
       "tipo": "milagre",
-      "feed": "Santa Catarina Labouré: 57 anos depois",
-      "id_milagre": "laboure_corpo",
+      "feed": "Beauraing, 1932–1933",
+      "id_milagre": "beauraing",
       "santo_story": "Santo André, apóstolo",
       "tambem_hoje": []
     },
@@ -43,8 +32,8 @@
       "data": "2026-12-02",
       "dia_semana": "qua",
       "tipo": "milagre",
-      "feed": "Beauraing, 1932–1933",
-      "id_milagre": "beauraing",
+      "feed": "São Francisco Xavier em Goa",
+      "id_milagre": "xavier_corpo",
       "santo_story": "Santa Bibiana",
       "tambem_hoje": []
     },
@@ -61,8 +50,8 @@
       "data": "2026-12-04",
       "dia_semana": "sex",
       "tipo": "milagre",
-      "feed": "São Francisco Xavier em Goa",
-      "id_milagre": "xavier_corpo",
+      "feed": "Buenos Aires, 1996: a hóstia analisada",
+      "id_milagre": "buenos_aires",
       "santo_story": "São João Damasceno",
       "tambem_hoje": []
     },
@@ -151,8 +140,8 @@
       "data": "2026-12-14",
       "dia_semana": "seg",
       "tipo": "milagre",
-      "feed": "Buenos Aires, 1996: a hóstia analisada",
-      "id_milagre": "buenos_aires",
+      "feed": "Carmen, de Valência: o milagre dos pais de Santa Teresinha",
+      "id_milagre": "martin_carmen",
       "santo_story": "São João da Cruz",
       "tambem_hoje": []
     },
@@ -169,8 +158,8 @@
       "data": "2026-12-16",
       "dia_semana": "qua",
       "tipo": "milagre",
-      "feed": "Carmen, de Valência: o milagre dos pais de Santa Teresinha",
-      "id_milagre": "martin_carmen",
+      "feed": "Benedicta McCarthy e a canonização de Edith Stein",
+      "id_milagre": "stein_mccarthy",
       "santo_story": "Santa Adelaide",
       "tambem_hoje": []
     },
@@ -187,8 +176,8 @@
       "data": "2026-12-18",
       "dia_semana": "sex",
       "tipo": "milagre",
-      "feed": "Benedicta McCarthy e a canonização de Edith Stein",
-      "id_milagre": "stein_mccarthy",
+      "feed": "Cláudia Cristiane: a hemorragia que parou",
+      "id_milagre": "dulce_claudia",
       "santo_story": "São Gaciano de Tours",
       "tambem_hoje": []
     },
@@ -223,8 +212,8 @@
       "data": "2026-12-22",
       "dia_semana": "ter",
       "tipo": "milagre",
-      "feed": "Cláudia Cristiane: a hemorragia que parou",
-      "id_milagre": "dulce_claudia",
+      "feed": "Marcilio Andrino: o milagre brasileiro de Madre Teresa",
+      "id_milagre": "madre_teresa_brasil",
       "santo_story": "Santa Francisca Xavier Cabrini (dia da morte)",
       "tambem_hoje": []
     },
@@ -241,8 +230,8 @@
       "data": "2026-12-24",
       "dia_semana": "qui",
       "tipo": "milagre",
-      "feed": "Marcilio Andrino: o milagre brasileiro de Madre Teresa",
-      "id_milagre": "madre_teresa_brasil",
+      "feed": "Lourdes, cura nº 70: Irmã Bernadette Moriau",
+      "id_milagre": "lourdes_70",
       "santo_story": "Santos Antepassados de Jesus",
       "tambem_hoje": []
     },
@@ -259,8 +248,8 @@
       "data": "2026-12-26",
       "dia_semana": "sáb",
       "tipo": "milagre",
-      "feed": "Lourdes, cura nº 70: Irmã Bernadette Moriau",
-      "id_milagre": "lourdes_70",
+      "feed": "Tixtla, 2006",
+      "id_milagre": "tixtla",
       "santo_story": "Santo Estêvão, primeiro mártir",
       "tambem_hoje": []
     },
@@ -271,6 +260,15 @@
       "feed": "São João, apóstolo e evangelista",
       "id_milagre": null,
       "santo_story": "São João, apóstolo e evangelista",
+      "tambem_hoje": []
+    },
+    {
+      "data": "2026-12-28",
+      "dia_semana": "seg",
+      "tipo": "milagre",
+      "feed": "Matteo Pio Colella e a canonização de Padre Pio",
+      "id_milagre": "padre_pio_colella",
+      "santo_story": "Santos Inocentes, mártires",
       "tambem_hoje": []
     }
   ]
