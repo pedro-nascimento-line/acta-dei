@@ -1,21 +1,12 @@
 {
-  "gerado_em": "2026-11-29",
+  "gerado_em": "2026-11-30",
   "dias": [
-    {
-      "data": "2026-11-29",
-      "dia_semana": "dom",
-      "tipo": "celebracao",
-      "feed": "Todos os Santos da Ordem Franciscana",
-      "id_milagre": null,
-      "santo_story": "Todos os Santos da Ordem Franciscana",
-      "tambem_hoje": []
-    },
     {
       "data": "2026-11-30",
       "dia_semana": "seg",
       "tipo": "milagre",
-      "feed": "Beauraing, 1932–1933",
-      "id_milagre": "beauraing",
+      "feed": "Buenos Aires, 1996: a hóstia analisada",
+      "id_milagre": "buenos_aires",
       "santo_story": "Santo André, apóstolo",
       "tambem_hoje": []
     },
@@ -50,8 +41,8 @@
       "data": "2026-12-04",
       "dia_semana": "sex",
       "tipo": "milagre",
-      "feed": "Buenos Aires, 1996: a hóstia analisada",
-      "id_milagre": "buenos_aires",
+      "feed": "Benedicta McCarthy e a canonização de Edith Stein",
+      "id_milagre": "stein_mccarthy",
       "santo_story": "São João Damasceno",
       "tambem_hoje": []
     },
@@ -140,8 +131,8 @@
       "data": "2026-12-14",
       "dia_semana": "seg",
       "tipo": "milagre",
-      "feed": "Carmen, de Valência: o milagre dos pais de Santa Teresinha",
-      "id_milagre": "martin_carmen",
+      "feed": "Cláudia Cristiane: a hemorragia que parou",
+      "id_milagre": "dulce_claudia",
       "santo_story": "São João da Cruz",
       "tambem_hoje": []
     },
@@ -158,8 +149,8 @@
       "data": "2026-12-16",
       "dia_semana": "qua",
       "tipo": "milagre",
-      "feed": "Benedicta McCarthy e a canonização de Edith Stein",
-      "id_milagre": "stein_mccarthy",
+      "feed": "Marcilio Andrino: o milagre brasileiro de Madre Teresa",
+      "id_milagre": "madre_teresa_brasil",
       "santo_story": "Santa Adelaide",
       "tambem_hoje": []
     },
@@ -176,8 +167,8 @@
       "data": "2026-12-18",
       "dia_semana": "sex",
       "tipo": "milagre",
-      "feed": "Cláudia Cristiane: a hemorragia que parou",
-      "id_milagre": "dulce_claudia",
+      "feed": "Matteo Pio Colella e a canonização de Padre Pio",
+      "id_milagre": "padre_pio_colella",
       "santo_story": "São Gaciano de Tours",
       "tambem_hoje": []
     },
@@ -212,8 +203,8 @@
       "data": "2026-12-22",
       "dia_semana": "ter",
       "tipo": "milagre",
-      "feed": "Marcilio Andrino: o milagre brasileiro de Madre Teresa",
-      "id_milagre": "madre_teresa_brasil",
+      "feed": "Lourdes, cura nº 70: Irmã Bernadette Moriau",
+      "id_milagre": "lourdes_70",
       "santo_story": "Santa Francisca Xavier Cabrini (dia da morte)",
       "tambem_hoje": []
     },
@@ -230,8 +221,8 @@
       "data": "2026-12-24",
       "dia_semana": "qui",
       "tipo": "milagre",
-      "feed": "Lourdes, cura nº 70: Irmã Bernadette Moriau",
-      "id_milagre": "lourdes_70",
+      "feed": "Tixtla, 2006",
+      "id_milagre": "tixtla",
       "santo_story": "Santos Antepassados de Jesus",
       "tambem_hoje": []
     },
@@ -248,8 +239,8 @@
       "data": "2026-12-26",
       "dia_semana": "sáb",
       "tipo": "milagre",
-      "feed": "Tixtla, 2006",
-      "id_milagre": "tixtla",
+      "feed": "Ronald Pytel: o coração que se refez",
+      "id_milagre": "faustina_pytel",
       "santo_story": "Santo Estêvão, primeiro mártir",
       "tambem_hoje": []
     },
@@ -266,9 +257,18 @@
       "data": "2026-12-28",
       "dia_semana": "seg",
       "tipo": "milagre",
-      "feed": "Matteo Pio Colella e a canonização de Padre Pio",
-      "id_milagre": "padre_pio_colella",
+      "feed": "Banneux, 1933: a Virgem dos Pobres",
+      "id_milagre": "banneux",
       "santo_story": "Santos Inocentes, mártires",
+      "tambem_hoje": []
+    },
+    {
+      "data": "2026-12-29",
+      "dia_semana": "ter",
+      "tipo": "santo",
+      "feed": "São Tomás Becket, bispo e mártir",
+      "id_milagre": null,
+      "santo_story": "São Tomás Becket, bispo e mártir",
       "tambem_hoje": []
     }
   ]
