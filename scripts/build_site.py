@@ -249,8 +249,15 @@ def main():
     urls.append(("/mapa/", hoje))
     (RAIZ / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                       + "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n")
-    (RAIZ / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /previa/\nSitemap: {SITE}/sitemap.xml\n")
+    (RAIZ / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /previa/\nDisallow: /assets/shorts/\nSitemap: {SITE}/sitemap.xml\n")
     print(f"site: {len(pubs)} páginas, {len(datas)} Evangelhos, {len(urls)} endereços no sitemap")
+    try:  # central dos Shorts (actadei.com.br/assets/shorts/)
+        import sys
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import build_shorts
+        build_shorts.main(pubs)
+    except Exception as erro:
+        print("shorts falhou:", erro)
 
 
 if __name__ == "__main__":
