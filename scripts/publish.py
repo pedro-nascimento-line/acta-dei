@@ -349,6 +349,10 @@ def main():
     a = ap.parse_args()
     if a.refresh_token:
         return refresh_token()
+    if (RAIZ / "PAUSADO").exists():
+        # Perfil desativado pelo Instagram em 01/12/2026: o projeto virou site (actadei.com.br). Nada é publicado
+        # enquanto o arquivo PAUSADO existir na raiz do repositório; apagar o arquivo religa a publicação.
+        print("publicação pausada (arquivo PAUSADO na raiz do repositório): nada a fazer"); return
     if not (TOKEN and USER and BASE):
         sys.exit("faltam IG_ACCESS_TOKEN, IG_USER_ID ou PAGES_BASE")
     apenas = False
