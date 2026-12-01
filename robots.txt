@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 Disallow: /previa/
+Disallow: /assets/shorts/
 Sitemap: https://actadei.com.br/sitemap.xml
