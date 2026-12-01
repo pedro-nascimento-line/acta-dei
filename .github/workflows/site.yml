@@ -1,0 +1,48 @@
+name: Gerar o site
+
+on:
+  push:
+    paths:
+      - "data/paginas/**"
+      - "data/evangelho/**"
+      - "scripts/build_site.py"
+      - "scripts/narrar_evangelho.py"
+      - "site/**"
+  schedule:
+    - cron: "10 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar dependências
+        run: pip install edge-tts
+      - name: Bíblia (Figueiredo) no lugar certo
+        run: |
+          mkdir -p data/biblia
+          if [ -f figueiredo_1828.txt ]; then git mv figueiredo_1828.txt data/biblia/figueiredo_1828.txt; fi
+          if [ ! -f data/biblia/evangelhos_figueiredo.json ]; then python scripts/biblia.py --gerar; fi
+      - name: Narração do Evangelho
+        run: python scripts/narrar_evangelho.py
+      - name: Gerar páginas
+        run: python scripts/build_site.py
+      - name: Commit do site
+        run: |
+          git config user.name "acta-dei-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A index.html milagres santos evangelho assets mapa sitemap.xml robots.txt data/biblia
+          git diff --cached --quiet || git commit -m "site: páginas e narração"
+          git pull --rebase || true
+          git push
