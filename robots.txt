@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /previa/
+Sitemap: https://actadei.com.br/sitemap.xml
