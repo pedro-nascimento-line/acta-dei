@@ -141,7 +141,7 @@ def pagina_ev(ev, todas, anterior, proximo):
     vers = " ".join(f'<span class="v">{n}</span>{e(t)}' for n, t in ev["versiculos"])
     mp3 = RAIZ / "evangelho" / f'{ev["data"]}.mp3'
     if mp3.exists():
-        player = (f'<div class="player"><div class="box"><div class="play">▶</div><div style="flex:1"><b>Ouvir o Evangelho narrado</b>'
+        player = (f'<div class="player"><div class="box"><button class="play" type="button" aria-label="Ouvir o Evangelho" style="border:0;cursor:pointer" onclick="var a=this.parentNode.querySelector(`audio`);a.paused?a.play():a.pause()">▶</button><div style="flex:1"><b>Ouvir o Evangelho narrado</b>'
                   f'<i>Narração completa dos versículos · voz sintética</i><audio controls preload="none" src="/evangelho/{ev["data"]}.mp3"></audio></div></div></div>')
     else:
         player = ""
