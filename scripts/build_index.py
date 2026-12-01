@@ -31,6 +31,9 @@ def main():
         build_mapa.main()
     except Exception as e:
         print(f"mapa falhou: {e}")
+    if (RAIZ / "data/paginas").exists():
+        # Desde 01/12/2026 o início do site é gerado por scripts/build_site.py (workflow site.yml).
+        print("build_index: mapa atualizado; o início agora vem de build_site.py"); return
     posts = []
     for pasta in sorted((RAIZ / "posts").glob("????-??-??"), reverse=True):
         pj = pasta / "post.json"
