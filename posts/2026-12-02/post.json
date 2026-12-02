@@ -1,1 +1,89 @@
-{"tipo": "milagre", "titulo": "O corpo de São Francisco Xavier em Goa", "subtitulo": "Velha Goa, Índia · desde 1554", "status": "reconhecido", "id_milagre": "xavier_corpo", "imagem": "imagem.jpg", "imagem_wikipedia": "en:Basilica of Bom Jesus", "imagem_busca": ["Tomb of Saint Francis Xavier Bom Jesus", "Francis Xavier relics Goa", "Basilica of Bom Jesus Goa"], "reel": [{"kicker": "GOA, ÍNDIA", "texto": "Morto em mil quinhentos e cinquenta e dois, São Francisco Xavier ainda é exposto aos fiéis, na Índia.", "imagem": "Tomb of Saint Francis Xavier"}, {"texto": "Morreu numa ilha diante da China. O caixão foi enchido de cal. Meses depois, o corpo foi achado inteiro.", "imagem": "Shangchuan Island"}, {"texto": "Chegou a Goa em mil quinhentos e cinquenta e quatro. Em mil seiscentos e catorze, o antebraço direito foi levado a Roma.", "imagem": "Basilica of Bom Jesus"}, {"texto": "A Santa Igreja Católica o canonizou em mil seiscentos e vinte e dois. A cada dez anos, o corpo é exposto em Goa.", "imagem": "Se Cathedral Goa"}], "imagens_reel": {"artigos": ["en:Basilica of Bom Jesus", "pt:Francisco Xavier", "en:Shangchuan Island", "en:Se Cathedral, Goa"], "categorias": ["Basilica of Bom Jesus", "Francis Xavier", "Se Cathedral, Goa"], "termos": ["Francis Xavier tomb Goa", "Bom Jesus Goa relics", "Francis Xavier exposition"], "citacao": "Francis Xavier"}, "stories": {"noite": {"citacao": "Senhor, eu vos amo, não porque me podeis dar o céu ou me condenar ao inferno.", "autor": "SÃO FRANCISCO XAVIER, ORAÇÃO QUE COSTUMAVA REZAR (SÉC. XVI)"}}, "coordenadas": [15.50083, 73.91167], "visitar": {"lugar": "Basílica do Bom Jesus", "cidade": "Velha Goa, Índia"}, "relato_completo": ["São Francisco Xavier, jesuíta nascido em 1506 no castelo de Xavier, em Navarra, chegou a Goa em maio de 1542 e pregou na Índia e no Japão. Em 1552 tentou entrar na China. Na ilha de Shangchuan, diante de Cantão, caiu doente e morreu na madrugada de 3 de dezembro de 1552.", "O corpo foi posto num caixão de madeira, à moda chinesa, coberto de cal, para apressar a decomposição. Em fevereiro de 1553, antes de o navio partir, a sepultura foi aberta e o corpo foi encontrado inteiro. Levado a Malaca, foi enterrado de novo e, em agosto, exumado ainda conservado.", "Em março de 1554 o corpo chegou a Goa, onde foi recebido pela cidade e exposto aos fiéis. Ao longo dos anos seguintes, partes foram retiradas como relíquias: em 1614, o antebraço direito foi separado e levado a Roma, onde está na igreja de Gesù.", "Francisco Xavier foi beatificado por Paulo V em 1619 e canonizado por Gregório XV em 12 de março de 1622, junto com Inácio de Loyola, Teresa de Ávila, Isidoro Lavrador e Filipe Neri. O corpo repousa numa urna de prata, sobre o mausoléu de mármore e bronze oferecido por Cosme III de Médici, grão-duque da Toscana, e instalado em 1698 na Basílica do Bom Jesus.", "A cada dez anos a Arquidiocese de Goa e Damão leva a urna em procissão à Sé Catedral para a exposição solene. A 18ª foi de 21 de novembro de 2024 a 5 de janeiro de 2025. A Santa Igreja Católica não declara a incorrupção, por si, um milagre: o corpo é venerado como relíquia de um santo canonizado."], "fontes": ["Vatican News — Santo do dia, 3 de dezembro: São Francisco Xavier", "Herald Goa — The Body That Would Not Decay", "Encyclopaedia of Portuguese Expansion — Tomb of Saint Francis Xavier", "Vatican News — 18ª exposição das relíquias de São Francisco Xavier, 2024", "Catholic Encyclopedia (New Advent) — St. Francis Xavier"], "fontes_links": ["https://www.vaticannews.va/pt/santo-do-dia/12/03/s--francisco-xavier--presbitero-jesuita--evangelizador-das-india.html", "https://www.heraldgoa.in/review/the-body-that-would-not-decay/415616", "https://eve.fcsh.unl.pt/index.php/en/arts/tomb-saint-francis-xavier", "https://www.vaticannews.va/en/church/news/2024-11/18th-exposition-of-st-francis-xavier-s-sacred-relics-goa-india.html", "https://www.newadvent.org/cathen/06233b.htm"], "videos": []}
+{
+  "tipo": "milagre",
+  "titulo": "O corpo de São Francisco Xavier em Goa",
+  "subtitulo": "Velha Goa, Índia · desde 1554",
+  "status": "reconhecido",
+  "id_milagre": "xavier_corpo",
+  "imagem": "imagem.jpg",
+  "imagem_wikipedia": "en:Basilica of Bom Jesus",
+  "imagem_busca": [
+    "Tomb of Saint Francis Xavier Bom Jesus",
+    "Francis Xavier relics Goa",
+    "Basilica of Bom Jesus Goa"
+  ],
+  "reel": [
+    {
+      "kicker": "GOA, ÍNDIA",
+      "texto": "Morto em mil quinhentos e cinquenta e dois, São Francisco Xavier ainda é exposto aos fiéis, na Índia.",
+      "imagem": "Tomb of Saint Francis Xavier"
+    },
+    {
+      "texto": "Morreu numa ilha diante da China. O caixão foi enchido de cal. Meses depois, o corpo foi achado inteiro.",
+      "imagem": "Shangchuan Island"
+    },
+    {
+      "texto": "Chegou a Goa em mil quinhentos e cinquenta e quatro. Em mil seiscentos e catorze, o antebraço direito foi levado a Roma.",
+      "imagem": "Basilica of Bom Jesus"
+    },
+    {
+      "texto": "A Santa Igreja Católica o canonizou em mil seiscentos e vinte e dois. A cada dez anos, o corpo é exposto em Goa.",
+      "imagem": "Se Cathedral Goa"
+    }
+  ],
+  "imagens_reel": {
+    "artigos": [
+      "en:Basilica of Bom Jesus",
+      "pt:Francisco Xavier",
+      "en:Shangchuan Island",
+      "en:Se Cathedral, Goa"
+    ],
+    "categorias": [
+      "Basilica of Bom Jesus",
+      "Francis Xavier",
+      "Se Cathedral, Goa"
+    ],
+    "termos": [
+      "Francis Xavier tomb Goa",
+      "Bom Jesus Goa relics",
+      "Francis Xavier exposition"
+    ],
+    "citacao": "Francis Xavier"
+  },
+  "stories": {
+    "noite": {
+      "citacao": "Senhor, eu vos amo, não porque me podeis dar o céu ou me condenar ao inferno.",
+      "autor": "SÃO FRANCISCO XAVIER, ORAÇÃO QUE COSTUMAVA REZAR (SÉC. XVI)"
+    }
+  },
+  "coordenadas": [
+    15.50083,
+    73.91167
+  ],
+  "visitar": {
+    "lugar": "Basílica do Bom Jesus",
+    "cidade": "Velha Goa, Índia"
+  },
+  "relato_completo": [
+    "São Francisco Xavier, jesuíta nascido em 1506 no castelo de Xavier, em Navarra, chegou a Goa em maio de 1542 e pregou na Índia e no Japão. Em 1552 tentou entrar na China. Na ilha de Shangchuan, diante de Cantão, caiu doente e morreu na madrugada de 3 de dezembro de 1552.",
+    "O corpo foi posto num caixão de madeira, à moda chinesa, coberto de cal, para apressar a decomposição. Em fevereiro de 1553, antes de o navio partir, a sepultura foi aberta e o corpo foi encontrado inteiro. Levado a Malaca, foi enterrado de novo e, em agosto, exumado ainda conservado.",
+    "Em março de 1554 o corpo chegou a Goa, onde foi recebido pela cidade e exposto aos fiéis. Ao longo dos anos seguintes, partes foram retiradas como relíquias: em 1614, o antebraço direito foi separado e levado a Roma, onde está na igreja de Gesù.",
+    "Francisco Xavier foi beatificado por Paulo V em 1619 e canonizado por Gregório XV em 12 de março de 1622, junto com Inácio de Loyola, Teresa de Ávila, Isidoro Lavrador e Filipe Neri. O corpo repousa numa urna de prata, sobre o mausoléu de mármore e bronze oferecido por Cosme III de Médici, grão-duque da Toscana, e instalado em 1698 na Basílica do Bom Jesus.",
+    "A cada dez anos a Arquidiocese de Goa e Damão leva a urna em procissão à Sé Catedral para a exposição solene. A 18ª foi de 21 de novembro de 2024 a 5 de janeiro de 2025. A Santa Igreja Católica não declara a incorrupção, por si, um milagre: o corpo é venerado como relíquia de um santo canonizado."
+  ],
+  "fontes": [
+    "Vatican News — Santo do dia, 3 de dezembro: São Francisco Xavier",
+    "Herald Goa — The Body That Would Not Decay",
+    "Encyclopaedia of Portuguese Expansion — Tomb of Saint Francis Xavier",
+    "Vatican News — 18ª exposição das relíquias de São Francisco Xavier, 2024",
+    "Catholic Encyclopedia (New Advent) — St. Francis Xavier"
+  ],
+  "fontes_links": [
+    "https://www.vaticannews.va/pt/santo-do-dia/12/03/s--francisco-xavier--presbitero-jesuita--evangelizador-das-india.html",
+    "https://www.heraldgoa.in/review/the-body-that-would-not-decay/415616",
+    "https://eve.fcsh.unl.pt/index.php/en/arts/tomb-saint-francis-xavier",
+    "https://www.vaticannews.va/en/church/news/2024-11/18th-exposition-of-st-francis-xavier-s-sacred-relics-goa-india.html",
+    "https://www.newadvent.org/cathen/06233b.htm"
+  ],
+  "videos": [],
+  "imagem_credito": "iMahesh · Wikimedia Commons · CC BY-SA 4.0"
+}

@@ -1,5 +1,5 @@
 {
- "gerada_em": "2026-12-01",
+ "gerada_em": "2026-12-02",
  "fila": [
   {
    "id": "buenos_aires",
@@ -32,10 +32,10 @@
    "data_sugerida": "09-05"
   },
   {
-   "id": "xavier_corpo",
+   "id": "bernadette_corpo",
    "tipo": "incorrupto",
-   "titulo": "São Francisco Xavier em Goa",
-   "data_sugerida": "12-03"
+   "titulo": "O corpo de Santa Bernadette",
+   "data_sugerida": "04-16"
   },
   {
    "id": "padre_pio_colella",
@@ -80,10 +80,10 @@
    "data_sugerida": "10-12"
   },
   {
-   "id": "bernadette_corpo",
+   "id": "zita_corpo",
    "tipo": "incorrupto",
-   "titulo": "O corpo de Santa Bernadette",
-   "data_sugerida": "04-16"
+   "titulo": "Santa Zita, 700 anos íntegra",
+   "data_sugerida": "04-27"
   },
   {
    "id": "dulce_mauricio",
@@ -128,10 +128,10 @@
    "data_sugerida": "01-20"
   },
   {
-   "id": "zita_corpo",
+   "id": "charbel_corpo",
    "tipo": "incorrupto",
-   "titulo": "Santa Zita, 700 anos íntegra",
-   "data_sugerida": "04-27"
+   "titulo": "São Charbel: o corpo que exsudava",
+   "data_sugerida": "07-24"
   },
   {
    "id": "madre_teresa_besra",
@@ -176,10 +176,10 @@
    "data_sugerida": "05-04"
   },
   {
-   "id": "charbel_corpo",
+   "id": "vianney_corpo",
    "tipo": "incorrupto",
-   "titulo": "São Charbel: o corpo que exsudava",
-   "data_sugerida": "07-24"
+   "titulo": "O Cura d'Ars incorrupto",
+   "data_sugerida": "08-04"
   },
   {
    "id": "jp1_candela",
@@ -212,16 +212,16 @@
    "data_sugerida": "05-13"
   },
   {
-   "id": "vianney_corpo",
-   "tipo": "incorrupto",
-   "titulo": "O Cura d'Ars incorrupto",
-   "data_sugerida": "08-04"
-  },
-  {
    "id": "knock",
    "tipo": "aparicao",
    "titulo": "Knock, 1879",
    "data_sugerida": "08-21"
+  },
+  {
+   "id": "la_salette",
+   "tipo": "aparicao",
+   "titulo": "Nossa Senhora de La Salette",
+   "data_sugerida": "09-19"
   },
   {
    "id": "teresa_avila_corpo",
@@ -230,10 +230,10 @@
    "data_sugerida": "10-15"
   },
   {
-   "id": "la_salette",
+   "id": "champion",
    "tipo": "aparicao",
-   "titulo": "Nossa Senhora de La Salette",
-   "data_sugerida": "09-19"
+   "titulo": "Our Lady of Good Help: a única aparição aprovada nos EUA",
+   "data_sugerida": "10-09"
   },
   {
    "id": "lourdes_65",

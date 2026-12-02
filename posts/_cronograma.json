@@ -1,21 +1,12 @@
 {
-  "gerado_em": "2026-12-01",
+  "gerado_em": "2026-12-02",
   "dias": [
-    {
-      "data": "2026-12-01",
-      "dia_semana": "ter",
-      "tipo": "santo",
-      "feed": "Santo Eloi; Beato Carlos de Foucauld (canonizado 2022)",
-      "id_milagre": null,
-      "santo_story": "Santo Eloi; Beato Carlos de Foucauld (canonizado 2022)",
-      "tambem_hoje": []
-    },
     {
       "data": "2026-12-02",
       "dia_semana": "qua",
       "tipo": "milagre",
-      "feed": "São Francisco Xavier em Goa",
-      "id_milagre": "xavier_corpo",
+      "feed": "Buenos Aires, 1996: a hóstia analisada",
+      "id_milagre": "buenos_aires",
       "santo_story": "Santa Bibiana",
       "tambem_hoje": []
     },
@@ -32,8 +23,8 @@
       "data": "2026-12-04",
       "dia_semana": "sex",
       "tipo": "milagre",
-      "feed": "Buenos Aires, 1996: a hóstia analisada",
-      "id_milagre": "buenos_aires",
+      "feed": "Benedicta McCarthy e a canonização de Edith Stein",
+      "id_milagre": "stein_mccarthy",
       "santo_story": "São João Damasceno",
       "tambem_hoje": []
     },
@@ -122,8 +113,8 @@
       "data": "2026-12-14",
       "dia_semana": "seg",
       "tipo": "milagre",
-      "feed": "Benedicta McCarthy e a canonização de Edith Stein",
-      "id_milagre": "stein_mccarthy",
+      "feed": "Cláudia Cristiane: a hemorragia que parou",
+      "id_milagre": "dulce_claudia",
       "santo_story": "São João da Cruz",
       "tambem_hoje": []
     },
@@ -140,8 +131,8 @@
       "data": "2026-12-16",
       "dia_semana": "qua",
       "tipo": "milagre",
-      "feed": "Cláudia Cristiane: a hemorragia que parou",
-      "id_milagre": "dulce_claudia",
+      "feed": "Marcilio Andrino: o milagre brasileiro de Madre Teresa",
+      "id_milagre": "madre_teresa_brasil",
       "santo_story": "Santa Adelaide",
       "tambem_hoje": []
     },
@@ -158,8 +149,8 @@
       "data": "2026-12-18",
       "dia_semana": "sex",
       "tipo": "milagre",
-      "feed": "Marcilio Andrino: o milagre brasileiro de Madre Teresa",
-      "id_milagre": "madre_teresa_brasil",
+      "feed": "O corpo de Santa Bernadette",
+      "id_milagre": "bernadette_corpo",
       "santo_story": "São Gaciano de Tours",
       "tambem_hoje": []
     },
@@ -269,6 +260,15 @@
       "feed": "Banneux, 1933: a Virgem dos Pobres",
       "id_milagre": "banneux",
       "santo_story": "Sagrada Família (quando não há domingo na oitava)",
+      "tambem_hoje": []
+    },
+    {
+      "data": "2026-12-31",
+      "dia_semana": "qui",
+      "tipo": "santo",
+      "feed": "São Silvestre I, papa",
+      "id_milagre": null,
+      "santo_story": "São Silvestre I, papa",
       "tambem_hoje": []
     }
   ]
