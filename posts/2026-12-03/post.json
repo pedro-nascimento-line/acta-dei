@@ -1,0 +1,57 @@
+{
+  "tipo": "santo",
+  "titulo": "São Francisco Xavier, o Apóstolo das Índias",
+  "subtitulo": "Shangchuan, China · 3 de dezembro de 1552",
+  "status": null,
+  "imagem": "imagem.jpg",
+  "imagem_wikipedia": "en:Francis Xavier",
+  "imagem_busca": [
+    "Saint Francis Xavier portrait",
+    "Francis Xavier Kobe City Museum",
+    "San Francisco Javier pintura"
+  ],
+  "reel": [
+    {
+      "kicker": "ÍNDIA, MOLUCAS, JAPÃO",
+      "texto": "Em dez anos, um padre navarro levou o Evangelho da Índia ao Japão e morreu diante da costa da China.",
+      "imagem": "Saint Francis Xavier Kobe City Museum"
+    },
+    {
+      "texto": "Nasceu no castelo de Xavier, em Navarra. Em Paris, conheceu Inácio de Loyola e esteve entre os primeiros jesuítas.",
+      "imagem": "Castillo de Javier"
+    },
+    {
+      "texto": "Batizou pescadores de pérolas na Índia, pregou nas Molucas e chegou ao Japão em mil quinhentos e quarenta e nove.",
+      "imagem": "The Miracles of St Francis Xavier Rubens"
+    },
+    {
+      "texto": "A Santa Igreja Católica o canonizou em mil seiscentos e vinte e dois. Hoje é o padroeiro das missões.",
+      "imagem": "Church of the Gesù Rome altar of Saint Francis Xavier"
+    }
+  ],
+  "imagens_reel": {
+    "artigos": [
+      "en:Francis Xavier",
+      "pt:Francisco Xavier",
+      "es:Castillo de Javier",
+      "en:Church of the Gesù"
+    ],
+    "categorias": [
+      "Francis Xavier",
+      "Castle of Javier",
+      "Paintings of Francis Xavier"
+    ],
+    "termos": [
+      "Saint Francis Xavier painting",
+      "Castillo de Javier Navarra",
+      "Francis Xavier baptizing"
+    ],
+    "citacao": "Francis Xavier"
+  },
+  "stories": {
+    "noite": {
+      "citacao": "É tão grande a multidão dos que se convertem que muitas vezes me doem os braços de tanto batizar.",
+      "autor": "SÃO FRANCISCO XAVIER, CARTA A SANTO INÁCIO DE LOYOLA, DA ÍNDIA (SÉC. XVI)"
+    }
+  }
+}
