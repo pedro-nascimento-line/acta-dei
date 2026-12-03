@@ -1,0 +1,46 @@
+[
+  {
+    "arquivo": "reel_img_01.jpg",
+    "title": "File:Castillo de Javier - Navarra.jpg",
+    "licenca": "CC BY-SA 4.0",
+    "autor": "AntonioJesusMarin",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ACastillo%20de%20Javier%20-%20Navarra.jpg",
+    "credito": "AntonioJesusMarin · Wikimedia Commons · CC BY-SA 4.0",
+    "origem": "commons",
+    "cena": 1,
+    "termo": "Castillo de Javier"
+  },
+  {
+    "arquivo": "reel_img_02.jpg",
+    "title": "File:Catedral Basílica de Salvador Sacristy Ceiling São Francisco Xavier-0719.jpg",
+    "licenca": "CC BY-SA 4.0",
+    "autor": "Paul R. Burley",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ACatedral%20Bas%C3%ADlica%20de%20Salvador%20Sacristy%20Ceiling%20S%C3%A3o%20Francisco%20Xavier-0719.jpg",
+    "credito": "Paul R. Burley · Wikimedia Commons · CC BY-SA 4.0",
+    "origem": "commons",
+    "cena": 2,
+    "termo": "The Miracles of St Francis Xavier Rubens"
+  },
+  {
+    "arquivo": "reel_img_03.jpg",
+    "title": "File:Altar Francis Xavier Gesu.jpg",
+    "licenca": "Public domain",
+    "autor": "Jastrow",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AAltar%20Francis%20Xavier%20Gesu.jpg",
+    "credito": "Jastrow · Wikimedia Commons · Public domain",
+    "origem": "commons",
+    "cena": 3,
+    "termo": "Church of the Gesù Rome altar of Saint Francis Xavier"
+  },
+  {
+    "arquivo": "reel_img_04.jpg",
+    "title": "File:Luzern Jesuitenkirche Painting Torriani Francis Xavier.jpg",
+    "licenca": "CC BY-SA 3.0",
+    "autor": "Luc.",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ALuzern%20Jesuitenkirche%20Painting%20Torriani%20Francis%20Xavier.jpg",
+    "credito": "Luc. · Wikimedia Commons · CC BY-SA 3.0",
+    "origem": "commons",
+    "cena": 4,
+    "termo": "Francis Xavier"
+  }
+]
