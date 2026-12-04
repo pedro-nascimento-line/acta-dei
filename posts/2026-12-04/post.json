@@ -1,0 +1,88 @@
+{
+  "tipo": "milagre",
+  "titulo": "Benedicta McCarthy, o milagre de Edith Stein",
+  "subtitulo": "Brockton, Estados Unidos · 1987",
+  "status": "reconhecido",
+  "id_milagre": "stein_mccarthy",
+  "imagem": "imagem.jpg",
+  "imagem_wikipedia": "en:Edith Stein",
+  "imagem_busca": [
+    "Edith Stein",
+    "Edith Stein portrait",
+    "Teresia Benedicta a Cruce"
+  ],
+  "reel": [
+    {
+      "kicker": "BOSTON, 1987",
+      "texto": "Uma menina de dois anos e meio engoliu uma dose maciça de paracetamol. O fígado parou. A família rezou a Edith Stein.",
+      "imagem": "Edith Stein"
+    },
+    {
+      "texto": "Edith Stein, filósofa judia, fez-se católica e carmelita. Morreu em Auschwitz em mil novecentos e quarenta e dois.",
+      "imagem": "Edith Stein"
+    },
+    {
+      "texto": "Em poucos dias, a menina saiu do coma e deixou o hospital. O médico dela depôs no processo da Santa Sé.",
+      "imagem": "Massachusetts General Hospital"
+    },
+    {
+      "texto": "A Santa Sé reconheceu a cura em mil novecentos e noventa e sete. Edith Stein foi canonizada no ano seguinte.",
+      "imagem": "Saint Peter's Square"
+    }
+  ],
+  "imagens_reel": {
+    "artigos": [
+      "en:Edith Stein",
+      "de:Edith Stein",
+      "en:Massachusetts General Hospital",
+      "en:Saint Peter's Square"
+    ],
+    "categorias": [
+      "Edith Stein"
+    ],
+    "termos": [
+      "Edith Stein",
+      "Teresia Benedicta vom Kreuz",
+      "Edith Stein Denkmal"
+    ],
+    "citacao": "Edith Stein"
+  },
+  "stories": {
+    "noite": {
+      "citacao": "Quem procura a verdade, consciente ou inconscientemente, procura a Deus.",
+      "autor": "EDITH STEIN · CITADA POR JOÃO PAULO II NA CANONIZAÇÃO, 1998"
+    }
+  },
+  "coordenadas": [
+    50.94293,
+    6.95038
+  ],
+  "visitar": {
+    "lugar": "Memorial de Edith Stein (Börsenplatz)",
+    "cidade": "Colônia, Alemanha"
+  },
+  "relato_completo": [
+    "Em 1987, Teresa Benedicta McCarthy tinha dois anos e meio e morava com a família em Brockton, Massachusetts, nos Estados Unidos. Os pais estavam fora de casa, e os filhos mais velhos cuidavam dos menores, quando a menina engoliu uma dose maciça de paracetamol.",
+    "Ela foi levada ao Massachusetts General Hospital, em Boston. O fígado e os rins entraram em falência, e os médicos chegaram a considerar um transplante de fígado. O gastroenterologista pediátrico Ronald Kleinman, que a tratou, disse depois que não esperava a recuperação.",
+    "O pai, Emmanuel Charles McCarthy, é padre católico de rito oriental (melquita); a mãe se chama Mary. A menina tinha recebido o nome de Edith Stein em religião, Teresa Benedita da Cruz. A família pediu a parentes e amigos que rezassem a ela pela criança. Em poucos dias a menina saiu do coma e deixou o hospital andando.",
+    "Edith Stein, nascida em 1891 numa família judia de Breslau, foi filósofa, aluna de Edmund Husserl. Batizada em 1922, entrou no Carmelo de Colônia em 1933. Presa pelos nazistas no Carmelo de Echt, nos Países Baixos, em 2 de agosto de 1942, foi levada a Auschwitz e morreu nas câmaras de gás, provavelmente em 9 de agosto. João Paulo II a beatificou em Colônia em 1º de maio de 1987.",
+    "A cura foi examinada pela Congregação para as Causas dos Santos; o doutor Kleinman depôs diante de representantes da Santa Sé. Em 1997 a Santa Sé reconheceu o caso como milagre atribuído à intercessão de Edith Stein, o que abriu caminho para a canonização, celebrada por João Paulo II na Praça de São Pedro em 11 de outubro de 1998."
+  ],
+  "fontes": [
+    "Santa Sé — Homilia de João Paulo II na canonização de Edith Stein, 11/10/1998",
+    "Santa Sé — Biografia de Teresa Benedita da Cruz (Edith Stein)",
+    "The Seattle Times / The Washington Post — Patron saint of the Holocaust, 31/5/1997",
+    "The Spokesman-Review / Associated Press — Miracle attributed to child's namesake, 20/4/1997",
+    "Religion News Service — reportagem de 1997 sobre o milagre",
+    "ACI Prensa — Testigos de la fe: Edith Stein"
+  ],
+  "fontes_links": [
+    "https://www.vatican.va/content/john-paul-ii/pt/homilies/1998/documents/hf_jp-ii_hom_11101998_stein.html",
+    "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_19981011_edith_stein_en.html",
+    "https://archive.seattletimes.com/archive/19970531/2541980/patron-saint-of-the-holocaust----a-prayer-to-edith-stein-is-answered-and-catholicism-has-a-jewish-saint",
+    "https://www.spokesman.com/stories/1997/apr/20/miracle-attributed-to-childs-namesake-vaticans",
+    "https://religionnews.com/?p=41213",
+    "https://www.aciprensa.com/testigosdefe/edith/edith3.htm"
+  ],
+  "videos": []
+}
