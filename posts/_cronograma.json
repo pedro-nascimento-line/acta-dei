@@ -1,15 +1,6 @@
 {
-  "gerado_em": "2026-12-03",
+  "gerado_em": "2026-12-04",
   "dias": [
-    {
-      "data": "2026-12-03",
-      "dia_semana": "qui",
-      "tipo": "santo",
-      "feed": "São Francisco Xavier",
-      "id_milagre": null,
-      "santo_story": "São Francisco Xavier",
-      "tambem_hoje": []
-    },
     {
       "data": "2026-12-04",
       "dia_semana": "sex",
@@ -104,8 +95,8 @@
       "data": "2026-12-14",
       "dia_semana": "seg",
       "tipo": "milagre",
-      "feed": "Benedicta McCarthy e a canonização de Edith Stein",
-      "id_milagre": "stein_mccarthy",
+      "feed": "Cláudia Cristiane: a hemorragia que parou",
+      "id_milagre": "dulce_claudia",
       "santo_story": "São João da Cruz",
       "tambem_hoje": []
     },
@@ -122,8 +113,8 @@
       "data": "2026-12-16",
       "dia_semana": "qua",
       "tipo": "milagre",
-      "feed": "Cláudia Cristiane: a hemorragia que parou",
-      "id_milagre": "dulce_claudia",
+      "feed": "Marcilio Andrino: o milagre brasileiro de Madre Teresa",
+      "id_milagre": "madre_teresa_brasil",
       "santo_story": "Santa Adelaide",
       "tambem_hoje": []
     },
@@ -140,8 +131,8 @@
       "data": "2026-12-18",
       "dia_semana": "sex",
       "tipo": "milagre",
-      "feed": "Marcilio Andrino: o milagre brasileiro de Madre Teresa",
-      "id_milagre": "madre_teresa_brasil",
+      "feed": "Mattheus, de Campo Grande: o milagre de Carlo Acutis",
+      "id_milagre": "acutis_mattheus",
       "santo_story": "São Gaciano de Tours",
       "tambem_hoje": []
     },
@@ -269,6 +260,15 @@
       "feed": "Santa Maria, Mãe de Deus",
       "id_milagre": null,
       "santo_story": "Santa Maria, Mãe de Deus",
+      "tambem_hoje": []
+    },
+    {
+      "data": "2027-01-02",
+      "dia_semana": "sáb",
+      "tipo": "milagre",
+      "feed": "Banneux, 1933: a Virgem dos Pobres",
+      "id_milagre": "banneux",
+      "santo_story": "São Basílio Magno e São Gregório Nazianzeno",
       "tambem_hoje": []
     }
   ]

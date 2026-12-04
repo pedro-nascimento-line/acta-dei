@@ -1,0 +1,46 @@
+[
+  {
+    "arquivo": "reel_img_01.jpg",
+    "title": "File:Bad Bergzabern Edith-Stein-Denkmal vor St Martin.jpg",
+    "licenca": "Public domain",
+    "autor": "Photo: Andreas Praefcke",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ABad%20Bergzabern%20Edith-Stein-Denkmal%20vor%20St%20Martin.jpg",
+    "credito": "Photo: Andreas Praefcke · Wikimedia Commons · Public domain",
+    "origem": "commons",
+    "cena": 1,
+    "termo": "Edith Stein"
+  },
+  {
+    "arquivo": "reel_img_02.jpg",
+    "title": "File:Massachusetts General Hospital, Bulfinch Building.jpg",
+    "licenca": "Public domain",
+    "autor": "Frank O. Branzetti, photographer.",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AMassachusetts%20General%20Hospital%2C%20Bulfinch%20Building.jpg",
+    "credito": "Frank O. Branzetti, photographer. · Wikimedia Commons · Public domain",
+    "origem": "commons",
+    "cena": 2,
+    "termo": "Massachusetts General Hospital"
+  },
+  {
+    "arquivo": "reel_img_03.jpg",
+    "title": "File:Massachusetts General Hospital main entrance.jpg",
+    "licenca": "CC BY 4.0",
+    "autor": "Kenneth C. Zirkel",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AMassachusetts%20General%20Hospital%20main%20entrance.jpg",
+    "credito": "Kenneth C. Zirkel · Wikimedia Commons · CC BY 4.0",
+    "origem": "commons",
+    "cena": 3,
+    "termo": "Saint Peter's Square"
+  },
+  {
+    "arquivo": "reel_img_04.jpg",
+    "title": "File:Edith stein.png",
+    "licenca": "CC BY-SA 3.0",
+    "autor": "Manuelredondoduenas",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AEdith%20stein.png",
+    "credito": "Manuelredondoduenas · Wikimedia Commons · CC BY-SA 3.0",
+    "origem": "commons",
+    "cena": 4,
+    "termo": "Edith Stein"
+  }
+]
