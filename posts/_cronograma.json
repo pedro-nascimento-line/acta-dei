@@ -1,15 +1,6 @@
 {
-  "gerado_em": "2026-12-04",
+  "gerado_em": "2026-12-05",
   "dias": [
-    {
-      "data": "2026-12-04",
-      "dia_semana": "sex",
-      "tipo": "milagre",
-      "feed": "Buenos Aires, 1996: a hóstia analisada",
-      "id_milagre": "buenos_aires",
-      "santo_story": "São João Damasceno",
-      "tambem_hoje": []
-    },
     {
       "data": "2026-12-05",
       "dia_semana": "sáb",
@@ -95,8 +86,8 @@
       "data": "2026-12-14",
       "dia_semana": "seg",
       "tipo": "milagre",
-      "feed": "Cláudia Cristiane: a hemorragia que parou",
-      "id_milagre": "dulce_claudia",
+      "feed": "Buenos Aires, 1996: a hóstia analisada",
+      "id_milagre": "buenos_aires",
       "santo_story": "São João da Cruz",
       "tambem_hoje": []
     },
@@ -113,8 +104,8 @@
       "data": "2026-12-16",
       "dia_semana": "qua",
       "tipo": "milagre",
-      "feed": "Marcilio Andrino: o milagre brasileiro de Madre Teresa",
-      "id_milagre": "madre_teresa_brasil",
+      "feed": "Cláudia Cristiane: a hemorragia que parou",
+      "id_milagre": "dulce_claudia",
       "santo_story": "Santa Adelaide",
       "tambem_hoje": []
     },
@@ -131,8 +122,8 @@
       "data": "2026-12-18",
       "dia_semana": "sex",
       "tipo": "milagre",
-      "feed": "Mattheus, de Campo Grande: o milagre de Carlo Acutis",
-      "id_milagre": "acutis_mattheus",
+      "feed": "Marcilio Andrino: o milagre brasileiro de Madre Teresa",
+      "id_milagre": "madre_teresa_brasil",
       "santo_story": "São Gaciano de Tours",
       "tambem_hoje": []
     },
@@ -167,8 +158,8 @@
       "data": "2026-12-22",
       "dia_semana": "ter",
       "tipo": "milagre",
-      "feed": "O corpo de Santa Bernadette",
-      "id_milagre": "bernadette_corpo",
+      "feed": "Mattheus, de Campo Grande: o milagre de Carlo Acutis",
+      "id_milagre": "acutis_mattheus",
       "santo_story": "Santa Francisca Xavier Cabrini (dia da morte)",
       "tambem_hoje": []
     },
@@ -185,8 +176,8 @@
       "data": "2026-12-24",
       "dia_semana": "qui",
       "tipo": "milagre",
-      "feed": "Matteo Pio Colella e a canonização de Padre Pio",
-      "id_milagre": "padre_pio_colella",
+      "feed": "O corpo de Santa Bernadette",
+      "id_milagre": "bernadette_corpo",
       "santo_story": "Santos Antepassados de Jesus",
       "tambem_hoje": []
     },
@@ -203,8 +194,8 @@
       "data": "2026-12-26",
       "dia_semana": "sáb",
       "tipo": "milagre",
-      "feed": "Lourdes, cura nº 70: Irmã Bernadette Moriau",
-      "id_milagre": "lourdes_70",
+      "feed": "Matteo Pio Colella e a canonização de Padre Pio",
+      "id_milagre": "padre_pio_colella",
       "santo_story": "Santo Estêvão, primeiro mártir",
       "tambem_hoje": []
     },
@@ -221,8 +212,8 @@
       "data": "2026-12-28",
       "dia_semana": "seg",
       "tipo": "milagre",
-      "feed": "Tixtla, 2006",
-      "id_milagre": "tixtla",
+      "feed": "Lourdes, cura nº 70: Irmã Bernadette Moriau",
+      "id_milagre": "lourdes_70",
       "santo_story": "Santos Inocentes, mártires",
       "tambem_hoje": []
     },
@@ -239,8 +230,8 @@
       "data": "2026-12-30",
       "dia_semana": "qua",
       "tipo": "milagre",
-      "feed": "Ronald Pytel: o coração que se refez",
-      "id_milagre": "faustina_pytel",
+      "feed": "Tixtla, 2006",
+      "id_milagre": "tixtla",
       "santo_story": "Sagrada Família (quando não há domingo na oitava)",
       "tambem_hoje": []
     },
@@ -266,9 +257,18 @@
       "data": "2027-01-02",
       "dia_semana": "sáb",
       "tipo": "milagre",
-      "feed": "Banneux, 1933: a Virgem dos Pobres",
-      "id_milagre": "banneux",
+      "feed": "Ronald Pytel: o coração que se refez",
+      "id_milagre": "faustina_pytel",
       "santo_story": "São Basílio Magno e São Gregório Nazianzeno",
+      "tambem_hoje": []
+    },
+    {
+      "data": "2027-01-03",
+      "dia_semana": "dom",
+      "tipo": "celebracao",
+      "feed": "Santíssimo Nome de Jesus",
+      "id_milagre": null,
+      "santo_story": "Santíssimo Nome de Jesus",
       "tambem_hoje": []
     }
   ]
