@@ -1,0 +1,56 @@
+{
+  "tipo": "santo",
+  "titulo": "São Sabas, o abade do deserto da Judeia",
+  "subtitulo": "Mar Saba, deserto da Judeia · 5 de dezembro de 532",
+  "status": null,
+  "imagem": "imagem.jpg",
+  "imagem_wikipedia": "en:Sabbas the Sanctified",
+  "imagem_busca": [
+    "Sabbas the Sanctified icon",
+    "Saint Sabbas the Sanctified",
+    "Saint Sava the Sanctified icon"
+  ],
+  "reel": [
+    {
+      "kicker": "VALE DO CEDRON, 483",
+      "texto": "Num desfiladeiro do deserto da Judeia, um monge fundou em quatrocentos e oitenta e três um mosteiro que existe até hoje.",
+      "imagem": "Mar Saba"
+    },
+    {
+      "texto": "Nasceu na Capadócia em quatrocentos e trinta e nove. Entrou num mosteiro aos oito anos e foi a Jerusalém aos dezoito.",
+      "imagem": "Sabbas the Sanctified"
+    },
+    {
+      "texto": "Discípulo de Santo Eutímio, viveu anos numa gruta. Reuniu cento e cinquenta monges e fundou mosteiros e hospedarias.",
+      "imagem": "Mar Saba monastery Kidron Valley"
+    },
+    {
+      "texto": "Morreu em quinhentos e trinta e dois. A Santa Igreja Católica o venera como santo no dia cinco de dezembro.",
+      "imagem": "Relics of Saint Sabbas Mar Saba"
+    }
+  ],
+  "imagens_reel": {
+    "artigos": [
+      "en:Sabbas the Sanctified",
+      "en:Mar Saba",
+      "pt:Mar Saba",
+      "en:Kidron Valley"
+    ],
+    "categorias": [
+      "Sabbas the Sanctified",
+      "Mar Saba"
+    ],
+    "termos": [
+      "Saint Sabbas icon",
+      "Mar Saba monastery",
+      "Saint Sabbas relics"
+    ],
+    "citacao": "Sabbas the Sanctified"
+  },
+  "stories": {
+    "noite": {
+      "citacao": "Meu filho, o imperador cumpre o seu dever, e nós devemos cumprir o nosso.",
+      "autor": "SÃO SABAS, SEGUNDO CIRILO DE CITÓPOLIS (SÉC. VI), EM BUTLER, VIDAS DOS SANTOS"
+    }
+  }
+}
