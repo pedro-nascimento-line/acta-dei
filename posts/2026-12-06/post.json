@@ -1,0 +1,57 @@
+{
+ "tipo": "santo",
+ "titulo": "São Nicolau, o bispo de Mira que repousa em Bari",
+ "subtitulo": "Mira, Lícia · Bari, Itália · 6 de dezembro",
+ "status": null,
+ "imagem": "imagem.jpg",
+ "imagem_wikipedia": "en:Saint Nicholas",
+ "imagem_busca": [
+  "Saint Nicholas icon",
+  "Nicholas of Myra icon",
+  "Saint Nicholas of Myra"
+ ],
+ "reel": [
+  {
+   "kicker": "BARI, 9 DE MAIO DE 1087",
+   "texto": "Em 1087, marinheiros de Bari levaram da Ásia Menor para a Itália o corpo de um bispo do século quarto.",
+   "imagem": "Basilica di San Nicola (Bari)"
+  },
+  {
+   "texto": "Nicolau nasceu em Pátara, na Lícia, atual Turquia. Foi bispo de Mira e preso na perseguição de Diocleciano.",
+   "imagem": "Saint Nicholas icon"
+  },
+  {
+   "texto": "A tradição conta que deu às escondidas o dote de três moças pobres. Daí vêm os presentes de São Nicolau.",
+   "imagem": "Saint Nicholas Providing Dowries"
+  },
+  {
+   "texto": "A Santa Igreja Católica faz memória dele em 6 de dezembro. Em Bari, o túmulo reúne católicos e ortodoxos.",
+   "imagem": "Crypt of the Basilica of Saint Nicholas, Bari"
+  }
+ ],
+ "imagens_reel": {
+  "artigos": [
+   "en:Saint Nicholas",
+   "it:Basilica di San Nicola",
+   "en:Translation of the relics of Saint Nicholas",
+   "en:Myra"
+  ],
+  "categorias": [
+   "Saint Nicholas",
+   "Basilica di San Nicola (Bari)",
+   "Crypt of the Basilica di San Nicola (Bari)"
+  ],
+  "termos": [
+   "Saint Nicholas icon",
+   "Basilica San Nicola Bari",
+   "Saint Nicholas dowry painting"
+  ],
+  "citacao": "Saint Nicholas"
+ },
+ "stories": {
+  "noite": {
+   "citacao": "Ele foi construtor de unidade durante a sua vida.",
+   "autor": "SÃO JOÃO PAULO II, DISCURSO NO IX CENTENÁRIO DA TRASLADAÇÃO A BARI, 1987"
+  }
+ }
+}
