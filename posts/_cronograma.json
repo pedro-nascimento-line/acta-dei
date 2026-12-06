@@ -1,15 +1,6 @@
 {
-  "gerado_em": "2026-12-05",
+  "gerado_em": "2026-12-06",
   "dias": [
-    {
-      "data": "2026-12-05",
-      "dia_semana": "sáb",
-      "tipo": "santo",
-      "feed": "São Sabas, abade",
-      "id_milagre": null,
-      "santo_story": "São Sabas, abade",
-      "tambem_hoje": []
-    },
     {
       "data": "2026-12-06",
       "dia_semana": "dom",
@@ -269,6 +260,15 @@
       "feed": "Santíssimo Nome de Jesus",
       "id_milagre": null,
       "santo_story": "Santíssimo Nome de Jesus",
+      "tambem_hoje": []
+    },
+    {
+      "data": "2027-01-04",
+      "dia_semana": "seg",
+      "tipo": "milagre",
+      "feed": "Banneux, 1933: a Virgem dos Pobres",
+      "id_milagre": "banneux",
+      "santo_story": "Santa Isabel Ana Seton",
       "tambem_hoje": []
     }
   ]
