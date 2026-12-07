@@ -1,15 +1,6 @@
 {
-  "gerado_em": "2026-12-06",
+  "gerado_em": "2026-12-07",
   "dias": [
-    {
-      "data": "2026-12-06",
-      "dia_semana": "dom",
-      "tipo": "celebracao",
-      "feed": "São Nicolau, bispo",
-      "id_milagre": null,
-      "santo_story": "São Nicolau, bispo",
-      "tambem_hoje": []
-    },
     {
       "data": "2026-12-07",
       "dia_semana": "seg",
@@ -269,6 +260,15 @@
       "feed": "Banneux, 1933: a Virgem dos Pobres",
       "id_milagre": "banneux",
       "santo_story": "Santa Isabel Ana Seton",
+      "tambem_hoje": []
+    },
+    {
+      "data": "2027-01-05",
+      "dia_semana": "ter",
+      "tipo": "santo",
+      "feed": "São João Neumann",
+      "id_milagre": null,
+      "santo_story": "São João Neumann",
       "tambem_hoje": []
     }
   ]
