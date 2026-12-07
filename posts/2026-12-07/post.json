@@ -1,0 +1,56 @@
+{
+  "tipo": "santo",
+  "titulo": "Santo Ambrósio, o governador que virou bispo",
+  "subtitulo": "Milão, Itália · 7 de dezembro de 374",
+  "status": null,
+  "imagem": "imagem.jpg",
+  "imagem_wikipedia": "en:Ambrose",
+  "imagem_busca": [
+    "Ambrose of Milan mosaic San Vittore in Ciel d'Oro",
+    "Saint Ambrose mosaic",
+    "Sant'Ambrogio mosaico"
+  ],
+  "reel": [
+    {
+      "kicker": "MILÃO, 7 DE DEZEMBRO DE 374",
+      "texto": "Em 374, o governador de Milão ainda não era batizado. Oito dias depois do batismo, foi ordenado bispo da cidade.",
+      "imagem": "Basilica di Sant'Ambrogio (Milan)"
+    },
+    {
+      "texto": "Ambrósio nasceu em Tréveris, por volta de 340. Estudou direito em Roma e governava a Ligúria e a Emília.",
+      "imagem": "Sacello di San Vittore in Ciel d'Oro"
+    },
+    {
+      "texto": "Como bispo, recusou entregar uma basílica aos arianos e, em 390, impôs penitência pública ao imperador Teodósio.",
+      "imagem": "Saint Ambrose barring Theodosius from Milan Cathedral"
+    },
+    {
+      "texto": "A Santa Igreja Católica o venera como doutor. Seu corpo repousa em Milão, na basílica que leva o seu nome.",
+      "imagem": "Crypt of Sant'Ambrogio (Milan)"
+    }
+  ],
+  "imagens_reel": {
+    "artigos": [
+      "en:Ambrose",
+      "it:Basilica di Sant'Ambrogio",
+      "en:Basilica of Sant'Ambrogio"
+    ],
+    "categorias": [
+      "Ambrose of Milan",
+      "Basilica di Sant'Ambrogio (Milan)",
+      "Sacello di San Vittore in Ciel d'Oro"
+    ],
+    "termos": [
+      "Saint Ambrose mosaic Ciel d'Oro",
+      "Basilica Sant'Ambrogio Milano",
+      "Ambrose Theodosius Van Dyck"
+    ],
+    "citacao": "Ambrose"
+  },
+  "stories": {
+    "noite": {
+      "citacao": "No silêncio das palavras, continuava a falar com o testemunho da vida.",
+      "autor": "BENTO XVI, AUDIÊNCIA GERAL SOBRE SANTO AMBRÓSIO, 24/10/2007"
+    }
+  }
+}
