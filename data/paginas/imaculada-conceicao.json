@@ -1,0 +1,116 @@
+{
+ "slug": "imaculada-conceicao",
+ "tipo": "celebracao",
+ "data": "2026-12-08",
+ "titulo": "Imaculada Conceição, o dogma de 8 de dezembro",
+ "selo": "Solenidade · 8 de dezembro",
+ "sub": "Roma · dogma definido por Pio IX em 8 de dezembro de 1854 · solenidade em 8 de dezembro",
+ "descricao": "O que é a Imaculada Conceição, por que se celebra em 8 de dezembro, a bula Ineffabilis Deus de 1854, Duns Escoto, Lourdes e a coluna de Roma.",
+ "resumo": "A Imaculada Conceição é o dogma segundo o qual Maria foi preservada do pecado original desde o primeiro instante da sua concepção. Pio IX o definiu na constituição Ineffabilis Deus, de 8 de dezembro de 1854, depois de consultar os bispos do mundo. A festa é muito mais antiga: Sisto IV a aprovou em 1476 e Clemente XI a estendeu a toda a Santa Igreja Católica em 1708. Em Lourdes, em 1858, Santa Bernadette ouviu a Senhora dizer: \"Eu sou a Imaculada Conceição\".",
+ "cartao": {
+  "meta": "Roma · 1854",
+  "texto": "Não é a concepção de Jesus: é a de Maria, preservada do pecado original, como Pio IX definiu em 8 de dezembro de 1854."
+ },
+ "capa": {
+  "img": "/posts/2026-12-08/imagem.jpg",
+  "credito": "A Imaculada Conceição, de Giovanni Battista Tiepolo · Wikimedia Commons · Domínio público",
+  "pos": "center 15%"
+ },
+ "secoes": [
+  {
+   "id": "o-que-e",
+   "titulo": "O que a solenidade celebra",
+   "html": "<p>Em 8 de dezembro, a Santa Igreja Católica celebra a solenidade da Imaculada Conceição da Bem-aventurada Virgem Maria. O dogma afirma que Maria foi preservada de toda mancha do pecado original desde o primeiro instante da sua concepção, por uma graça singular de Deus, em vista dos méritos de Jesus Cristo.</p><p>A festa não trata da concepção de Jesus. A Anunciação, lida no Evangelho do dia (Lucas 1,26-38), é celebrada em 25 de março. A Imaculada Conceição se refere à concepção da própria Maria, no ventre de sua mãe. Por isso a data fica nove meses antes da festa da Natividade de Maria, em 8 de setembro.</p><p>A definição solene foi feita pelo papa Pio IX na constituição apostólica <i>Ineffabilis Deus</i>, datada de 8 de dezembro de 1854. O texto declara a doutrina revelada por Deus, a ser crida firmemente por todos os fiéis.</p>"
+  },
+  {
+   "id": "festa",
+   "titulo": "Uma festa antes do dogma",
+   "html": "<p>A celebração é muito mais antiga que a definição de 1854. No Ocidente, a festa da Conceição de Maria já era celebrada no século XI. Os calendários mais antigos que a registram, segundo a <i>Catholic Encyclopedia</i>, vêm de mosteiros da Inglaterra.</p><p>Durante a Idade Média, a doutrina foi discutida pelos teólogos. Uns a defendiam; outros perguntavam como Maria poderia ter sido redimida por Cristo se nunca tivesse tido o pecado original. A festa, porém, continuou a se espalhar.</p><p>Em 1476, o papa Sisto IV aprovou a festa. Ao tratar do pecado original, em 1546, o Concílio de Trento declarou que não tinha a intenção de incluir Maria no decreto. Em 8 de dezembro de 1661, Alexandre VII publicou a constituição <i>Sollicitudo omnium Ecclesiarum</i>, que descrevia a crença na preservação de Maria. Em 1708, Clemente XI estendeu a festa a toda a Santa Igreja Católica.</p>"
+  },
+  {
+   "id": "escoto",
+   "titulo": "O argumento de Duns Escoto",
+   "html": "<p>O principal nome do debate medieval foi o franciscano João Duns Escoto, morto em 1308. A resposta dele à objeção dos teólogos ficou conhecida como a da <i>redenção preventiva</i>.</p><p>Para Escoto, Maria também foi redimida por Cristo, mas de modo mais perfeito: foi preservada do pecado antes de contraí-lo, e não libertada depois. A Imaculada Conceição seria, assim, a obra mais alta da redenção. Na audiência geral de 7 de julho de 2010, o papa Bento XVI resumiu o argumento e lembrou que Pio IX o retomou na definição de 1854.</p>"
+  },
+  {
+   "id": "pio-ix",
+   "titulo": "Pio IX consulta os bispos",
+   "html": "<p>Em 1849, Pio IX estava exilado em Gaeta, no litoral ao sul de Roma. Foi de lá que, em 2 de fevereiro daquele ano, enviou a encíclica <i>Ubi primum</i> aos bispos de todo o mundo.</p><p>Na carta, o papa pedia três coisas: orações públicas em cada diocese pela intenção, informações sobre a devoção do clero e do povo à Imaculada Conceição e o parecer de cada bispo sobre uma definição solene. Segundo a própria <i>Ineffabilis Deus</i>, uma comissão especial de cardeais, com teólogos escolhidos, estudou a questão.</p><p>A <i>Ineffabilis Deus</i> percorre essa história. Recorda as decisões de Sisto IV, de Alexandre VII e do Concílio de Trento, e cita a passagem do Gênesis sobre a inimizade entre a serpente e a mulher (Gn 3,15), lida na primeira leitura da solenidade.</p>"
+  },
+  {
+   "id": "lourdes",
+   "titulo": "Lourdes, 1858",
+   "html": "<p>Pouco mais de três anos depois da definição, em 1858, Bernadette Soubirous relatou 18 aparições numa gruta de Lourdes, no sul da França.</p><p>Em 25 de março de 1858, festa da Anunciação, durante a 16ª aparição, Bernadette perguntou o nome da Senhora. Ouviu a resposta no dialeto local: <i>Que soy era Immaculada Councepciou</i>, \"Eu sou a Imaculada Conceição\". Ela levou a frase ao pároco da cidade.</p><blockquote>Que soy era Immaculada Councepciou.<cite>Palavras relatadas por Santa Bernadette, Lourdes, 25 de março de 1858</cite></blockquote><p>Em 18 de janeiro de 1862, o bispo de Tarbes, Mons. Laurence, reconheceu oficialmente as aparições. As aparições de Lourdes são, portanto, reconhecidas pela Santa Igreja Católica, mas a definição do dogma é anterior e independente delas.</p>"
+  },
+  {
+   "id": "coluna",
+   "titulo": "A coluna da Praça de Espanha",
+   "html": "<p>Para lembrar a definição, Pio IX decidiu erguer um monumento em Roma. A coluna escolhida havia sido encontrada em 1777, no convento das beneditinas de Santa Maria in Campo Marzio, e ficou guardada por décadas perto do Palácio de Montecitório.</p><p>Em 18 de dezembro de 1856, os bombeiros de Roma levantaram a coluna na Praça Mignanelli, ao lado da Praça de Espanha. No alto foi colocada uma estátua de bronze da Virgem, com cerca de quatro metros, obra do escultor Giuseppe Obici. O monumento foi inaugurado em 1857.</p><p>Todo 8 de dezembro, os bombeiros de Roma sobem com uma escada até o alto da coluna e deixam uma coroa de flores na estátua da Virgem. À tarde, desde a década de 1950, o papa vai à praça para rezar diante da coluna. Em 1958, João XXIII depositou ali um cesto de rosas brancas, gesto continuado pelos sucessores.</p>"
+  },
+  {
+   "id": "imagens",
+   "titulo": "Como reconhecer nas imagens",
+   "html": "<p>A pintura religiosa fixou um modo de representar a Imaculada, visível nas obras de Murillo e de Tiepolo reproduzidas nesta página. Maria aparece jovem, sozinha, de pé sobre nuvens, sem o Menino nos braços. Veste túnica branca e manto azul, com as mãos unidas ao peito.</p><p>Sob os pés, nos dois quadros, há uma lua crescente. No de Tiepolo, há também uma serpente sob os pés de Maria, que remete às palavras do Gênesis lidas na liturgia do dia; acima da cabeça paira a pomba do Espírito Santo, e um anjo segura um ramo de lírios brancos.</p>"
+  }
+ ],
+ "decisao": "Pio IX definiu o dogma da Imaculada Conceição na constituição apostólica <i>Ineffabilis Deus</i>, datada de 8 de dezembro de 1854, depois de consultar os bispos pela encíclica <i>Ubi primum</i>, de 2 de fevereiro de 1849. A solenidade está no Calendário Romano Geral em 8 de dezembro, nove meses antes da Natividade de Maria.",
+ "decisao_extra": "<p>A festa havia sido aprovada por Sisto IV em 1476 e estendida a toda a Santa Igreja Católica por Clemente XI em 1708. As aparições de Lourdes, em que a Senhora se apresentou como \"a Imaculada Conceição\", foram reconhecidas pelo bispo de Tarbes em 18 de janeiro de 1862. Todos os anos, em 8 de dezembro, o papa reza diante da coluna da Imaculada, em Roma.</p>",
+ "linha": [
+  ["1308", "Morre João Duns Escoto, defensor da preservação de Maria do pecado original."],
+  ["1476", "O papa Sisto IV aprova a festa da Conceição de Maria."],
+  ["1546", "O Concílio de Trento declara que não inclui Maria no decreto sobre o pecado original."],
+  ["8/12/1661", "Alexandre VII publica a constituição Sollicitudo omnium Ecclesiarum."],
+  ["1708", "Clemente XI estende a festa a toda a Santa Igreja Católica."],
+  ["2/2/1849", "De Gaeta, Pio IX envia a encíclica Ubi primum e consulta os bispos."],
+  ["8/12/1854", "Pio IX define o dogma na constituição Ineffabilis Deus."],
+  ["18/12/1856", "Os bombeiros de Roma erguem a coluna na Praça Mignanelli."],
+  ["1857", "Inauguração do monumento à Imaculada em Roma."],
+  ["25/3/1858", "Em Lourdes, Bernadette ouve: \"Eu sou a Imaculada Conceição\"."],
+  ["18/1/1862", "O bispo de Tarbes reconhece as aparições de Lourdes."]
+ ],
+ "galeria": [
+  {
+   "img": "/posts/2026-12-08/reel_img_01.jpg",
+   "alt": "Pintura de Murillo: Maria de branco e manto azul sobre nuvens e uma lua crescente, cercada de anjos",
+   "credito": "Imaculada Conceição dos Veneráveis, de Bartolomé Esteban Murillo (1678, Museu do Prado) · Wikimedia Commons · Domínio público"
+  },
+  {
+   "img": "/posts/2026-12-08/reel_img_03.jpg",
+   "alt": "Relevo em mármore na base da coluna da Imaculada, em Roma, com a coroação de Maria",
+   "credito": "Relevo da coluna da Imaculada, Roma · СССР · Wikimedia Commons · CC BY-SA 2.5"
+  }
+ ],
+ "videos": [],
+ "visitar": {
+  "html": "<p><b>Coluna da Imaculada Conceição</b> (Colonna dell'Immacolata), Praça Mignanelli, ao lado da Praça de Espanha, em Roma, Itália, perto da estação Spagna do metrô. A coluna antiga sustenta a estátua de bronze da Virgem; na base há estátuas de profetas e relevos. Em 8 de dezembro, os bombeiros colocam a coroa de flores pela manhã e o papa reza diante do monumento à tarde. Confirme os horários antes da visita.</p>",
+  "lat": 41.90498,
+  "lon": 12.48294,
+  "maps": "Colonna+dell%27Immacolata+Piazza+Mignanelli+Roma"
+ },
+ "faq": [
+  ["A Imaculada Conceição é a concepção de Jesus?", "Não. O dogma trata da concepção da própria Maria, preservada do pecado original desde o primeiro instante. A concepção de Jesus é lembrada na Anunciação, em 25 de março."],
+  ["Quando foi proclamado o dogma da Imaculada Conceição?", "Em 8 de dezembro de 1854, pelo papa Pio IX, na constituição apostólica <i>Ineffabilis Deus</i>."],
+  ["Por que a festa é em 8 de dezembro?", "Porque fica nove meses antes da festa da Natividade de Maria, celebrada em 8 de setembro."],
+  ["O que Nossa Senhora disse em Lourdes sobre a Imaculada Conceição?", "Em 25 de março de 1858, na 16ª aparição, Bernadette ouviu: <i>Que soy era Immaculada Councepciou</i>, \"Eu sou a Imaculada Conceição\". O bispo de Tarbes reconheceu as aparições em 1862."],
+  ["Desde quando existe a festa?", "No Ocidente, desde pelo menos o século XI. Sisto IV a aprovou em 1476 e Clemente XI a estendeu a toda a Santa Igreja Católica em 1708."]
+ ],
+ "fontes": [
+  "Pio IX — <a href=\"https://www.vatican.va/content/pius-ix/it/documents/18541208-costituzione-apostolica-ineffabilis-deus.html\">Constituição apostólica Ineffabilis Deus, 8 de dezembro de 1854</a> (vatican.va).",
+  "EWTN — <a href=\"https://www.ewtn.com/catholicism/teachings/pius-ixs-ineffabilis-deus-defining-the-immaculate-conception-153\">Pius IX's Ineffabilis Deus</a> e <a href=\"https://www.ewtn.com/catholicism/library/on-the-immaculate-conception-3619\">encíclica Ubi primum, 2 de fevereiro de 1849</a>.",
+  "Vatican News — <a href=\"https://www.vaticannews.va/pt/feriados-liturgicos/imaculada-conceicao-da-bem-aventurada-virgem-maria.html\">Imaculada Conceição da Bem-aventurada Virgem Maria</a> e <a href=\"https://www.vaticannews.va/en/pope/news/2025-12/the-immaculate-conception-in-the-hearts-and-words-of-the-popes.print.html\">The Immaculate Conception in the hearts and words of the Popes</a> (8/12/2025).",
+  "Estado da Cidade do Vaticano — <a href=\"https://vaticanstate.va/en/state-and-government/general-informations/saint-of-the-day/3195-8-december-solemnity-of-the-immaculate-conception-of-the-blessed-virgin-mary.html\">8 de dezembro: Solenidade da Imaculada Conceição</a> e <a href=\"https://vaticanstate.va/en/state-and-government/general-informations/saint-of-the-day/1478-11-february-our-lady-of-lourdes.html\">11 de fevereiro: Nossa Senhora de Lourdes</a>.",
+  "Catholic Encyclopedia (New Advent) — <a href=\"https://www.newadvent.org/cathen/07674d.htm\">Immaculate Conception</a>.",
+  "Bento XVI — <a href=\"https://www.vatican.va/content/benedict-xvi/en/audiences/2010/documents/hf_ben-xvi_aud_20100707.html\">Audiência geral sobre João Duns Escoto, 7 de julho de 2010</a>.",
+  "Santuário de Lourdes — <a href=\"https://www.lourdes-france.org/en/25th-march-1858-the-lady-says-her-name/\">25 de março de 1858: a Senhora diz o seu nome</a> e <a href=\"https://www.lourdes-france.com/en/the-recognition-of-the-lourdes-apparitions/\">O reconhecimento das aparições</a>; Agência Fides — <a href=\"https://fides.org/en/news/9578-VATICAN_The_Month_of_Mary_Que_Soy_Era_Immaculada_Councepciou_the_18_Apparitions_of_the_Blessed_Virgin_Mary_at_Lourdes_in_1858_16\">Que soy era Immaculada Councepciou</a> (2007).",
+  "Turismo Roma — <a href=\"https://www.turismoroma.it/it/luoghi/colonna-dellimmacolata\">Colonna dell'Immacolata</a>; Avvenire — <a href=\"https://www.avvenire.it/attualita/nuova-luce-per-la-statua-dellimmacolata_38865\">Nuova luce per la statua dell'Immacolata</a> (2019); Fanpage — <a href=\"https://www.fanpage.it/roma/festa-dellimmacolata-a-roma-la-suggestiva-scalata-dei-vigili-del-fuoco-a-piazza-mignanelli/\">a subida dos bombeiros na Praça Mignanelli</a> (2024)."
+ ],
+ "ficha": [
+  ["Solenidade", "8 de dezembro"],
+  ["Dogma", "8/12/1854, Pio IX"],
+  ["Documento", "Constituição apostólica Ineffabilis Deus"],
+  ["Festa universal", "1708, Clemente XI"],
+  ["Lourdes", "25/3/1858, 16ª aparição"],
+  ["Monumento", "Coluna da Imaculada, Roma (1857)"]
+ ],
+ "relacionados": ["dedicacao-da-basilica-de-latrao", "santa-isabel-da-trindade", "santo-ambrosio"]
+}
