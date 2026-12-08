@@ -1,0 +1,88 @@
+{
+ "slug": "santarem",
+ "tipo": "milagre",
+ "data": "2026-11-10",
+ "id_milagre": "santarem",
+ "titulo": "O Milagre Eucarístico de Santarém",
+ "selo": "Culto aprovado pela Santa Igreja Católica",
+ "sub": "Santarém, Portugal · século XIII · relíquia na igreja do Santíssimo Milagre",
+ "descricao": "Uma hóstia levada para um feitiço sangrou em Santarém, Portugal, no século XIII. A relíquia está até hoje na igreja do Santíssimo Milagre.",
+ "resumo": "No século XIII, em Santarém, uma mulher tirou da igreja de Santo Estêvão uma hóstia consagrada para usá-la num feitiço. Segundo os relatos, a hóstia sangrou e, à noite, uma luz saiu da arca onde estava escondida. O pároco a levou de volta à igreja, onde a relíquia é venerada há mais de sete séculos. Investigações canônicas em 1340 e 1612 consideraram o caso autêntico, e quatro papas concederam indulgências ligadas ao culto.",
+ "cartao": {
+  "meta": "Santarém, Portugal · séc. XIII",
+  "texto": "Levada para um feitiço, a hóstia sangrou. Há mais de sete séculos está sobre o altar da igreja do Santíssimo Milagre."
+ },
+ "capa": {
+  "img": "/posts/2026-11-10/imagem.jpg",
+  "credito": "Trono eucarístico com a relíquia, igreja do Santíssimo Milagre, Santarém · Arquidiocese de Braga · Wikimedia Commons · CC BY 3.0",
+  "pos": "center 30%"
+ },
+ "secoes": [
+  {
+   "id": "aconteceu",
+   "titulo": "O que aconteceu",
+   "html": "<p>No século XIII, em Santarém, uma jovem mulher vivia infeliz com o marido. Segundo o relato tradicional, ela procurou uma feiticeira para recuperar o amor dele. O preço pedido foi uma hóstia consagrada.</p><p>A mulher foi à igreja de Santo Estêvão, recebeu a comunhão e, em vez de consumir a hóstia, retirou-a da boca e a escondeu num pano de linho. No caminho, o pano se manchou de sangue. Os relatos dizem que a hóstia sangrou por três dias.</p><p>Em casa, ela guardou a hóstia no fundo de uma arca do quarto. À noite, saiu da arca uma luz que iluminou o aposento. De manhã, o casal avisou o pároco. O sacerdote levou a hóstia em procissão de volta à igreja de Santo Estêvão.</p>"
+  },
+  {
+   "id": "contexto",
+   "titulo": "Contexto histórico",
+   "html": "<p>O episódio é medieval. As fontes concordam no dia, 16 de fevereiro, mas não no ano. O catálogo internacional dos milagres eucarísticos, organizado por São Carlo Acutis, registra 1226, a partir da cópia de um documento antigo. Outros relatos dão 1247, e há ainda documentos que indicam 1266. Por isso esta página usa apenas \"século XIII\".</p><p>O registro escrito mais antigo que se conhece foi feito por ordem do rei Afonso IV de Portugal, em 1346. Desde então, o culto da relíquia em Santarém não foi interrompido.</p>"
+  },
+  {
+   "id": "relicario",
+   "titulo": "O relicário de cera e a ampola de cristal",
+   "html": "<p>Depois de devolvida à igreja, a hóstia foi guardada num relicário de cera de abelha. Segundo os relatos, em 1340 o sacerdote abriu o tabernáculo e encontrou o recipiente de cera partido em pedaços. No lugar dele havia uma ampola de cristal, com a hóstia e o sangue ressecado.</p><p>A tradição local trata esse fato como um segundo prodígio. É nessa ampola de cristal que a relíquia é conservada até hoje, dentro de uma custódia.</p>"
+  },
+  {
+   "id": "investigacao",
+   "titulo": "As investigações",
+   "html": "<p>O caso foi examinado pela autoridade eclesiástica mais de uma vez. As duas investigações canônicas mais citadas são as de 1340 e de 1612. Nas duas ocasiões, o milagre foi considerado autêntico.</p><p>Ao longo dos séculos, vários papas concederam indulgências e privilégios ligados ao culto da relíquia: Pio IV, São Pio V, Pio VI e Gregório XIV.</p>"
+  },
+  {
+   "id": "hoje",
+   "titulo": "A relíquia hoje",
+   "html": "<p>A antiga igreja de Santo Estêvão passou a ser chamada igreja do Santíssimo Milagre. O templo atual foi reconstruído no século XVI, sobre a igreja medieval. A relíquia fica sobre o altar-mor, num trono eucarístico do século XVIII.</p><p>A casa do casal, a poucas ruas dali, foi transformada em capela em 1684. Todos os anos, no segundo domingo de abril, a relíquia sai em procissão da casa até a igreja do Santíssimo Milagre.</p><p>Entre os peregrinos que passaram pelo santuário está São Francisco Xavier, que foi venerar a hóstia antes de partir em missão para a Índia.</p>"
+  }
+ ],
+ "decisao": "A Santa Igreja Católica mantém o culto público da relíquia de Santarém desde a Idade Média. As investigações canônicas de 1340 e de 1612 consideraram o milagre autêntico, e os papas Pio IV, São Pio V, Pio VI e Gregório XIV concederam indulgências e privilégios ligados ao seu culto.",
+ "decisao_extra": "<p>O caso integra o catálogo internacional dos milagres eucarísticos organizado por São Carlo Acutis. Antes de partir para a Índia, São Francisco Xavier esteve no santuário para venerar a relíquia.</p>",
+ "linha": [
+  ["Séc. XIII", "A hóstia levada da igreja de Santo Estêvão sangra; o pároco a devolve à igreja. As fontes divergem sobre o ano (1226, 1247 ou 1266)."],
+  ["1340", "O relicário de cera aparece partido; a hóstia está numa ampola de cristal. Investigação canônica considera o milagre autêntico."],
+  ["1346", "O rei Afonso IV manda registrar o caso por escrito."],
+  ["Séc. XVI", "A igreja de Santo Estêvão é reconstruída."],
+  ["1612", "Nova investigação canônica considera o milagre autêntico."],
+  ["1684", "A casa do casal é transformada em capela."],
+  ["Séc. XVIII", "A relíquia passa a ficar num trono eucarístico sobre o altar-mor."]
+ ],
+ "galeria": [],
+ "videos": [],
+ "visitar": {
+  "html": "<p><b>Igreja do Santíssimo Milagre</b> (antiga igreja de Santo Estêvão), no centro histórico de Santarém, Portugal. A relíquia está sobre o altar-mor, num trono eucarístico. A capela do Milagre, na antiga casa do casal, fica a poucas ruas. No segundo domingo de abril há a procissão anual entre a capela e a igreja. Confirme os horários antes da visita.</p>",
+  "lat": 39.23336,
+  "lon": -8.68195,
+  "maps": "Igreja+do+Santissimo+Milagre+Santarem"
+ },
+ "faq": [
+  ["Onde está a hóstia do milagre de Santarém?", "Na igreja do Santíssimo Milagre, antiga igreja de Santo Estêvão, em Santarém, Portugal. Fica numa ampola de cristal, sobre o altar-mor, num trono eucarístico do século XVIII."],
+  ["Em que ano aconteceu o milagre de Santarém?", "No século XIII. As fontes divergem sobre o ano exato: 1226, 1247 e 1266 aparecem em diferentes relatos. O registro mais antigo conhecido é de 1346, feito por ordem do rei Afonso IV."],
+  ["O milagre de Santarém é reconhecido pela Santa Igreja Católica?", "O culto é público e contínuo há mais de sete séculos. Investigações canônicas em 1340 e 1612 consideraram o milagre autêntico, e quatro papas concederam indulgências ligadas a ele."],
+  ["Quando é a procissão do Santíssimo Milagre?", "Todos os anos, no segundo domingo de abril, a relíquia é levada em procissão da capela do Milagre, a antiga casa do casal, até a igreja."]
+ ],
+ "fontes": [
+  "Catálogo dos Milagres Eucarísticos (São Carlo Acutis) — <a href=\"https://www.miracolieucaristici.org/pr/download/santarem.pdf\">Milagre Eucarístico de Santarém, Portugal</a> (PDF).",
+  "Aleteia — <a href=\"https://www.aleteia.org/2019/06/20/this-eucharistic-host-still-contains-fresh-blood-over-770-years-later/\">This Eucharistic host still contains fresh blood over 770 years later</a> (2019, atualizado em 2025).",
+  "Servants of the Pierced Hearts — <a href=\"https://piercedhearts.org/treasures/eucharistic_miracles/santarem.htm\">Eucharistic Miracle of Santarém</a>.",
+  "Sacred Destinations — <a href=\"https://www.sacred-destinations.com/portugal/santarem-eucharistic-miracle\">Santarem Eucharistic Miracle</a>.",
+  "Visit Portugal (Turismo de Portugal) — <a href=\"https://www.visitportugal.com/en/NR/exeres/A052796C-4720-4CC3-9147-99F9AE53D24C\">Igreja de Santo Estêvão ou do Santíssimo Milagre</a>.",
+  "Catholic Mom — <a href=\"https://catholicmom.com/articles/the-eucharistic-miracle-of-santarem\">The Eucharistic Miracle of Santarém</a> (2022)."
+ ],
+ "ficha": [
+  ["Quando", "Século XIII (1226, 1247 ou 1266, conforme a fonte)"],
+  ["Onde", "Santarém, Portugal"],
+  ["Status", "Culto aprovado; investigações de 1340 e 1612"],
+  ["Relíquia", "Hóstia em ampola de cristal, sobre o altar-mor"],
+  ["Procissão", "Segundo domingo de abril"]
+ ],
+ "relacionados": ["lanciano", "siena", "bolsena"]
+}
