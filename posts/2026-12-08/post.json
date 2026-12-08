@@ -1,0 +1,57 @@
+{
+  "tipo": "celebracao",
+  "titulo": "Imaculada Conceição, o dogma de 1854",
+  "subtitulo": "Roma, Itália · 8 de dezembro de 1854",
+  "status": null,
+  "imagem": "imagem.jpg",
+  "imagem_wikipedia": "en:Immaculate Conception",
+  "imagem_busca": [
+    "Immaculate Conception Murillo",
+    "Inmaculada Concepción de los Venerables",
+    "Column of the Immaculate Conception Rome"
+  ],
+  "reel": [
+    {
+      "kicker": "ROMA, 8 DE DEZEMBRO DE 1854",
+      "texto": "Em 8 de dezembro de 1854, Pio IX definiu que Maria foi preservada do pecado original desde a sua concepção.",
+      "imagem": "Sala dell'Immacolata (Vatican)"
+    },
+    {
+      "texto": "A festa já era antiga. Sisto IV a aprovou em 1476, e Clemente XI a estendeu a toda a Santa Igreja Católica em 1708.",
+      "imagem": "Immaculate Conception of Soult"
+    },
+    {
+      "texto": "Antes de decidir, Pio IX consultou por carta os bispos do mundo, em 1849, e ouviu cardeais e teólogos.",
+      "imagem": "Pope Pius IX"
+    },
+    {
+      "texto": "A Santa Igreja Católica celebra o dogma em 8 de dezembro. Em Roma, uma coluna de 1857 lembra a definição.",
+      "imagem": "Column of the Immaculate Conception (Rome)"
+    }
+  ],
+  "imagens_reel": {
+    "artigos": [
+      "en:Immaculate Conception",
+      "en:Ineffabilis Deus",
+      "it:Colonna dell'Immacolata",
+      "en:Column of the Immaculate Conception, Rome"
+    ],
+    "categorias": [
+      "Column of the Immaculate Conception (Rome)",
+      "Immaculate Conception by Bartolomé Esteban Murillo",
+      "Sala dell'Immacolata"
+    ],
+    "termos": [
+      "Immaculate Conception Murillo",
+      "Colonna dell'Immacolata Roma",
+      "Pius IX Immaculate Conception Podesti"
+    ],
+    "citacao": "Immaculate Conception"
+  },
+  "stories": {
+    "noite": {
+      "citacao": "Que soy era Immaculada Councepciou. (Eu sou a Imaculada Conceição.)",
+      "autor": "LOURDES, 16ª APARIÇÃO A SANTA BERNADETTE, 25/3/1858"
+    }
+  }
+}
