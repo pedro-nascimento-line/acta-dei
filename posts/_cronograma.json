@@ -1,15 +1,6 @@
 {
-  "gerado_em": "2026-12-07",
+  "gerado_em": "2026-12-08",
   "dias": [
-    {
-      "data": "2026-12-07",
-      "dia_semana": "seg",
-      "tipo": "santo",
-      "feed": "Santo Ambrósio",
-      "id_milagre": null,
-      "santo_story": "Santo Ambrósio",
-      "tambem_hoje": []
-    },
     {
       "data": "2026-12-08",
       "dia_semana": "ter",
@@ -269,6 +260,15 @@
       "feed": "São João Neumann",
       "id_milagre": null,
       "santo_story": "São João Neumann",
+      "tambem_hoje": []
+    },
+    {
+      "data": "2027-01-06",
+      "dia_semana": "qua",
+      "tipo": "celebracao",
+      "feed": "Epifania do Senhor",
+      "id_milagre": null,
+      "santo_story": "Epifania do Senhor",
       "tambem_hoje": []
     }
   ]
