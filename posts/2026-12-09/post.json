@@ -18,7 +18,7 @@
     },
     {
       "texto": "Juan Diego nasceu em 1474 e foi batizado já adulto, por franciscanos. Seu nome nativo quer dizer águia que fala.",
-      "imagem": "Juan Diego Cuauhtlatoatzin"
+      "imagem": "Altarpiece of the Virgin of Guadalupe with Fray Juan de Zumárraga and Juan Diego"
     },
     {
       "texto": "Levou ao bispo Juan de Zumárraga o pedido de uma capela. Depois, viveu 17 anos ao lado dela, até morrer, em 1548.",
@@ -46,7 +46,10 @@
       "Cerro del Tepeyac",
       "Antigua Basílica de Guadalupe"
     ],
-    "citacao": "Juan Diego"
+    "citacao": "Juan Diego",
+    "arquivos": [
+      "File:Miguel Cabrera - Altarpiece of the Virgin of Guadalupe with Saint John the Baptist, Fray Juan de Zumárraga and Juan Diego - Google Art Project.jpg"
+    ]
   },
   "stories": {
     "noite": {
@@ -54,5 +57,5 @@
       "autor": "SÃO JOÃO PAULO II, HOMILIA DA CANONIZAÇÃO, 31/7/2002"
     }
   },
-  "imagem_credito": "prayitno · Wikimedia Commons · CC BY 2.0"
+  "imagem_commons": "File:MIguel Cabrera - Fiel retrato do venerável Juan Diego.jpg"
 }
