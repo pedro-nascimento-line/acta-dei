@@ -5,20 +5,54 @@
   "status": null,
   "imagem": "imagem.jpg",
   "imagem_wikipedia": "en:Juan Diego",
-  "imagem_busca": ["San Juan Diego Cuauhtlatoatzin pintura", "Juan Diego tilma roses painting", "Saint Juan Diego Guadalupe"],
+  "imagem_busca": [
+    "San Juan Diego Cuauhtlatoatzin pintura",
+    "Juan Diego tilma roses painting",
+    "Saint Juan Diego Guadalupe"
+  ],
   "reel": [
-    {"kicker": "TEPEYAC, 9 DE DEZEMBRO DE 1531", "texto": "Em 9 de dezembro de 1531, a caminho da Missa, um índio de 57 anos parou no monte Tepeyac, no México.", "imagem": "Cerro del Tepeyac"},
-    {"texto": "Juan Diego nasceu em 1474 e foi batizado já adulto, por franciscanos. Seu nome nativo quer dizer águia que fala.", "imagem": "Juan Diego Cuauhtlatoatzin"},
-    {"texto": "Levou ao bispo Juan de Zumárraga o pedido de uma capela. Depois, viveu 17 anos ao lado dela, até morrer, em 1548.", "imagem": "Antigua Basílica de Guadalupe"},
-    {"texto": "São João Paulo II o beatificou em 1990 e o canonizou em 2002. É o primeiro santo indígena das Américas.", "imagem": "Basilica of Our Lady of Guadalupe"}
+    {
+      "kicker": "TEPEYAC, 9 DE DEZEMBRO DE 1531",
+      "texto": "Em 9 de dezembro de 1531, a caminho da Missa, um índio de 57 anos parou no monte Tepeyac, no México.",
+      "imagem": "Cerro del Tepeyac"
+    },
+    {
+      "texto": "Juan Diego nasceu em 1474 e foi batizado já adulto, por franciscanos. Seu nome nativo quer dizer águia que fala.",
+      "imagem": "Juan Diego Cuauhtlatoatzin"
+    },
+    {
+      "texto": "Levou ao bispo Juan de Zumárraga o pedido de uma capela. Depois, viveu 17 anos ao lado dela, até morrer, em 1548.",
+      "imagem": "Antigua Basílica de Guadalupe"
+    },
+    {
+      "texto": "São João Paulo II o beatificou em 1990 e o canonizou em 2002. É o primeiro santo indígena das Américas.",
+      "imagem": "Basilica of Our Lady of Guadalupe"
+    }
   ],
   "imagens_reel": {
-    "artigos": ["en:Juan Diego", "es:Juan Diego Cuauhtlatoatzin", "en:Tepeyac", "en:Basilica of Our Lady of Guadalupe"],
-    "categorias": ["Juan Diego Cuauhtlatoatzin", "Cerro del Tepeyac", "Antigua Basílica de Guadalupe"],
-    "termos": ["San Juan Diego pintura", "Cerro del Tepeyac", "Antigua Basílica de Guadalupe"],
+    "artigos": [
+      "en:Juan Diego",
+      "es:Juan Diego Cuauhtlatoatzin",
+      "en:Tepeyac",
+      "en:Basilica of Our Lady of Guadalupe"
+    ],
+    "categorias": [
+      "Juan Diego Cuauhtlatoatzin",
+      "Cerro del Tepeyac",
+      "Antigua Basílica de Guadalupe"
+    ],
+    "termos": [
+      "San Juan Diego pintura",
+      "Cerro del Tepeyac",
+      "Antigua Basílica de Guadalupe"
+    ],
     "citacao": "Juan Diego"
   },
   "stories": {
-    "noite": {"citacao": "Ditoso Juan Diego, índio bondoso e cristão, em quem o povo simples sempre viu um homem santo!", "autor": "SÃO JOÃO PAULO II, HOMILIA DA CANONIZAÇÃO, 31/7/2002"}
-  }
+    "noite": {
+      "citacao": "Ditoso Juan Diego, índio bondoso e cristão, em quem o povo simples sempre viu um homem santo!",
+      "autor": "SÃO JOÃO PAULO II, HOMILIA DA CANONIZAÇÃO, 31/7/2002"
+    }
+  },
+  "imagem_credito": "prayitno · Wikimedia Commons · CC BY 2.0"
 }

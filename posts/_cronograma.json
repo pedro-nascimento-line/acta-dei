@@ -1,15 +1,6 @@
 {
-  "gerado_em": "2026-12-08",
+  "gerado_em": "2026-12-09",
   "dias": [
-    {
-      "data": "2026-12-08",
-      "dia_semana": "ter",
-      "tipo": "celebracao",
-      "feed": "Imaculada Conceição de Nossa Senhora",
-      "id_milagre": null,
-      "santo_story": "Imaculada Conceição de Nossa Senhora",
-      "tambem_hoje": []
-    },
     {
       "data": "2026-12-09",
       "dia_semana": "qua",
@@ -269,6 +260,15 @@
       "feed": "Epifania do Senhor",
       "id_milagre": null,
       "santo_story": "Epifania do Senhor",
+      "tambem_hoje": []
+    },
+    {
+      "data": "2027-01-07",
+      "dia_semana": "qui",
+      "tipo": "santo",
+      "feed": "São Raimundo de Penyafort",
+      "id_milagre": null,
+      "santo_story": "São Raimundo de Penyafort",
       "tambem_hoje": []
     }
   ]
