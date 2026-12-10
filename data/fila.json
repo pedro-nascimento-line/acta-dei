@@ -1,5 +1,5 @@
 {
- "gerada_em": "2026-12-09",
+ "gerada_em": "2026-12-10",
  "fila": [
   {
    "id": "buenos_aires",
@@ -14,10 +14,10 @@
    "data_sugerida": "08-13"
   },
   {
-   "id": "guadalupe",
+   "id": "banneux",
    "tipo": "aparicao",
-   "titulo": "Nossa Senhora de Guadalupe e a tilma de Juan Diego",
-   "data_sugerida": "12-12"
+   "titulo": "Banneux, 1933: a Virgem dos Pobres",
+   "data_sugerida": "01-15"
   },
   {
    "id": "madre_teresa_brasil",
@@ -62,10 +62,10 @@
    "data_sugerida": "10-05"
   },
   {
-   "id": "banneux",
+   "id": "pontmain",
    "tipo": "aparicao",
-   "titulo": "Banneux, 1933: a Virgem dos Pobres",
-   "data_sugerida": "01-15"
+   "titulo": "Nossa Senhora de Pontmain",
+   "data_sugerida": "01-17"
   },
   {
    "id": "dulce_mauricio",
@@ -110,10 +110,10 @@
    "data_sugerida": null
   },
   {
-   "id": "pontmain",
+   "id": "ratisbonne",
    "tipo": "aparicao",
-   "titulo": "Nossa Senhora de Pontmain",
-   "data_sugerida": "01-17"
+   "titulo": "A conversão de Alphonse Ratisbonne",
+   "data_sugerida": "01-20"
   },
   {
    "id": "madre_teresa_besra",
@@ -122,10 +122,10 @@
    "data_sugerida": null
   },
   {
-   "id": "ratisbonne",
+   "id": "lourdes",
    "tipo": "aparicao",
-   "titulo": "A conversão de Alphonse Ratisbonne",
-   "data_sugerida": "01-20"
+   "titulo": "Lourdes, 1858: as dezoito aparições",
+   "data_sugerida": "02-11"
   },
   {
    "id": "charbel_corpo",
@@ -158,10 +158,10 @@
    "data_sugerida": null
   },
   {
-   "id": "lourdes",
+   "id": "laus",
    "tipo": "aparicao",
-   "titulo": "Lourdes, 1858: as dezoito aparições",
-   "data_sugerida": "02-11"
+   "titulo": "Nossa Senhora do Laus",
+   "data_sugerida": "05-04"
   },
   {
    "id": "jp1_candela",
@@ -170,10 +170,10 @@
    "data_sugerida": null
   },
   {
-   "id": "laus",
+   "id": "fatima",
    "tipo": "aparicao",
-   "titulo": "Nossa Senhora do Laus",
-   "data_sugerida": "05-04"
+   "titulo": "Fátima, 1917, e o Milagre do Sol",
+   "data_sugerida": "05-13"
   },
   {
    "id": "vianney_corpo",
@@ -198,12 +198,6 @@
    "tipo": "eucaristico",
    "titulo": "A Hóstia de Cascia",
    "data_sugerida": null
-  },
-  {
-   "id": "fatima",
-   "tipo": "aparicao",
-   "titulo": "Fátima, 1917, e o Milagre do Sol",
-   "data_sugerida": "05-13"
   },
   {
    "id": "knock",
@@ -234,6 +228,12 @@
    "tipo": "incorrupto",
    "titulo": "Santa Cecília e a escultura de Maderno",
    "data_sugerida": "11-22"
+  },
+  {
+   "id": "rue_du_bac",
+   "tipo": "aparicao",
+   "titulo": "Rue du Bac e a Medalha Milagrosa",
+   "data_sugerida": "11-27"
   },
   {
    "id": "lourdes_65",

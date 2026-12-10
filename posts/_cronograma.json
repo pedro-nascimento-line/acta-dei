@@ -1,21 +1,12 @@
 {
-  "gerado_em": "2026-12-09",
+  "gerado_em": "2026-12-10",
   "dias": [
-    {
-      "data": "2026-12-09",
-      "dia_semana": "qua",
-      "tipo": "santo",
-      "feed": "São Juan Diego Cuauhtlatoatzin",
-      "id_milagre": null,
-      "santo_story": "São Juan Diego Cuauhtlatoatzin",
-      "tambem_hoje": []
-    },
     {
       "data": "2026-12-10",
       "dia_semana": "qui",
       "tipo": "milagre",
-      "feed": "Nossa Senhora de Guadalupe e a tilma de Juan Diego",
-      "id_milagre": "guadalupe",
+      "feed": "Buenos Aires, 1996: a hóstia analisada",
+      "id_milagre": "buenos_aires",
       "santo_story": "Nossa Senhora de Loreto",
       "tambem_hoje": []
     },
@@ -50,8 +41,8 @@
       "data": "2026-12-14",
       "dia_semana": "seg",
       "tipo": "milagre",
-      "feed": "Buenos Aires, 1996: a hóstia analisada",
-      "id_milagre": "buenos_aires",
+      "feed": "Cláudia Cristiane: a hemorragia que parou",
+      "id_milagre": "dulce_claudia",
       "santo_story": "São João da Cruz",
       "tambem_hoje": []
     },
@@ -68,8 +59,8 @@
       "data": "2026-12-16",
       "dia_semana": "qua",
       "tipo": "milagre",
-      "feed": "Cláudia Cristiane: a hemorragia que parou",
-      "id_milagre": "dulce_claudia",
+      "feed": "Banneux, 1933: a Virgem dos Pobres",
+      "id_milagre": "banneux",
       "santo_story": "Santa Adelaide",
       "tambem_hoje": []
     },
@@ -239,8 +230,8 @@
       "data": "2027-01-04",
       "dia_semana": "seg",
       "tipo": "milagre",
-      "feed": "Banneux, 1933: a Virgem dos Pobres",
-      "id_milagre": "banneux",
+      "feed": "Nossa Senhora de Pontmain",
+      "id_milagre": "pontmain",
       "santo_story": "Santa Isabel Ana Seton",
       "tambem_hoje": []
     },
@@ -269,6 +260,15 @@
       "feed": "São Raimundo de Penyafort",
       "id_milagre": null,
       "santo_story": "São Raimundo de Penyafort",
+      "tambem_hoje": []
+    },
+    {
+      "data": "2027-01-08",
+      "dia_semana": "sex",
+      "tipo": "milagre",
+      "feed": "Maurício Bruno: a visão recuperada e a primeira santa brasileira",
+      "id_milagre": "dulce_mauricio",
+      "santo_story": "São Severino de Nórica",
       "tambem_hoje": []
     }
   ]
