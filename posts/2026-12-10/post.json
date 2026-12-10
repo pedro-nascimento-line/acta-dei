@@ -1,0 +1,93 @@
+{
+  "tipo": "milagre",
+  "titulo": "A tilma de Guadalupe, venerada desde 1531",
+  "subtitulo": "Tepeyac, Cidade do México · dezembro de 1531",
+  "status": "reconhecido",
+  "id_milagre": "guadalupe",
+  "imagem": "imagem.jpg",
+  "imagem_wikipedia": "en:Our Lady of Guadalupe",
+  "imagem_busca": [
+    "Virgen de Guadalupe tilma",
+    "Our Lady of Guadalupe original image",
+    "Nuestra Señora de Guadalupe"
+  ],
+  "reel": [
+    {
+      "kicker": "TEPEYAC, 1531",
+      "texto": "Em dezembro de mil quinhentos e trinta e um, um índio abriu o manto diante do bispo. No tecido estava a Virgem.",
+      "imagem": "Our Lady of Guadalupe"
+    },
+    {
+      "texto": "O manto, de fibra vegetal, é guardado desde então junto ao monte Tepeyac, ao norte da Cidade do México.",
+      "imagem": "Old Basilica of Guadalupe"
+    },
+    {
+      "texto": "Em mil novecentos e vinte e um, uma bomba escondida entre flores explodiu junto ao altar. A imagem ficou intacta.",
+      "imagem": "Cristo del Atentado"
+    },
+    {
+      "texto": "Bento Catorze aprovou sua festa em mil setecentos e cinquenta e quatro. Hoje ela é celebrada em toda a América.",
+      "imagem": "Basilica of Our Lady of Guadalupe"
+    }
+  ],
+  "imagens_reel": {
+    "artigos": [
+      "en:Our Lady of Guadalupe",
+      "en:Old Basilica of Guadalupe",
+      "es:Atentado contra la imagen de la Virgen de Guadalupe",
+      "en:Basilica of Our Lady of Guadalupe"
+    ],
+    "categorias": [
+      "Our Lady of Guadalupe",
+      "Basilica of Our Lady of Guadalupe"
+    ],
+    "termos": [
+      "Virgen de Guadalupe tilma",
+      "Antigua Basílica de Guadalupe",
+      "Cristo del Atentado"
+    ],
+    "citacao": "Our Lady of Guadalupe"
+  },
+  "stories": {
+    "noite": {
+      "citacao": "Não estou aqui, eu que sou a tua mãe?",
+      "autor": "NICAN MOPOHUA · CITADO POR LEÃO XIV, HOMILIA DE 12/12/2025"
+    }
+  },
+  "coordenadas": [
+    19.484,
+    -99.117
+  ],
+  "visitar": {
+    "lugar": "Basílica de Santa María de Guadalupe",
+    "cidade": "Cidade do México, México"
+  },
+  "relato_completo": [
+    "Entre 9 e 12 de dezembro de 1531, segundo a tradição guadalupana, a Virgem Maria apareceu ao índio Juan Diego no monte Tepeyac, ao norte da atual Cidade do México, e lhe pediu um templo naquele lugar. O bispo, o franciscano Juan de Zumárraga, pediu um sinal. Em 12 de dezembro, Juan Diego levou-lhe rosas colhidas no alto do monte, dentro da tilma, o manto que usava. Ao abri-lo, o tecido mostrava a imagem de Nossa Senhora.",
+    "A tilma é de fibra vegetal, provavelmente de maguey, uma espécie de agave. A imagem foi guardada numa capela ao pé do Tepeyac e depois em igrejas maiores; a antiga basílica, terminada em 1709, recebeu esse título em 1904. Desde 1976 a tilma está na nova Basílica de Guadalupe, construída ao lado da antiga, cujas fundações afundavam.",
+    "Em 14 de novembro de 1921, um homem deixou um arranjo de flores com uma bomba junto ao altar da antiga basílica. A explosão danificou os degraus de mármore do altar e retorceu um crucifixo de metal, hoje conhecido como o Cristo do Atentado. A imagem não sofreu dano.",
+    "A imagem foi estudada por pintores e cientistas. Em 1979, o biofísico Philip Callahan a fotografou em infravermelho e relatou não ter encontrado esboço preliminar no rosto, nas mãos, no manto e na túnica; também concluiu que elementos como a lua, os raios dourados e o anjo foram acrescentados depois. Outros estudiosos descrevem a imagem como pintura sobre tecido. A Santa Igreja Católica não se pronunciou sobre esses estudos.",
+    "A Santa Igreja Católica aprovou o culto. Em 1754, Bento XIV declarou Nossa Senhora de Guadalupe padroeira da Nova Espanha, o atual México, e concedeu missa e ofício próprios. Leão XIII autorizou a coroação da imagem, feita em 12 de outubro de 1895. Pio X a proclamou padroeira da América Latina em 1910, e Pio XII a chamou de Imperatriz da América em 1945. Em 1999, São João Paulo II estendeu a festa de 12 de dezembro a todo o continente americano, e em 2002 canonizou Juan Diego na Basílica de Guadalupe."
+  ],
+  "fontes": [
+    "Catholic Encyclopedia (1910) — Shrine of Guadalupe (New Advent)",
+    "Encyclopaedia Britannica — Our Lady of Guadalupe",
+    "Pio XII — Radiomensagem no 50º aniversário da coroação, 12/10/1945 (Santa Sé)",
+    "São João Paulo II — Exortação Ecclesia in America, n. 11, 22/1/1999 (Santa Sé)",
+    "EWTN News / CNA — 100 years ago Jesus protected Our Lady of Guadalupe in a bomb attack (2021)",
+    "México Desconocido — El día del atentado contra la Virgen de Guadalupe",
+    "Br. Thomas Mary Sennott — The Tilma (The Miracle Hunter)",
+    "Leão XIV — Homilia na festa de Nossa Senhora de Guadalupe, 12/12/2025 (Santa Sé)"
+  ],
+  "fontes_links": [
+    "https://www.newadvent.org/cathen/07043a.htm",
+    "https://britannica.com/topic/Our-Lady-of-Guadalupe-patron-saint-of-Mexico",
+    "https://www.vatican.va/content/pius-xii/es/speeches/1945/documents/hf_p-xii_spe_19451012_guadalupe-mexico.html",
+    "https://www.vatican.va/content/john-paul-ii/es/apost_exhortations/documents/hf_jp-ii_exh_22011999_ecclesia-in-america.html",
+    "https://www.catholicnewsagency.com/news/249660/our-lady-of-guadalupe-bomb-attack",
+    "https://www.mexicodesconocido.com.mx/atentado-contra-la-virgen-de-guadalupe.html",
+    "https://miraclehunter.com/marian_apparitions/approved_apparitions/guadalupe/article_11.html",
+    "https://www.vatican.va/content/leo-xiv/pt/homilies/2025/documents/20251212-messa-guadalupe.html"
+  ],
+  "videos": []
+}
