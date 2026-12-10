@@ -23,11 +23,11 @@
     },
     {
       "texto": "Em mil novecentos e vinte e um, uma bomba escondida entre flores explodiu junto ao altar. A imagem ficou intacta.",
-      "imagem": "Cristo del Atentado"
+      "imagem": "Virgen de Guadalupe en el Tepeyac"
     },
     {
       "texto": "Bento Catorze aprovou sua festa em mil setecentos e cinquenta e quatro. Hoje ela é celebrada em toda a América.",
-      "imagem": "Basilica of Our Lady of Guadalupe"
+      "imagem": "Mexico City Basilica of Our Lady of Guadalupe"
     }
   ],
   "imagens_reel": {
@@ -46,7 +46,13 @@
       "Antigua Basílica de Guadalupe",
       "Cristo del Atentado"
     ],
-    "citacao": "Our Lady of Guadalupe"
+    "citacao": "Our Lady of Guadalupe",
+    "arquivos": [
+      "File:Virgen de guadalupe1.jpg",
+      "File:Antigua Basílica de Nuestra Señora de Guadalupe IMG 7256.JPG",
+      "File:Virgen de Guadalupe en el Tepeyac.jpg",
+      "File:Mexico City Basilica of Our Lady of Guadalupe.jpg"
+    ]
   },
   "stories": {
     "noite": {
@@ -90,5 +96,6 @@
     "https://www.vatican.va/content/leo-xiv/pt/homilies/2025/documents/20251212-messa-guadalupe.html"
   ],
   "videos": [],
-  "imagem_credito": "Wikimedia Commons · Public domain"
+  "imagem_credito": "Wikimedia Commons · Public domain",
+  "imagem_commons": "File:Virgen de guadalupe1.jpg"
 }
