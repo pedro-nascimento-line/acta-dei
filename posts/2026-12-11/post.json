@@ -1,0 +1,57 @@
+{
+  "tipo": "santo",
+  "titulo": "São Dâmaso, o papa que guardou as catacumbas",
+  "subtitulo": "Roma, Itália · 11 de dezembro de 384",
+  "status": null,
+  "imagem": "imagem.jpg",
+  "imagem_wikipedia": "en:Pope Damasus I",
+  "imagem_busca": [
+    "Pope Damasus I",
+    "Damasus I mosaic San Paolo fuori le Mura",
+    "Saint Damasus"
+  ],
+  "reel": [
+    {
+      "kicker": "ROMA, SÉCULO IV",
+      "texto": "Ele mandou gravar em mármore versos para os mártires de Roma. Muitos ainda estão nas catacumbas.",
+      "imagem": "Crypt of the Popes, Catacombs of San Callisto"
+    },
+    {
+      "texto": "Dâmaso nasceu em Roma por volta de trezentos e cinco e foi eleito bispo da cidade em trezentos e sessenta e seis.",
+      "imagem": "Pope Damasus I"
+    },
+    {
+      "texto": "Pediu a São Jerônimo que revisasse a Bíblia latina. Desse trabalho nasceu a Vulgata, lida no Ocidente por séculos.",
+      "imagem": "Saint Jerome presents the Vulgate to Pope Damasus"
+    },
+    {
+      "texto": "Morreu em onze de dezembro de trezentos e oitenta e quatro. A Santa Igreja Católica o venera como santo nesse dia.",
+      "imagem": "San Lorenzo in Damaso"
+    }
+  ],
+  "imagens_reel": {
+    "artigos": [
+      "en:Pope Damasus I",
+      "en:Catacomb of Callixtus",
+      "en:San Lorenzo in Damaso",
+      "it:Papa Damaso I"
+    ],
+    "categorias": [
+      "Damasus I",
+      "Catacombs of San Callisto",
+      "San Lorenzo in Damaso (Rome)"
+    ],
+    "termos": [
+      "Damasian inscription Filocalus",
+      "Crypt of the Popes San Callisto",
+      "San Lorenzo in Damaso interior"
+    ],
+    "citacao": "Pope Damasus I"
+  },
+  "stories": {
+    "noite": {
+      "citacao": "Aqui, confesso, eu, Dâmaso, quis depor os meus restos, mas temi perturbar as cinzas santas dos justos.",
+      "autor": "SÃO DÂMASO I, INSCRIÇÃO NA CRIPTA DOS PAPAS, CATACUMBA DE SÃO CALISTO (SÉC. IV)"
+    }
+  }
+}
