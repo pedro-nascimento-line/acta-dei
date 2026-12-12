@@ -1,36 +1,25 @@
 [
   {
-    "arquivo": "reel_img_00.jpg",
-    "title": "File:Basílica de Santa María de Guadalupe 2018.jpg",
-    "licenca": "CC0",
-    "autor": "Drkgk",
-    "pagina": "https://commons.wikimedia.org/wiki/File%3ABas%C3%ADlica%20de%20Santa%20Mar%C3%ADa%20de%20Guadalupe%202018.jpg",
-    "credito": "Drkgk · Wikimedia Commons · CC0",
-    "origem": "commons",
-    "cena": 0,
-    "termo": "Basílica de Santa María de Guadalupe"
-  },
-  {
     "arquivo": "reel_img_01.jpg",
-    "title": "File:Bologna - Cattedrale di San Pietro - Lapide di papa Benedetto XIV e Vincenzo Malvezzi (2023).jpg",
-    "licenca": "CC BY-SA 4.0",
-    "autor": "ΣΙΤ",
-    "pagina": "https://commons.wikimedia.org/wiki/File%3ABologna%20-%20Cattedrale%20di%20San%20Pietro%20-%20Lapide%20di%20papa%20Benedetto%20XIV%20e%20Vincenzo%20Malvezzi%20%282023%29.jpg",
-    "credito": "ΣΙΤ · Wikimedia Commons · CC BY-SA 4.0",
+    "title": "File:Miguel Cabrera - Altarpiece of the Virgin of Guadalupe with Saint John the Baptist, Fray Juan de Zumárraga and Juan Diego - Google Art Project.jpg",
+    "licenca": "Public domain",
+    "autor": "Miguel Cabrera",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AMiguel%20Cabrera%20-%20Altarpiece%20of%20the%20Virgin%20of%20Guadalupe%20with%20Saint%20John%20the%20Baptist%2C%20Fray%20Juan%20de%20Zum%C3%A1rraga%20and%20Juan%20Diego%20-%20Google%20Art%20Project.jpg",
+    "credito": "Miguel Cabrera · Wikimedia Commons · Public domain",
     "origem": "commons",
     "cena": 1,
-    "termo": "Pope Benedict XIV"
+    "termo": "Miguel Cabrera Altarpiece of the Virgin of Guadalupe Zumárraga Juan Diego"
   },
   {
     "arquivo": "reel_img_02.jpg",
-    "title": "File:Antigua Basílica de Nuestra Señora de Guadalupe IMG 7256.JPG",
-    "licenca": "CC BY-SA 3.0",
-    "autor": "Deror_avi",
-    "pagina": "https://commons.wikimedia.org/wiki/File%3AAntigua%20Bas%C3%ADlica%20de%20Nuestra%20Se%C3%B1ora%20de%20Guadalupe%20IMG%207256.JPG",
-    "credito": "Deror_avi · Wikimedia Commons · CC BY-SA 3.0",
+    "title": "File:Virgen de Guadalupe en el Tepeyac.jpg",
+    "licenca": "CC BY-SA 4.0",
+    "autor": "Juan Carlos Fonseca Mata",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AVirgen%20de%20Guadalupe%20en%20el%20Tepeyac.jpg",
+    "credito": "Juan Carlos Fonseca Mata · Wikimedia Commons · CC BY-SA 4.0",
     "origem": "commons",
     "cena": 2,
-    "termo": "Pope Pius X"
+    "termo": "Virgen de Guadalupe en el Tepeyac"
   },
   {
     "arquivo": "reel_img_03.jpg",
@@ -41,7 +30,7 @@
     "credito": "Deror_avi · Wikimedia Commons · CC BY-SA 3.0",
     "origem": "commons",
     "cena": 3,
-    "termo": "Pope John Paul II"
+    "termo": "Mexico City Basilica of Our Lady of Guadalupe"
   },
   {
     "arquivo": "reel_img_04.jpg",
