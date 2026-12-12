@@ -1,15 +1,6 @@
 {
-  "gerado_em": "2026-12-11",
+  "gerado_em": "2026-12-12",
   "dias": [
-    {
-      "data": "2026-12-11",
-      "dia_semana": "sex",
-      "tipo": "santo",
-      "feed": "São Dâmaso I, papa",
-      "id_milagre": null,
-      "santo_story": "São Dâmaso I, papa",
-      "tambem_hoje": []
-    },
     {
       "data": "2026-12-12",
       "dia_semana": "sáb",
@@ -269,6 +260,15 @@
       "feed": "Santo Adriano de Canterbury",
       "id_milagre": null,
       "santo_story": "Santo Adriano de Canterbury",
+      "tambem_hoje": []
+    },
+    {
+      "data": "2027-01-10",
+      "dia_semana": "dom",
+      "tipo": "celebracao",
+      "feed": "São Gregório de Nissa",
+      "id_milagre": null,
+      "santo_story": "São Gregório de Nissa",
       "tambem_hoje": []
     }
   ]
