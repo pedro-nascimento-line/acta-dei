@@ -3,7 +3,8 @@
   "titulo": "Guadalupe, padroeira de toda a América",
   "subtitulo": "Tepeyac, México · 12 de dezembro",
   "status": null,
-  "imagem_wikipedia": "es:Nuestra Señora de Guadalupe (México)",
+  "imagem": "imagem.jpg",
+  "imagem_wikipedia": "en:Basilica of Our Lady of Guadalupe",
   "imagem_busca": [
     "Peregrinos Basílica de Guadalupe 12 de diciembre",
     "Nuestra Señora de Guadalupe pintura novohispana",
@@ -13,43 +14,47 @@
     {
       "kicker": "TEPEYAC, 12 DE DEZEMBRO",
       "texto": "Em dezembro de 2025, cerca de doze milhões e oitocentas mil pessoas passaram em dois dias pela Basílica de Guadalupe.",
-      "imagem": "Basílica de Santa María de Guadalupe"
+      "imagem": "Basilica of Our Lady of Guadalupe IMG 7242"
     },
     {
       "texto": "Em 1754, Bento Catorze declarou Nossa Senhora de Guadalupe padroeira da Nova Espanha e deu à festa missa própria.",
-      "imagem": "Pope Benedict XIV"
+      "imagem": "Miguel Cabrera Altarpiece of the Virgin of Guadalupe Zumárraga Juan Diego"
     },
     {
       "texto": "São Pio Dez a proclamou padroeira de toda a América Latina, em 1910. Pio Doze a chamou Imperatriz da América.",
-      "imagem": "Pope Pius X"
+      "imagem": "Virgen de Guadalupe en el Tepeyac"
     },
     {
       "texto": "Em 1999, São João Paulo Segundo estendeu a festa de 12 de dezembro a todo o continente americano.",
-      "imagem": "Pope John Paul II"
+      "imagem": "Mexico City Basilica of Our Lady of Guadalupe"
     }
   ],
   "imagens_reel": {
     "artigos": [
       "es:Basílica de Santa María de Guadalupe",
-      "en:Pope Benedict XIV",
-      "en:Pope Pius X",
-      "en:Ecclesia in America"
+      "en:Basilica of Our Lady of Guadalupe",
+      "en:Our Lady of Guadalupe"
     ],
     "categorias": [
-      "Basílica de Santa María de Guadalupe",
-      "Benedictus XIV",
-      "Pius X"
+      "Basílica de Santa María de Guadalupe"
     ],
     "termos": [
       "Basílica de Guadalupe peregrinos",
-      "Benedict XIV portrait Subleyras"
+      "Virgen de Guadalupe Tepeyac"
     ],
-    "citacao": "Our Lady of Guadalupe"
+    "citacao": "Our Lady of Guadalupe",
+    "arquivos": [
+      "File:Basilica of Our Lady of Guadalupe IMG 7242.JPG",
+      "File:Miguel Cabrera - Altarpiece of the Virgin of Guadalupe with Saint John the Baptist, Fray Juan de Zumárraga and Juan Diego - Google Art Project.jpg",
+      "File:Virgen de Guadalupe en el Tepeyac.jpg",
+      "File:Mexico City Basilica of Our Lady of Guadalupe.jpg"
+    ]
   },
   "stories": {
     "noite": {
       "citacao": "Tu, Mãe de Guadalupe, entras de modo determinante na vida cristã do povo do México.",
       "autor": "SÃO JOÃO PAULO II, HOMILIA NO TEPEYAC, 27/1/1979"
     }
-  }
+  },
+  "imagem_commons": "File:Basílica de Santa María de Guadalupe 2018.jpg"
 }
