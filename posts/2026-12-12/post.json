@@ -1,0 +1,56 @@
+{
+  "tipo": "celebracao",
+  "titulo": "Guadalupe, padroeira de toda a América",
+  "subtitulo": "Tepeyac, México · 12 de dezembro",
+  "status": null,
+  "imagem": "imagem.jpg",
+  "imagem_wikipedia": "es:Nuestra Señora de Guadalupe (México)",
+  "imagem_busca": [
+    "Peregrinos Basílica de Guadalupe 12 de diciembre",
+    "Nuestra Señora de Guadalupe pintura novohispana",
+    "Virgen de Guadalupe Miguel Cabrera"
+  ],
+  "reel": [
+    {
+      "kicker": "TEPEYAC, 12 DE DEZEMBRO",
+      "texto": "Em dezembro de 2025, cerca de doze milhões e oitocentas mil pessoas passaram em dois dias pela Basílica de Guadalupe.",
+      "imagem": "Basílica de Santa María de Guadalupe"
+    },
+    {
+      "texto": "Em 1754, Bento Catorze declarou Nossa Senhora de Guadalupe padroeira da Nova Espanha e deu à festa missa própria.",
+      "imagem": "Pope Benedict XIV"
+    },
+    {
+      "texto": "São Pio Dez a proclamou padroeira de toda a América Latina, em 1910. Pio Doze a chamou Imperatriz da América.",
+      "imagem": "Pope Pius X"
+    },
+    {
+      "texto": "Em 1999, São João Paulo Segundo estendeu a festa de 12 de dezembro a todo o continente americano.",
+      "imagem": "Pope John Paul II"
+    }
+  ],
+  "imagens_reel": {
+    "artigos": [
+      "es:Basílica de Santa María de Guadalupe",
+      "en:Pope Benedict XIV",
+      "en:Pope Pius X",
+      "en:Ecclesia in America"
+    ],
+    "categorias": [
+      "Basílica de Santa María de Guadalupe",
+      "Benedictus XIV",
+      "Pius X"
+    ],
+    "termos": [
+      "Basílica de Guadalupe peregrinos",
+      "Benedict XIV portrait Subleyras"
+    ],
+    "citacao": "Our Lady of Guadalupe"
+  },
+  "stories": {
+    "noite": {
+      "citacao": "Tu, Mãe de Guadalupe, entras de modo determinante na vida cristã do povo do México.",
+      "autor": "SÃO JOÃO PAULO II, HOMILIA NO TEPEYAC, 27/1/1979"
+    }
+  }
+}
