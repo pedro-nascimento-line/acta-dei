@@ -1,0 +1,56 @@
+{
+  "tipo": "santo",
+  "titulo": "Santa Luzia, a mártir de Siracusa",
+  "subtitulo": "Siracusa, Itália · 13 de dezembro",
+  "status": null,
+  "imagem": "imagem.jpg",
+  "imagem_wikipedia": "it:Santa Lucia",
+  "imagem_busca": [
+    "Santa Lucia dipinto",
+    "Saint Lucy painting",
+    "Santa Lucia Siracusa"
+  ],
+  "reel": [
+    {
+      "kicker": "SIRACUSA, 13 DE DEZEMBRO",
+      "texto": "Uma lápide do século quinto, achada em Siracusa em mil oitocentos e noventa e quatro, já fala da festa de Luzia.",
+      "imagem": "Catacombe di San Giovanni (Siracusa)"
+    },
+    {
+      "texto": "Luzia era de família rica de Siracusa. Depois de levar a mãe doente ao túmulo de Santa Águeda, deu seus bens aos pobres.",
+      "imagem": "Cattedrale di Sant'Agata (Catania)"
+    },
+    {
+      "texto": "Denunciada pelo noivo ao governador Pascásio, morreu pela espada por volta de trezentos e quatro, sob Diocleciano.",
+      "imagem": "Basilica di Santa Lucia al Sepolcro"
+    },
+    {
+      "texto": "A Santa Igreja Católica a lembra no Cânon Romano. Seu corpo é venerado em Veneza, na igreja de San Geremia.",
+      "imagem": "Chiesa di San Geremia (Venezia)"
+    }
+  ],
+  "imagens_reel": {
+    "artigos": [
+      "it:Santa Lucia",
+      "it:Basilica di Santa Lucia al Sepolcro",
+      "it:Chiesa di San Geremia",
+      "en:Burial of St. Lucy (Caravaggio)"
+    ],
+    "categorias": [
+      "Saint Lucy in art",
+      "Santa Lucia al Sepolcro (Syracuse)",
+      "San Geremia (Venice)"
+    ],
+    "termos": [
+      "Santa Lucia Siracusa",
+      "Saint Lucy painting"
+    ],
+    "citacao": "Saint Lucy"
+  },
+  "stories": {
+    "noite": {
+      "citacao": "Os castos são templo de Deus, e neles habita o Espírito Santo.",
+      "autor": "SANTA LUZIA, SEGUNDO AS ATAS DO SEU MARTÍRIO"
+    }
+  }
+}
