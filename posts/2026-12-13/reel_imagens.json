@@ -1,25 +1,25 @@
 [
   {
     "arquivo": "reel_img_00.jpg",
-    "title": "File:Siracusa, Basilica di S. Lucia al Sepolcro, statua di S. Francesco d'Assisi e dipinto del Caravaggio.jpg",
-    "licenca": "CC0",
-    "autor": "Carmelovunque",
-    "pagina": "https://commons.wikimedia.org/wiki/File%3ASiracusa%2C%20Basilica%20di%20S.%20Lucia%20al%20Sepolcro%2C%20statua%20di%20S.%20Francesco%20d%27Assisi%20e%20dipinto%20del%20Caravaggio.jpg",
-    "credito": "Carmelovunque · Wikimedia Commons · CC0",
-    "origem": "commons",
-    "cena": 0,
-    "termo": "Catacombe di San Giovanni (Siracusa)"
-  },
-  {
-    "arquivo": "reel_img_01.jpg",
     "title": "File:Santa Lúcia de Siracusa.png",
     "licenca": "Public domain",
     "autor": "Weiszflog Irmãos",
     "pagina": "https://commons.wikimedia.org/wiki/File%3ASanta%20L%C3%BAcia%20de%20Siracusa.png",
     "credito": "Weiszflog Irmãos · Wikimedia Commons · Public domain",
     "origem": "commons",
+    "cena": 0,
+    "termo": "Burial of Saint Lucy Caravaggio Siracusa"
+  },
+  {
+    "arquivo": "reel_img_01.jpg",
+    "title": "File:Siracusa, Basilica di S. Lucia al Sepolcro, statua di S. Francesco d'Assisi e dipinto del Caravaggio.jpg",
+    "licenca": "CC0",
+    "autor": "Carmelovunque",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ASiracusa%2C%20Basilica%20di%20S.%20Lucia%20al%20Sepolcro%2C%20statua%20di%20S.%20Francesco%20d%27Assisi%20e%20dipinto%20del%20Caravaggio.jpg",
+    "credito": "Carmelovunque · Wikimedia Commons · CC0",
+    "origem": "commons",
     "cena": 1,
-    "termo": "Cattedrale di Sant'Agata (Catania)"
+    "termo": "Santa Lúcia de Siracusa"
   },
   {
     "arquivo": "reel_img_02.jpg",
@@ -30,7 +30,7 @@
     "credito": "Pasquale Relvini · Wikimedia Commons · CC BY-SA 4.0",
     "origem": "commons",
     "cena": 2,
-    "termo": "Basilica di Santa Lucia al Sepolcro"
+    "termo": "Basilica di Santa Lucia al Sepolcro altare"
   },
   {
     "arquivo": "reel_img_03.jpg",
@@ -41,7 +41,7 @@
     "credito": "Palma il Giovane · Wikimedia Commons · Public domain",
     "origem": "commons",
     "cena": 3,
-    "termo": "Chiesa di San Geremia (Venezia)"
+    "termo": "Santa Lucia Palma il Giovane Geremia Venezia"
   },
   {
     "arquivo": "reel_img_04.jpg",
