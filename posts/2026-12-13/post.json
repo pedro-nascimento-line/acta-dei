@@ -3,6 +3,8 @@
   "titulo": "Santa Luzia, a mártir de Siracusa",
   "subtitulo": "Siracusa, Itália · 13 de dezembro",
   "status": null,
+  "imagem": "imagem.jpg",
+  "imagem_commons": "File:Santa Lucia, Jacopo Palma il Giovane, Chiesa dei SS. Geremia e Lucia, Venezia.jpg",
   "imagem_wikipedia": "it:Santa Lucia",
   "imagem_busca": [
     "Santa Lucia dipinto",
@@ -13,19 +15,19 @@
     {
       "kicker": "SIRACUSA, 13 DE DEZEMBRO",
       "texto": "Uma lápide do século quinto, achada em Siracusa em mil oitocentos e noventa e quatro, já fala da festa de Luzia.",
-      "imagem": "Catacombe di San Giovanni (Siracusa)"
+      "imagem": "Burial of Saint Lucy Caravaggio Siracusa"
     },
     {
       "texto": "Luzia era de família rica de Siracusa. Depois de levar a mãe doente ao túmulo de Santa Águeda, deu seus bens aos pobres.",
-      "imagem": "Cattedrale di Sant'Agata (Catania)"
+      "imagem": "Santa Lúcia de Siracusa"
     },
     {
       "texto": "Denunciada pelo noivo ao governador Pascásio, morreu pela espada por volta de trezentos e quatro, sob Diocleciano.",
-      "imagem": "Basilica di Santa Lucia al Sepolcro"
+      "imagem": "Basilica di Santa Lucia al Sepolcro altare"
     },
     {
       "texto": "A Santa Igreja Católica a lembra no Cânon Romano. Seu corpo é venerado em Veneza, na igreja de San Geremia.",
-      "imagem": "Chiesa di San Geremia (Venezia)"
+      "imagem": "Santa Lucia Palma il Giovane Geremia Venezia"
     }
   ],
   "imagens_reel": {
@@ -44,7 +46,13 @@
       "Santa Lucia Siracusa",
       "Saint Lucy painting"
     ],
-    "citacao": "Saint Lucy"
+    "citacao": "Saint Lucy",
+    "arquivos": [
+      "File:Burial of Saint Lucy-Caravaggio (1608).jpg",
+      "File:Santa Lúcia de Siracusa.png",
+      "File:Basilica di Santa Lucia al Sepolcro, l'altare.jpg",
+      "File:Santa Lucia, Jacopo Palma il Giovane, Chiesa dei SS. Geremia e Lucia, Venezia.jpg"
+    ]
   },
   "stories": {
     "noite": {
