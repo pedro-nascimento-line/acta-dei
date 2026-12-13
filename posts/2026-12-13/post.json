@@ -3,8 +3,9 @@
   "titulo": "Santa Luzia, a mártir de Siracusa",
   "subtitulo": "Siracusa, Itália · 13 de dezembro",
   "status": null,
+  "imagem": "imagem.jpg",
   "imagem_commons": "File:Santa Lucia, Jacopo Palma il Giovane, Chiesa dei SS. Geremia e Lucia, Venezia.jpg",
-  "imagem_wikipedia": "it:Santa Lucia",
+  "imagem_wikipedia": "en:Saint Lucy",
   "imagem_busca": [
     "Santa Lucia dipinto",
     "Saint Lucy painting",
@@ -14,7 +15,7 @@
     {
       "kicker": "SIRACUSA, 13 DE DEZEMBRO",
       "texto": "Uma lápide do século quinto, achada em Siracusa em mil oitocentos e noventa e quatro, já fala da festa de Luzia.",
-      "imagem": "Burial of Saint Lucy Caravaggio Siracusa"
+      "imagem": "Burial Caravaggio 1608"
     },
     {
       "texto": "Luzia era de família rica de Siracusa. Depois de levar a mãe doente ao túmulo de Santa Águeda, deu seus bens aos pobres.",
