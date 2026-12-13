@@ -1,15 +1,6 @@
 {
-  "gerado_em": "2026-12-12",
+  "gerado_em": "2026-12-13",
   "dias": [
-    {
-      "data": "2026-12-12",
-      "dia_semana": "sáb",
-      "tipo": "celebracao",
-      "feed": "Nossa Senhora de Guadalupe",
-      "id_milagre": null,
-      "santo_story": "Nossa Senhora de Guadalupe",
-      "tambem_hoje": []
-    },
     {
       "data": "2026-12-13",
       "dia_semana": "dom",
@@ -269,6 +260,15 @@
       "feed": "São Gregório de Nissa",
       "id_milagre": null,
       "santo_story": "São Gregório de Nissa",
+      "tambem_hoje": []
+    },
+    {
+      "data": "2027-01-11",
+      "dia_semana": "seg",
+      "tipo": "santo",
+      "feed": "Santo Higino, papa",
+      "id_milagre": null,
+      "santo_story": "Santo Higino, papa",
       "tambem_hoje": []
     }
   ]

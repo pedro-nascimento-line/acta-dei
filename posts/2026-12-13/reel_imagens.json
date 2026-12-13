@@ -1,0 +1,57 @@
+[
+  {
+    "arquivo": "reel_img_00.jpg",
+    "title": "File:Siracusa, Basilica di S. Lucia al Sepolcro, statua di S. Francesco d'Assisi e dipinto del Caravaggio.jpg",
+    "licenca": "CC0",
+    "autor": "Carmelovunque",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ASiracusa%2C%20Basilica%20di%20S.%20Lucia%20al%20Sepolcro%2C%20statua%20di%20S.%20Francesco%20d%27Assisi%20e%20dipinto%20del%20Caravaggio.jpg",
+    "credito": "Carmelovunque · Wikimedia Commons · CC0",
+    "origem": "commons",
+    "cena": 0,
+    "termo": "Catacombe di San Giovanni (Siracusa)"
+  },
+  {
+    "arquivo": "reel_img_01.jpg",
+    "title": "File:Santa Lúcia de Siracusa.png",
+    "licenca": "Public domain",
+    "autor": "Weiszflog Irmãos",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ASanta%20L%C3%BAcia%20de%20Siracusa.png",
+    "credito": "Weiszflog Irmãos · Wikimedia Commons · Public domain",
+    "origem": "commons",
+    "cena": 1,
+    "termo": "Cattedrale di Sant'Agata (Catania)"
+  },
+  {
+    "arquivo": "reel_img_02.jpg",
+    "title": "File:Basilica di Santa Lucia al Sepolcro, l'altare.jpg",
+    "licenca": "CC BY-SA 4.0",
+    "autor": "Pasquale Relvini",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ABasilica%20di%20Santa%20Lucia%20al%20Sepolcro%2C%20l%27altare.jpg",
+    "credito": "Pasquale Relvini · Wikimedia Commons · CC BY-SA 4.0",
+    "origem": "commons",
+    "cena": 2,
+    "termo": "Basilica di Santa Lucia al Sepolcro"
+  },
+  {
+    "arquivo": "reel_img_03.jpg",
+    "title": "File:Santa Lucia, Jacopo Palma il Giovane, Chiesa dei SS. Geremia e Lucia, Venezia.jpg",
+    "licenca": "Public domain",
+    "autor": "Palma il Giovane",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ASanta%20Lucia%2C%20Jacopo%20Palma%20il%20Giovane%2C%20Chiesa%20dei%20SS.%20Geremia%20e%20Lucia%2C%20Venezia.jpg",
+    "credito": "Palma il Giovane · Wikimedia Commons · Public domain",
+    "origem": "commons",
+    "cena": 3,
+    "termo": "Chiesa di San Geremia (Venezia)"
+  },
+  {
+    "arquivo": "reel_img_04.jpg",
+    "title": "File:Burial of Saint Lucy-Caravaggio (1608).jpg",
+    "licenca": "Public domain",
+    "autor": "Caravaggio",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ABurial%20of%20Saint%20Lucy-Caravaggio%20%281608%29.jpg",
+    "credito": "Caravaggio · Wikimedia Commons · Public domain",
+    "origem": "commons",
+    "cena": 4,
+    "termo": "Saint Lucy"
+  }
+]
