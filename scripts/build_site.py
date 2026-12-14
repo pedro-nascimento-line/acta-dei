@@ -7,7 +7,8 @@ Entradas
   site/estilo.css              folha de estilo (aprovada na prévia de 01/12/2026)
 
 Saídas (na raiz, servidas pelo GitHub Pages)
-  index.html, milagres/, santos/, evangelho/, assets/estilo.css, sitemap.xml, robots.txt, mapa/index.html
+  index.html (o mapa dos milagres, entrada do site), hoje/ (Hoje na Igreja), milagres/, santos/, evangelho/,
+  assets/estilo.css, sitemap.xml, robots.txt, mapa/index.html (redireciona para a raiz)
 
 Formato de data/paginas/<slug>.json
   slug, tipo ("milagre" | "santo" | "celebracao"), data (AAAA-MM-DD da 1ª publicação),
@@ -44,7 +45,7 @@ def data_extenso(iso, semana=True):
 
 
 def cab(titulo, desc, ativo="", url="/", img=None, jsonld=None):
-    menu = [("Hoje", "/"), ("Milagres", "/milagres/"), ("Santos", "/santos/"), ("Evangelho", "/evangelho/"), ("Mapa", "/mapa/")]
+    menu = [("Mapa", "/"), ("Hoje", "/hoje/"), ("Milagres", "/milagres/"), ("Santos", "/santos/"), ("Evangelho", "/evangelho/")]
     nav = "".join(f'<a href="{h}"{" class=on" if t == ativo else ""}>{t}</a>' for t, h in menu)
     og = f'<meta property="og:image" content="{SITE}{img}">' if img else ""
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
@@ -110,7 +111,7 @@ def pagina(p, todas):
     toc.append(("fontes", "Fontes"))
 
     ficha = "".join(f"<dt>{e(a)}</dt><dd>{e(b)}</dd>" for a, b in p.get("ficha", []))
-    mapa_btn = '<a class="btn" href="/mapa/" style="width:100%;text-align:center">Ver no mapa dos milagres</a>' if p["tipo"] == "milagre" else ""
+    mapa_btn = '<a class="btn" href="/" style="width:100%;text-align:center">Ver no mapa dos milagres</a>' if p["tipo"] == "milagre" else ""
     aside = (f'<aside class="ficha"><div class="box"><h4>Ficha</h4><dl>{ficha}</dl></div>'
              f'<div class="box"><h4>Nesta página</h4><ol>' + "".join(f'<li><a href="#{i}">{e(t)}</a></li>' for i, t in toc) + f"</ol></div>{mapa_btn}</aside>")
 
@@ -164,6 +165,106 @@ def pagina_ev(ev, todas, anterior, proximo):
             '<h2>Sobre esta tradução</h2>\n<p>O texto acima é da tradução católica do Pe. Antônio Pereira de Figueiredo, do século XVIII, em domínio público, com a ortografia atualizada e as palavras do tradutor mantidas. '
             'Nas Missas no Brasil, a leitura usa o Lecionário da CNBB, que você encontra na <a href="https://liturgia.cnbb.org.br/" target="_blank" rel="noopener">liturgia diária da CNBB</a>.</p>\n'
             f"{hoje}\n{nav}\n</div>\n" + ROD)
+
+
+CRUZ_JS = """var CRUZ=L.divIcon({className:'cruz',iconSize:[26,34],iconAnchor:[13,30],popupAnchor:[0,-28],
+html:'<svg viewBox="0 0 26 34" width="26" height="34"><path d="M10 2h6v8h8v6h-8v16h-6V16H2v-6h8z" fill="#A6192E" stroke="#F7F2E8" stroke-width="2"/></svg>'});"""
+
+
+def milagres_do_mapa(pubs, hoje):
+    """Todos os milagres publicados (posts com tipo milagre e páginas completas de milagre), com coordenadas."""
+    def ler(caminho):
+        try:
+            return json.loads((RAIZ / caminho).read_text())
+        except Exception:
+            return {}
+    cache = ler("posts/mapa/cache.json").get("coordenadas", {})
+    extras = ler("data/mapa_extras.json")
+    paginas = {(p.get("id_milagre") or p["slug"]): p for p in pubs.values() if p["tipo"] == "milagre"}
+    itens = {}
+    for pasta in sorted((RAIZ / "posts").glob("????-??-??")):
+        if pasta.name > hoje or not (pasta / "post.json").exists():
+            continue
+        try:
+            post = json.loads((pasta / "post.json").read_text())
+        except Exception:
+            continue
+        if post.get("tipo") == "milagre" and post.get("id_milagre"):
+            itens[post["id_milagre"]] = (pasta.name, post)
+    for i, p in paginas.items():
+        itens.setdefault(i, (p["data"], {}))
+    saida = []
+    for i, (dia, post) in itens.items():
+        pag = paginas.get(i)
+        vis = (pag or {}).get("visitar") or {}
+        co = ([vis["lat"], vis["lon"]] if vis.get("lat") is not None else None) or post.get("coordenadas") \
+            or (extras.get(i) or {}).get("coordenadas") or cache.get(i)
+        if pag:
+            url, tit, sub, img = url_pagina(pag), pag["titulo"], pag["cartao"]["meta"], pag["capa"]["img"]
+            txt = pag["cartao"]["texto"]
+        else:
+            url = f"/posts/mapa/{i}.html" if (RAIZ / "posts/mapa" / f"{i}.html").exists() else ""
+            tit, sub, img = post.get("titulo", i), post.get("subtitulo", ""), f"/posts/{dia}/{post.get('imagem', 'imagem.jpg')}"
+            txt = ""
+        saida.append({"id": i, "dia": dia, "t": tit, "s": sub, "f": img, "u": url, "x": txt,
+                      "st": post.get("status") or (pag or {}).get("status") or "", "c": co})
+    return sorted(saida, key=lambda m: m["dia"], reverse=True)
+
+
+def pagina_mapa(ms):
+    pontos = [m for m in ms if m["c"]]
+    cards = "".join(
+        (f'<a class="card" href="{m["u"]}">' if m["u"] else '<div class="card">')
+        + f'<div class="foto" style="background-image:url(\'{m["f"]}\')"><span class="selo">Milagre</span></div><div class="tx"><h3>{e(m["t"])}</h3>'
+        f'<div class="meta">{e(m["s"])}</div>' + (f'<p>{e(m["x"])}</p>' if m["x"] else "")
+        + ('<span class="ler">Ler a história completa →</span>' if m["u"] else "") + "</div>" + ("</a>" if m["u"] else "</div>")
+        for m in ms)
+    css = """<style>
+#mapa{height:calc(100vh - 67px);height:calc(100dvh - 67px);min-height:420px;background:#EDE7DB}
+.leaflet-tile-pane{filter:grayscale(.75) sepia(.22) brightness(1.04) contrast(.92)}
+.leaflet-popup-content-wrapper{border-radius:8px;padding:0;overflow:hidden;background:var(--cream)}.leaflet-popup-content{margin:0;width:260px!important}
+.pop img{width:100%;height:140px;object-fit:cover;display:block}.pop div{padding:10px 14px 12px;font-family:'Cormorant Garamond',serif}
+.pop b{display:block;font:700 14px/1.3 Cinzel,serif;color:var(--char)}.pop i{display:block;color:var(--grey);font-size:15px;margin:3px 0 6px}
+.pop .ver{display:block;margin-top:6px;font:600 11px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.leaflet-container a.pop{color:var(--char);text-decoration:none}
+.cruz{background:none;border:0}.cruz svg{filter:drop-shadow(0 2px 3px rgba(0,0,0,.35));transition:transform .15s}.cruz:hover svg{transform:scale(1.25)}
+.mapa-cab{position:absolute;z-index:500;left:14px;top:14px;max-width:min(420px,calc(100% - 70px));background:rgba(247,242,232,.95);border-radius:8px;padding:14px 18px;box-shadow:0 4px 18px rgba(0,0,0,.18)}
+.mapa-cab h1{font:700 22px/1.15 Cinzel,serif;letter-spacing:.05em;margin:0 0 4px}.mapa-cab p{margin:0;font-size:17px;line-height:1.4;color:var(--grey)}
+.mapa-cab .n{font:600 11px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.mapa-cab a{font:600 11px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;margin-right:14px}
+.badge{display:inline-block;background:var(--red);color:#fff;font:600 9px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:3px 7px;border-radius:3px}.badge.inv{background:#7a6a55}
+.desce{position:absolute;z-index:500;left:50%;bottom:18px;transform:translateX(-50%);background:var(--char);color:#fff;text-decoration:none;font:600 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:10px 16px;border-radius:20px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+@media(max-width:900px){#mapa{height:calc(100vh - 104px);height:calc(100dvh - 104px)}}
+@media(max-width:600px){.mapa-cab{padding:10px 14px}.mapa-cab h1{font-size:18px}.mapa-cab p{display:none}}
+</style>"""
+    js = f"""<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+{CRUZ_JS}
+var P={json.dumps([{k: m[k] for k in ("t", "s", "f", "u", "st", "c")} for m in pontos], ensure_ascii=False)};
+var mapa=L.map('mapa',{{worldCopyJump:true,zoomControl:false}});L.control.zoom({{position:'topright'}}).addTo(mapa);
+L.tileLayer('https://tile.openstreetmap.org/{{z}}/{{x}}/{{y}}.png',{{attribution:'&copy; OpenStreetMap',maxZoom:19}}).addTo(mapa);
+var hover=window.matchMedia('(hover: hover)').matches, b=[];
+function h(s){{return (s||'').replace(/[&<>"]/g,function(c){{return {{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}}[c]}})}}
+P.forEach(function(p){{
+  var st=p.st==='reconhecido'?'<span class="badge">Reconhecido</span>':(p.st==='investigacao'?'<span class="badge inv">Em investigação</span>':'');
+  var corpo=(p.f?'<img src="'+h(p.f)+'" alt="">':'')+'<div><b>'+h(p.t)+'</b><i>'+h(p.s)+'</i>'+st+(p.u?'<span class="ver">Ler a história completa →</span>':'')+'</div>';
+  var html=p.u?'<a class="pop" href="'+p.u+'">'+corpo+'</a>':'<div class="pop">'+corpo+'</div>';
+  var mk=L.marker(p.c,{{icon:CRUZ,title:p.t}}).addTo(mapa).bindPopup(html,{{closeButton:!hover,autoPan:true}});
+  if(hover){{mk.on('mouseover',function(){{mk.openPopup()}});if(p.u)mk.on('click',function(){{location.href=p.u}});}}
+  b.push(p.c);
+}});
+var lg=innerWidth>700;if(b.length>1){{mapa.fitBounds(b,{{paddingTopLeft:[lg?460:30,lg?50:170],paddingBottomRight:[50,80],maxZoom:6}})}}else if(b.length){{mapa.setView(b[0],6)}}else{{mapa.setView([42,12],4)}}
+</script>"""
+    desc = "O mapa dos milagres reconhecidos pela Santa Igreja Católica: uma cruz para cada milagre, com a história completa, fontes e como visitar."
+    return (cab("Mapa dos milagres · Acta Dei", desc, "Mapa", "/", "/posts/2026-11-05/principal.jpg",
+                {"@context": "https://schema.org", "@type": "WebSite", "name": "Acta Dei", "url": SITE + "/", "inLanguage": "pt-BR"})
+            .replace("</head>", css + "</head>")
+            + f'<div style="position:relative"><div id="mapa"></div><div class="mapa-cab"><div class="n">{len(pontos)} milagres no mapa</div>'
+            '<h1>Mapa dos milagres</h1><p>Uma cruz para cada milagre reconhecido pela Santa Igreja Católica. Toque numa cruz para ler a história completa.</p>'
+            '<p style="margin-top:8px;display:block"><a href="/hoje/">Hoje na Igreja →</a><a href="/evangelho/">Evangelho do dia →</a></p></div>'
+            '<a class="desce" href="#lista">Ver a lista ↓</a></div>'
+            f'<div class="wrap" id="lista"><div class="secao-t"><h2>Todos os milagres do mapa</h2></div><div class="grade">{cards}</div></div>'
+            + js + ROD)
 
 
 def main():
@@ -228,29 +329,29 @@ def main():
     recentes = [p for p in ordem if p["slug"] not in usados][:6]
     dia = data_extenso(ev["data"]) if ev else data_extenso(hoje)
     cel = f' · {ev["celebracao"].split(" da ")[-1] if ev else ""}' if ev and "semana" in ev["celebracao"] else ""
-    home = (cab("Acta Dei · Milagres, santos e o Evangelho do dia", "Milagres reconhecidos pela Santa Igreja Católica, o santo do dia e o Evangelho do dia, com fontes.", "Hoje", "/", "/brand/logo_avatar_claro_1080.png",
-                {"@context": "https://schema.org", "@type": "WebSite", "name": "Acta Dei", "url": SITE + "/", "inLanguage": "pt-BR"})
+    home = (cab("Hoje na Igreja · Acta Dei", "O Evangelho do dia, o santo do dia e um milagre reconhecido pela Santa Igreja Católica, com fontes.", "Hoje", "/hoje/", "/brand/logo_avatar_claro_1080.png")
             + f'<div class="wrap"><section class="hoje-cab"><div class="k">{e(dia.capitalize())}{e(cel)}</div><h1>Hoje na Igreja</h1><p>O Evangelho, o santo do dia e um milagre documentado, com fontes.</p></section>'
             f'<div class="grade">{"".join(cards)}</div>'
-            '<a class="faixa-mapa" href="/mapa/"><div class="im" style="background-image:url(\'/posts/2026-11-05/principal.jpg\')"></div><div class="tx"><div class="k" style="font:600 12px Inter,sans-serif;letter-spacing:.2em;color:#E7A3AA">MAPA DOS MILAGRES</div><h3>Uma cruz a cada milagre</h3><p>Todos os milagres publicados no Acta Dei, no mapa, com a decisão da Santa Igreja Católica, fontes e como visitar.</p><span class="btn">Abrir o mapa</span></div></a>'
+            '<a class="faixa-mapa" href="/"><div class="im" style="background-image:url(\'/posts/2026-11-05/principal.jpg\')"></div><div class="tx"><div class="k" style="font:600 12px Inter,sans-serif;letter-spacing:.2em;color:#E7A3AA">MAPA DOS MILAGRES</div><h3>Uma cruz a cada milagre</h3><p>Todos os milagres publicados no Acta Dei, no mapa, com a decisão da Santa Igreja Católica, fontes e como visitar.</p><span class="btn">Abrir o mapa</span></div></a>'
             + (f'<div class="secao-t"><h2>Mais recentes</h2><a href="/milagres/">Ver todos</a></div><div class="grade">{"".join(cartao(p) for p in recentes)}</div>' if recentes else "")
             + '<div style="height:30px"></div></div>' + ROD)
-    (RAIZ / "index.html").write_text(home)
+    (RAIZ / "hoje").mkdir(exist_ok=True)
+    (RAIZ / "hoje/index.html").write_text(home)
+    urls.append(("/hoje/", hoje))
+    ms = milagres_do_mapa(pubs, hoje)
+    (RAIZ / "index.html").write_text(pagina_mapa(ms))
 
     (RAIZ / "assets").mkdir(exist_ok=True)
     (RAIZ / "assets/estilo.css").write_text((RAIZ / "site/estilo.css").read_text())
     (RAIZ / "mapa").mkdir(exist_ok=True)
-    (RAIZ / "mapa/index.html").write_text(
-        '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
-        '<title>Mapa dos milagres · Acta Dei</title><meta name="description" content="Os milagres reconhecidos pela Santa Igreja Católica publicados pelo Acta Dei, no mapa. Uma nova cruz a cada milagre.">'
-        f'<link rel="canonical" href="{SITE}/mapa/"><meta name="theme-color" content="#26221E"><link rel="icon" href="/brand/logo_avatar_claro_1080.png">'
-        '<style>html,body{margin:0;height:100%;background:#26221E;overflow:hidden}iframe{position:fixed;inset:0;width:100%;height:100%;height:100dvh;border:0;display:block}</style></head>'
-        '<body><iframe src="/posts/mapa/" title="Mapa dos milagres" allow="fullscreen"></iframe><noscript><a href="/posts/mapa/" style="color:#F7F2E8">Abrir o mapa dos milagres</a></noscript></body></html>')
-    urls.append(("/mapa/", hoje))
+    (RAIZ / "mapa/index.html").write_text(  # endereço antigo (link da bio): vai para o mapa, que agora é a entrada do site
+        '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Mapa dos milagres · Acta Dei</title>'
+        f'<link rel="canonical" href="{SITE}/"><meta http-equiv="refresh" content="0; url=/"><script>location.replace("/")</script></head>'
+        '<body><a href="/">Abrir o mapa dos milagres</a></body></html>')
     (RAIZ / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                       + "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n")
     (RAIZ / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /previa/\nDisallow: /assets/shorts/\nSitemap: {SITE}/sitemap.xml\n")
-    print(f"site: {len(pubs)} páginas, {len(datas)} Evangelhos, {len(urls)} endereços no sitemap")
+    print(f"site: {len(pubs)} páginas, {len(datas)} Evangelhos, {len(ms)} milagres no mapa ({len([m for m in ms if m['c']])} com coordenadas), {len(urls)} endereços no sitemap")
     try:  # central dos Shorts (actadei.com.br/assets/shorts/)
         import sys
         sys.path.insert(0, str(Path(__file__).resolve().parent))
