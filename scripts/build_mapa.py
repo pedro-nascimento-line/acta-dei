@@ -124,8 +124,6 @@ def coletar():
         if p.get("tipo") != "milagre" or not p.get("id_milagre"):
             continue
         meta = json.loads((pasta / "meta.json").read_text()) if (pasta / "meta.json").exists() else {}
-        if not meta.get("feed_id"):
-            continue  # só o que já saiu no feed
         por_id[p["id_milagre"]] = {"id": p["id_milagre"], "dia": pasta.name, "post": p, "meta": meta,
                                     "cat": cat.get(p["id_milagre"], {}), "extra": extras.get(p["id_milagre"], {})}
     return list(por_id.values())
@@ -176,7 +174,7 @@ def preparar(m, cache):
 
 # ------------------------------------------------------------------ páginas
 def topo(raiz_rel, direita=""):
-    return (f'<div class="top"><a href="{raiz_rel}index.html"><img src="{raiz_rel}brand/logo_avatar_claro_1080.png" alt=""></a>'
+    return (f'<div class="top"><a href="/"><img src="{raiz_rel}brand/logo_avatar_claro_1080.png" alt=""></a>'
             f'<div><b>ACTA DEI</b><br><span>Mapa dos milagres</span></div>{direita}</div>')
 
 
@@ -237,7 +235,7 @@ ul.fontes{padding-left:20px}ul.fontes li{margin:4px 0}
 <meta property="og:title" content="{esc(p['titulo'])}"><meta property="og:image" content="{esc(m['capa'])}">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <style>{FONTES_CSS}{css}</style></head><body>
-{topo("../../", '<a class="dir" href="index.html">← VOLTAR AO MAPA</a>')}
+{topo("../../", '<a class="dir" href="/">← VOLTAR AO MAPA</a>')}
 <main>
 {f'<div class="hero"><img src="{esc(m["capa"])}" alt=""><small>{esc(m["fotos"][0]["credito"])}</small></div>' if m["fotos"] else ''}
 <h1>{esc(p['titulo'])}</h1>{badge}<div class="sub">{esc(p.get('subtitulo', ''))}</div>
@@ -250,9 +248,9 @@ ul.fontes{padding-left:20px}ul.fontes li{margin:4px 0}
 <a class="btn sec" href="https://www.google.com/maps/search/?api=1&query={q}" target="_blank" rel="noopener">ABRIR NO GOOGLE MAPS</a>
 {mini}
 <h2>FONTES</h2><ul class="fontes">{fontes}</ul>
-<p style="margin-top:34px"><a class="btn" href="{esc(m['permalink'])}" target="_blank" rel="noopener">VER O POST NO INSTAGRAM</a><a class="btn sec" href="index.html">TODOS OS MILAGRES NO MAPA</a></p>
+<p style="margin-top:34px"><a class="btn" href="/">TODOS OS MILAGRES NO MAPA</a><a class="btn sec" href="/hoje/">HOJE NA IGREJA</a></p>
 {f'<h2>OUTROS MILAGRES</h2><div class="outros">{outros}</div>' if outros else ''}
-</main><footer>Acta Dei · Mysterium Fidei · @actadei.oficial<br>Publicado no perfil em {m['dia'][8:10]}/{m['dia'][5:7]}/{m['dia'][:4]}</footer>
+</main><footer>Acta Dei · Mysterium Fidei · actadei.com.br<br>Publicado em {m['dia'][8:10]}/{m['dia'][5:7]}/{m['dia'][:4]}</footer>
 </body></html>"""
 
 
@@ -285,7 +283,7 @@ def pagina_mapa(ms):
 {topo("../../", f'<span class="dir">{len(pontos)} MILAGRES</span>')}
 <div style="position:relative"><div id="mapa"></div><div class="leg">✚ Passe o mouse (ou toque) numa cruz · clique para abrir</div></div>
 <section class="lista"><h2>TODOS OS MILAGRES DO MAPA</h2>{lista}</section>
-<footer>Acta Dei · Mysterium Fidei · @actadei.oficial · Mapa: © colaboradores do OpenStreetMap</footer>
+<footer>Acta Dei · Mysterium Fidei · actadei.com.br · Mapa: © colaboradores do OpenStreetMap</footer>
 <script>
 {CRUZ_JS}
 var P={json.dumps(pontos, ensure_ascii=False)};
