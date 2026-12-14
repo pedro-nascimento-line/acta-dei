@@ -1,0 +1,92 @@
+{
+  "tipo": "milagre",
+  "titulo": "Irmã Dulce: a hemorragia que parou em 2001",
+  "subtitulo": "Itabaiana, Sergipe, Brasil · janeiro de 2001",
+  "status": "reconhecido",
+  "id_milagre": "dulce_claudia",
+  "imagem": "imagem.jpg",
+  "imagem_wikipedia": "pt:Irmã Dulce",
+  "imagem_busca": [
+    "Irmã Dulce",
+    "Irma Dulce Lopes Pontes",
+    "Santa Dulce dos Pobres"
+  ],
+  "reel": [
+    {
+      "kicker": "SERGIPE, 2001",
+      "texto": "Depois do parto, ela sangrou por dezoito horas. Três cirurgias não pararam a hemorragia. Um padre começou a rezar.",
+      "imagem": "Irmã Dulce"
+    },
+    {
+      "texto": "Ele pediu a intercessão de Irmã Dulce, freira que cuidou dos pobres de Salvador até mil novecentos e noventa e dois.",
+      "imagem": "Obras Sociais Irmã Dulce"
+    },
+    {
+      "texto": "O sangramento parou. Médicos no Brasil e na Itália estudaram o caso, e a cura foi julgada sem explicação médica.",
+      "imagem": "Hospital Santo Antônio Salvador"
+    },
+    {
+      "texto": "Bento Dezesseis aprovou o milagre em dois mil e dez. Em maio de dois mil e onze, Irmã Dulce foi beatificada em Salvador.",
+      "imagem": "Santuário Santa Dulce dos Pobres"
+    }
+  ],
+  "imagens_reel": {
+    "artigos": [
+      "pt:Irmã Dulce",
+      "pt:Obras Sociais Irmã Dulce",
+      "en:Sister Dulce"
+    ],
+    "categorias": [
+      "Irmã Dulce",
+      "Obras Sociais Irmã Dulce"
+    ],
+    "termos": [
+      "Irmã Dulce",
+      "Santuário Santa Dulce dos Pobres",
+      "Obras Sociais Irmã Dulce"
+    ],
+    "citacao": "Irmã Dulce"
+  },
+  "stories": {
+    "noite": {
+      "citacao": "Quando nenhum hospital quiser aceitar algum paciente, nós aceitaremos.",
+      "autor": "SANTA DULCE DOS POBRES · CITADA PELA ACI DIGITAL"
+    }
+  },
+  "coordenadas": [
+    -12.93,
+    -38.505
+  ],
+  "visitar": {
+    "lugar": "Santuário Santa Dulce dos Pobres (Largo de Roma)",
+    "cidade": "Salvador, Bahia, Brasil"
+  },
+  "relato_completo": [
+    "Em janeiro de 2001, Cláudia Cristiane Santos de Araújo, moradora de Malhador, no interior de Sergipe, deu à luz o segundo filho, Gabriel, na Maternidade São José, em Itabaiana. Depois do parto, teve uma hemorragia que durou cerca de dezoito horas. Passou por três cirurgias, e o sangramento não parava. A maternidade não tinha UTI, e o estado dela não permitia a viagem até Aracaju.",
+    "O padre José Almi de Menezes, amigo da família, foi à maternidade. Perguntou a Cláudia se ela acreditava que Irmã Dulce poderia interceder por ela, e começou com outras pessoas uma corrente de orações. O sangramento parou pouco depois. Cláudia teve alta dias depois, com o bebê.",
+    "Irmã Dulce, nascida Maria Rita de Souza Brito Lopes Pontes em Salvador em 26 de maio de 1914, era religiosa da Congregação das Irmãs Missionárias da Imaculada Conceição da Mãe de Deus. Passou a vida recolhendo doentes pobres em Salvador; dessa obra nasceram as Obras Sociais Irmã Dulce e o Hospital Santo Antônio. Morreu em Salvador em 13 de março de 1992.",
+    "A causa de beatificação foi aberta em Salvador em janeiro de 2000, e a cura de Cláudia foi estudada como possível milagre. Mais de dez médicos brasileiros e especialistas italianos examinaram o caso. A carta apostólica de beatificação registra que os médicos consultores da Congregação para as Causas dos Santos julgaram a cura inexplicável em 7 de maio de 2009. O nome da mulher ficou em sigilo até 13 de maio de 2011.",
+    "Em 10 de dezembro de 2010, Bento XVI autorizou a Congregação a promulgar o decreto sobre o milagre atribuído à intercessão da venerável Dulce Lopes Pontes. Ela foi beatificada em Salvador em 22 de maio de 2011, com mais de 70 mil pessoas. Um segundo milagre, a cura da cegueira do maestro José Maurício Moreira, abriu caminho para a canonização, feita pelo Papa Francisco em 13 de outubro de 2019. A memória de Santa Dulce dos Pobres é celebrada em 13 de agosto."
+  ],
+  "fontes": [
+    "Sala de Imprensa da Santa Sé — Boletim de 10/12/2010 (promulgação de decretos)",
+    "Santa Sé — Carta apostólica de beatificação, 22/5/2011",
+    "CNBB — Papa assina decreto de beatificação de Irmã Dulce (2010)",
+    "Canção Nova — Nome de mulher que recebeu milagre de Irmã Dulce é revelado (2011)",
+    "IHU Unisinos / O Estado de S. Paulo — Mulher que motivou milagre de Irmã Dulce é revelada (2011)",
+    "ACI Digital — Peregrinação na cidade do primeiro milagre de Santa Dulce dos Pobres (2026)",
+    "Vatican News — Biografias dos cinco novos santos (2019)",
+    "Sala de Imprensa da Santa Sé — Boletim de 14/5/2019"
+  ],
+  "fontes_links": [
+    "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2010/12/10/0769.pdf",
+    "https://www.vatican.va/roman_curia/secretariat_state/card-bertone/2011/documents/rc_seg-st_20110522_beata-suor-dulce_lt.html",
+    "https://www.cnbb.org.br/papa-assina-decreto-de-beatificacao-de-irma-dulce/",
+    "https://noticias.cancaonova.com/brasil/irma-dulce/nome-de-mulher-que-recebeu-milagre-de-irma-dulce-e-revelado/",
+    "https://ihu.unisinos.br/173-noticias/noticias-2011/43270-mulher-que-motivou-milagre-de-irma-dulce-e-revelada",
+    "https://www.acidigital.com/noticia/69189/devotos-participam-de-peregrinacao-na-cidade-do-primeiro-milagre-de-santa-dulce-dos-pobres",
+    "https://www.vaticannews.va/pt/vaticano/news/2019-10/biografias-cinco-novos-santos.html",
+    "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2019/05/14/190514a.pdf"
+  ],
+  "videos": []
+}
