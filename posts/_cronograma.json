@@ -1,15 +1,6 @@
 {
-  "gerado_em": "2026-12-13",
+  "gerado_em": "2026-12-14",
   "dias": [
-    {
-      "data": "2026-12-13",
-      "dia_semana": "dom",
-      "tipo": "celebracao",
-      "feed": "Santa Luzia, virgem e mártir",
-      "id_milagre": null,
-      "santo_story": "Santa Luzia, virgem e mártir",
-      "tambem_hoje": []
-    },
     {
       "data": "2026-12-14",
       "dia_semana": "seg",
@@ -32,8 +23,8 @@
       "data": "2026-12-16",
       "dia_semana": "qua",
       "tipo": "milagre",
-      "feed": "Cláudia Cristiane: a hemorragia que parou",
-      "id_milagre": "dulce_claudia",
+      "feed": "Marcilio Andrino: o milagre brasileiro de Madre Teresa",
+      "id_milagre": "madre_teresa_brasil",
       "santo_story": "Santa Adelaide",
       "tambem_hoje": []
     },
@@ -50,8 +41,8 @@
       "data": "2026-12-18",
       "dia_semana": "sex",
       "tipo": "milagre",
-      "feed": "Banneux, 1933: a Virgem dos Pobres",
-      "id_milagre": "banneux",
+      "feed": "Matteo Pio Colella e a canonização de Padre Pio",
+      "id_milagre": "padre_pio_colella",
       "santo_story": "São Gaciano de Tours",
       "tambem_hoje": []
     },
@@ -86,8 +77,8 @@
       "data": "2026-12-22",
       "dia_semana": "ter",
       "tipo": "milagre",
-      "feed": "Marcilio Andrino: o milagre brasileiro de Madre Teresa",
-      "id_milagre": "madre_teresa_brasil",
+      "feed": "Mattheus, de Campo Grande: o milagre de Carlo Acutis",
+      "id_milagre": "acutis_mattheus",
       "santo_story": "Santa Francisca Xavier Cabrini (dia da morte)",
       "tambem_hoje": []
     },
@@ -104,8 +95,8 @@
       "data": "2026-12-24",
       "dia_semana": "qui",
       "tipo": "milagre",
-      "feed": "Mattheus, de Campo Grande: o milagre de Carlo Acutis",
-      "id_milagre": "acutis_mattheus",
+      "feed": "O corpo de Santa Bernadette",
+      "id_milagre": "bernadette_corpo",
       "santo_story": "Santos Antepassados de Jesus",
       "tambem_hoje": []
     },
@@ -122,8 +113,8 @@
       "data": "2026-12-26",
       "dia_semana": "sáb",
       "tipo": "milagre",
-      "feed": "O corpo de Santa Bernadette",
-      "id_milagre": "bernadette_corpo",
+      "feed": "Ronald Pytel: o coração que se refez",
+      "id_milagre": "faustina_pytel",
       "santo_story": "Santo Estêvão, primeiro mártir",
       "tambem_hoje": []
     },
@@ -140,8 +131,8 @@
       "data": "2026-12-28",
       "dia_semana": "seg",
       "tipo": "milagre",
-      "feed": "Matteo Pio Colella e a canonização de Padre Pio",
-      "id_milagre": "padre_pio_colella",
+      "feed": "Lourdes, cura nº 70: Irmã Bernadette Moriau",
+      "id_milagre": "lourdes_70",
       "santo_story": "Santos Inocentes, mártires",
       "tambem_hoje": []
     },
@@ -158,8 +149,8 @@
       "data": "2026-12-30",
       "dia_semana": "qua",
       "tipo": "milagre",
-      "feed": "Lourdes, cura nº 70: Irmã Bernadette Moriau",
-      "id_milagre": "lourdes_70",
+      "feed": "Tixtla, 2006",
+      "id_milagre": "tixtla",
       "santo_story": "Sagrada Família (quando não há domingo na oitava)",
       "tambem_hoje": []
     },
@@ -185,8 +176,8 @@
       "data": "2027-01-02",
       "dia_semana": "sáb",
       "tipo": "milagre",
-      "feed": "Tixtla, 2006",
-      "id_milagre": "tixtla",
+      "feed": "Maurício Bruno: a visão recuperada e a primeira santa brasileira",
+      "id_milagre": "dulce_mauricio",
       "santo_story": "São Basílio Magno e São Gregório Nazianzeno",
       "tambem_hoje": []
     },
@@ -203,8 +194,8 @@
       "data": "2027-01-04",
       "dia_semana": "seg",
       "tipo": "milagre",
-      "feed": "Ronald Pytel: o coração que se refez",
-      "id_milagre": "faustina_pytel",
+      "feed": "Nossa Senhora de Pontmain",
+      "id_milagre": "pontmain",
       "santo_story": "Santa Isabel Ana Seton",
       "tambem_hoje": []
     },
@@ -239,8 +230,8 @@
       "data": "2027-01-08",
       "dia_semana": "sex",
       "tipo": "milagre",
-      "feed": "Nossa Senhora de Pontmain",
-      "id_milagre": "pontmain",
+      "feed": "A cura de Floribeth Mora e a canonização de João Paulo II",
+      "id_milagre": "jp2_floribeth",
       "santo_story": "São Severino de Nórica",
       "tambem_hoje": []
     },
@@ -269,6 +260,15 @@
       "feed": "Santo Higino, papa",
       "id_milagre": null,
       "santo_story": "Santo Higino, papa",
+      "tambem_hoje": []
+    },
+    {
+      "data": "2027-01-12",
+      "dia_semana": "ter",
+      "tipo": "milagre",
+      "feed": "Banneux, 1933: a Virgem dos Pobres",
+      "id_milagre": "banneux",
+      "santo_story": "Santa Margarida Bourgeoys",
       "tambem_hoje": []
     }
   ]
