@@ -23,11 +23,11 @@
     },
     {
       "texto": "O sangramento parou. Médicos no Brasil e na Itália estudaram o caso, e a cura foi julgada sem explicação médica.",
-      "imagem": "Hospital Santo Antônio Salvador"
+      "imagem": "Imagem de Santa Dulce dos Pobres"
     },
     {
       "texto": "Bento Dezesseis aprovou o milagre em dois mil e dez. Em maio de dois mil e onze, Irmã Dulce foi beatificada em Salvador.",
-      "imagem": "Santuário Santa Dulce dos Pobres"
+      "imagem": "Memorial Irmã Dulce"
     }
   ],
   "imagens_reel": {
@@ -42,10 +42,15 @@
     ],
     "termos": [
       "Irmã Dulce",
-      "Santuário Santa Dulce dos Pobres",
-      "Obras Sociais Irmã Dulce"
+      "Memorial Irmã Dulce",
+      "Santa Dulce dos Pobres"
     ],
-    "citacao": "Irmã Dulce"
+    "citacao": "Irmã Dulce",
+    "arquivos": [
+      "File:Imagem de Santa Dulce dos Pobres - Santuário Santa Paulina.jpg",
+      "File:OSID.jpg",
+      "File:Obras Sociais Irmã Dulce.jpg"
+    ]
   },
   "stories": {
     "noite": {
@@ -62,7 +67,7 @@
     "cidade": "Salvador, Bahia, Brasil"
   },
   "relato_completo": [
-    "Em janeiro de 2001, Cláudia Cristiane Santos de Araújo, moradora de Malhador, no interior de Sergipe, deu à luz o segundo filho, Gabriel, na Maternidade São José, em Itabaiana. Depois do parto, teve uma hemorragia que durou cerca de dezoito horas. Passou por três cirurgias, e o sangramento não parava. A maternidade não tinha UTI, e o estado dela não permitia a viagem até Aracaju.",
+    "Em janeiro de 2001, Cláudia Cristiane Santos de Araújo, moradora de Malhador, no interior de Sergipe, deu à luz o segundo filho, Gabriel, na Maternidade São José, em Itabaiana. Depois do parto, teve uma hemorragia que durou cerca de dezoito horas. Passou por três cirurgias, e o sangramento não parava.",
     "O padre José Almi de Menezes, amigo da família, foi à maternidade. Perguntou a Cláudia se ela acreditava que Irmã Dulce poderia interceder por ela, e começou com outras pessoas uma corrente de orações. O sangramento parou pouco depois. Cláudia teve alta dias depois, com o bebê.",
     "Irmã Dulce, nascida Maria Rita de Souza Brito Lopes Pontes em Salvador em 26 de maio de 1914, era religiosa da Congregação das Irmãs Missionárias da Imaculada Conceição da Mãe de Deus. Passou a vida recolhendo doentes pobres em Salvador; dessa obra nasceram as Obras Sociais Irmã Dulce e o Hospital Santo Antônio. Morreu em Salvador em 13 de março de 1992.",
     "A causa de beatificação foi aberta em Salvador em janeiro de 2000, e a cura de Cláudia foi estudada como possível milagre. Mais de dez médicos brasileiros e especialistas italianos examinaram o caso. A carta apostólica de beatificação registra que os médicos consultores da Congregação para as Causas dos Santos julgaram a cura inexplicável em 7 de maio de 2009. O nome da mulher ficou em sigilo até 13 de maio de 2011.",
@@ -89,5 +94,6 @@
     "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2019/05/14/190514a.pdf"
   ],
   "videos": [],
-  "imagem_credito": "PetrusTemplarii · Wikimedia Commons · CC0"
+  "imagem_credito": "PetrusTemplarii · Wikimedia Commons · CC0",
+  "imagem_commons": "File:Imagem de Santa Dulce dos Pobres - Santuário Santa Paulina.jpg"
 }
