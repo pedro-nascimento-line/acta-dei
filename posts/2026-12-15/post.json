@@ -3,6 +3,7 @@
   "titulo": "Maria Crocifissa Di Rosa e a cólera de Brescia",
   "subtitulo": "Brescia, Itália · 15 de dezembro de 1855",
   "status": null,
+  "imagem": "imagem.jpg",
   "imagem_wikipedia": "it:Maria Crocifissa Di Rosa",
   "imagem_busca": [
     "Maria Crocifissa Di Rosa",
@@ -55,5 +56,6 @@
       "citacao": "Jesus meu! Só tu me bastas. Que a minha vida seja crucificada contigo.",
       "autor": "SANTA MARIA CROCIFISSA DI ROSA, ORAÇÃO CITADA POR PIO XII NA CANONIZAÇÃO (12/6/1954)"
     }
-  }
+  },
+  "imagem_commons": "File:Cappella della Casa madre delle Ancelle della Carità pala altare Brescia.jpg"
 }
