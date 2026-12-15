@@ -1,0 +1,60 @@
+{
+  "tipo": "santo",
+  "titulo": "Maria Crocifissa Di Rosa e a cólera de Brescia",
+  "subtitulo": "Brescia, Itália · 15 de dezembro de 1855",
+  "status": null,
+  "imagem": "imagem.jpg",
+  "imagem_wikipedia": "it:Maria Crocifissa Di Rosa",
+  "imagem_busca": [
+    "Maria Crocifissa Di Rosa",
+    "Paola Di Rosa",
+    "Santa Maria Crocifissa Di Rosa Brescia"
+  ],
+  "reel": [
+    {
+      "kicker": "BRESCIA, 1836",
+      "texto": "Cólera em Brescia, em mil oitocentos e trinta e seis. Uma moça de vinte e dois anos pede ao pai para servir os doentes.",
+      "imagem": "Maria Crocifissa Di Rosa"
+    },
+    {
+      "texto": "Paola Di Rosa nasceu em Brescia em mil oitocentos e treze, numa família nobre. Estudou com as irmãs da Visitação.",
+      "imagem": "Brescia Cathedral"
+    },
+    {
+      "texto": "Em mil oitocentos e quarenta fundou as Ancelle della Carità, irmãs que serviram nos hospitais e nos campos de batalha.",
+      "imagem": "Casa madre delle Ancelle della Carità, Brescia"
+    },
+    {
+      "texto": "Morreu em mil oitocentos e cinquenta e cinco. A Santa Igreja Católica a declarou santa em mil novecentos e cinquenta e quatro.",
+      "imagem": "Cappella della Casa madre delle Ancelle della Carità, Brescia"
+    }
+  ],
+  "imagens_reel": {
+    "artigos": [
+      "it:Maria Crocifissa Di Rosa",
+      "en:Maria Crocifissa di Rosa",
+      "it:Ancelle della Carità",
+      "en:Brescia"
+    ],
+    "categorias": [
+      "Maria Crocifissa Di Rosa",
+      "Ancelle della Carità",
+      "Casa madre delle Ancelle della Carità (Brescia)"
+    ],
+    "termos": [
+      "Maria Crocifissa Di Rosa",
+      "Ancelle della Carità Brescia",
+      "Casa madre Ancelle della Carità"
+    ],
+    "arquivos": [
+      "File:Cappella della Casa madre delle Ancelle della Carità pala altare Brescia.jpg"
+    ],
+    "citacao": "Maria Crocifissa Di Rosa"
+  },
+  "stories": {
+    "noite": {
+      "citacao": "Jesus meu! Só tu me bastas. Que a minha vida seja crucificada contigo.",
+      "autor": "SANTA MARIA CROCIFISSA DI ROSA, ORAÇÃO CITADA POR PIO XII NA CANONIZAÇÃO (12/6/1954)"
+    }
+  }
+}
