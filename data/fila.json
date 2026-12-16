@@ -1,5 +1,5 @@
 {
- "gerada_em": "2026-12-15",
+ "gerada_em": "2026-12-16",
  "fila": [
   {
    "id": "buenos_aires",
@@ -8,10 +8,10 @@
    "data_sugerida": null
   },
   {
-   "id": "madre_teresa_brasil",
+   "id": "padre_pio_colella",
    "tipo": "canonizacao",
-   "titulo": "Marcilio Andrino: o milagre brasileiro de Madre Teresa",
-   "data_sugerida": "09-05"
+   "titulo": "Matteo Pio Colella e a canonização de Padre Pio",
+   "data_sugerida": "09-23"
   },
   {
    "id": "banneux",
@@ -20,10 +20,10 @@
    "data_sugerida": "01-15"
   },
   {
-   "id": "padre_pio_colella",
+   "id": "faustina_pytel",
    "tipo": "canonizacao",
-   "titulo": "Matteo Pio Colella e a canonização de Padre Pio",
-   "data_sugerida": "09-23"
+   "titulo": "Ronald Pytel: o coração que se refez",
+   "data_sugerida": "10-05"
   },
   {
    "id": "acutis_mattheus",
@@ -38,10 +38,10 @@
    "data_sugerida": "04-16"
   },
   {
-   "id": "faustina_pytel",
+   "id": "dulce_mauricio",
    "tipo": "canonizacao",
-   "titulo": "Ronald Pytel: o coração que se refez",
-   "data_sugerida": "10-05"
+   "titulo": "Maurício Bruno: a visão recuperada e a primeira santa brasileira",
+   "data_sugerida": "10-13"
   },
   {
    "id": "lourdes_70",
@@ -56,10 +56,10 @@
    "data_sugerida": null
   },
   {
-   "id": "dulce_mauricio",
+   "id": "jp2_floribeth",
    "tipo": "canonizacao",
-   "titulo": "Maurício Bruno: a visão recuperada e a primeira santa brasileira",
-   "data_sugerida": "10-13"
+   "titulo": "A cura de Floribeth Mora e a canonização de João Paulo II",
+   "data_sugerida": "10-22"
   },
   {
    "id": "pontmain",
@@ -68,10 +68,10 @@
    "data_sugerida": "01-17"
   },
   {
-   "id": "jp2_floribeth",
+   "id": "jp2_simon_pierre",
    "tipo": "canonizacao",
-   "titulo": "A cura de Floribeth Mora e a canonização de João Paulo II",
-   "data_sugerida": "10-22"
+   "titulo": "Irmã Marie Simon-Pierre: Parkinson e a beatificação de João Paulo II",
+   "data_sugerida": null
   },
   {
    "id": "aparecida",
@@ -86,9 +86,9 @@
    "data_sugerida": "04-27"
   },
   {
-   "id": "jp2_simon_pierre",
+   "id": "madre_teresa_besra",
    "tipo": "canonizacao",
-   "titulo": "Irmã Marie Simon-Pierre: Parkinson e a beatificação de João Paulo II",
+   "titulo": "Monica Besra e a beatificação de Madre Teresa",
    "data_sugerida": null
   },
   {
@@ -104,9 +104,9 @@
    "data_sugerida": null
   },
   {
-   "id": "madre_teresa_besra",
+   "id": "acutis_valeria",
    "tipo": "canonizacao",
-   "titulo": "Monica Besra e a beatificação de Madre Teresa",
+   "titulo": "Valeria Valverde e a canonização de Carlo Acutis",
    "data_sugerida": null
   },
   {
@@ -116,9 +116,9 @@
    "data_sugerida": "01-20"
   },
   {
-   "id": "acutis_valeria",
+   "id": "portillo_ureta",
    "tipo": "canonizacao",
-   "titulo": "Valeria Valverde e a canonização de Carlo Acutis",
+   "titulo": "José Ignacio Ureta: o bebê chileno e o Beato Álvaro del Portillo",
    "data_sugerida": null
   },
   {
@@ -134,9 +134,9 @@
    "data_sugerida": "07-24"
   },
   {
-   "id": "portillo_ureta",
+   "id": "jp1_candela",
    "tipo": "canonizacao",
-   "titulo": "José Ignacio Ureta: o bebê chileno e o Beato Álvaro del Portillo",
+   "titulo": "Candela Giarda e a beatificação de João Paulo I",
    "data_sugerida": null
   },
   {
@@ -152,9 +152,9 @@
    "data_sugerida": null
   },
   {
-   "id": "jp1_candela",
+   "id": "sheen_engstrom",
    "tipo": "canonizacao",
-   "titulo": "Candela Giarda e a beatificação de João Paulo I",
+   "titulo": "James Fulton Engstrom: 61 minutos sem batimentos",
    "data_sugerida": null
   },
   {
@@ -162,12 +162,6 @@
    "tipo": "aparicao",
    "titulo": "Nossa Senhora do Laus",
    "data_sugerida": "05-04"
-  },
-  {
-   "id": "sheen_engstrom",
-   "tipo": "canonizacao",
-   "titulo": "James Fulton Engstrom: 61 minutos sem batimentos",
-   "data_sugerida": null
   },
   {
    "id": "fatima",
@@ -180,6 +174,12 @@
    "tipo": "incorrupto",
    "titulo": "O Cura d'Ars incorrupto",
    "data_sugerida": "08-04"
+  },
+  {
+   "id": "teresa_avila_corpo",
+   "tipo": "incorrupto",
+   "titulo": "Santa Teresa de Ávila em Alba de Tormes",
+   "data_sugerida": "10-15"
   },
   {
    "id": "knock",
@@ -212,16 +212,16 @@
    "data_sugerida": "10-09"
   },
   {
-   "id": "teresa_avila_corpo",
-   "tipo": "incorrupto",
-   "titulo": "Santa Teresa de Ávila em Alba de Tormes",
-   "data_sugerida": "10-15"
-  },
-  {
    "id": "cecilia_corpo",
    "tipo": "incorrupto",
    "titulo": "Santa Cecília e a escultura de Maderno",
    "data_sugerida": "11-22"
+  },
+  {
+   "id": "rue_du_bac",
+   "tipo": "aparicao",
+   "titulo": "Rue du Bac e a Medalha Milagrosa",
+   "data_sugerida": "11-27"
   },
   {
    "id": "laboure_corpo",
@@ -230,10 +230,10 @@
    "data_sugerida": "11-28"
   },
   {
-   "id": "rue_du_bac",
+   "id": "kibeho",
    "tipo": "aparicao",
-   "titulo": "Rue du Bac e a Medalha Milagrosa",
-   "data_sugerida": "11-27"
+   "titulo": "Kibeho, 1981: a única aparição aprovada na África",
+   "data_sugerida": "11-28"
   },
   {
    "id": "lourdes_65",

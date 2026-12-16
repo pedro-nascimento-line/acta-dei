@@ -1,15 +1,6 @@
 {
-  "gerado_em": "2026-12-15",
+  "gerado_em": "2026-12-16",
   "dias": [
-    {
-      "data": "2026-12-15",
-      "dia_semana": "ter",
-      "tipo": "santo",
-      "feed": "Santa Maria Crocifissa di Rosa",
-      "id_milagre": null,
-      "santo_story": "Santa Maria Crocifissa di Rosa",
-      "tambem_hoje": []
-    },
     {
       "data": "2026-12-16",
       "dia_semana": "qua",
@@ -32,8 +23,8 @@
       "data": "2026-12-18",
       "dia_semana": "sex",
       "tipo": "milagre",
-      "feed": "Marcilio Andrino: o milagre brasileiro de Madre Teresa",
-      "id_milagre": "madre_teresa_brasil",
+      "feed": "Matteo Pio Colella e a canonização de Padre Pio",
+      "id_milagre": "padre_pio_colella",
       "santo_story": "São Gaciano de Tours",
       "tambem_hoje": []
     },
@@ -68,8 +59,8 @@
       "data": "2026-12-22",
       "dia_semana": "ter",
       "tipo": "milagre",
-      "feed": "Matteo Pio Colella e a canonização de Padre Pio",
-      "id_milagre": "padre_pio_colella",
+      "feed": "Ronald Pytel: o coração que se refez",
+      "id_milagre": "faustina_pytel",
       "santo_story": "Santa Francisca Xavier Cabrini (dia da morte)",
       "tambem_hoje": []
     },
@@ -122,8 +113,8 @@
       "data": "2026-12-28",
       "dia_semana": "seg",
       "tipo": "milagre",
-      "feed": "Ronald Pytel: o coração que se refez",
-      "id_milagre": "faustina_pytel",
+      "feed": "Maurício Bruno: a visão recuperada e a primeira santa brasileira",
+      "id_milagre": "dulce_mauricio",
       "santo_story": "Santos Inocentes, mártires",
       "tambem_hoje": []
     },
@@ -185,8 +176,8 @@
       "data": "2027-01-04",
       "dia_semana": "seg",
       "tipo": "milagre",
-      "feed": "Maurício Bruno: a visão recuperada e a primeira santa brasileira",
-      "id_milagre": "dulce_mauricio",
+      "feed": "A cura de Floribeth Mora e a canonização de João Paulo II",
+      "id_milagre": "jp2_floribeth",
       "santo_story": "Santa Isabel Ana Seton",
       "tambem_hoje": []
     },
@@ -257,8 +248,8 @@
       "data": "2027-01-12",
       "dia_semana": "ter",
       "tipo": "milagre",
-      "feed": "Banneux, 1933: a Virgem dos Pobres",
-      "id_milagre": "banneux",
+      "feed": "Irmã Marie Simon-Pierre: Parkinson e a beatificação de João Paulo II",
+      "id_milagre": "jp2_simon_pierre",
       "santo_story": "Santa Margarida Bourgeoys",
       "tambem_hoje": []
     },
@@ -269,6 +260,15 @@
       "feed": "Santo Hilário de Poitiers",
       "id_milagre": null,
       "santo_story": "Santo Hilário de Poitiers",
+      "tambem_hoje": []
+    },
+    {
+      "data": "2027-01-14",
+      "dia_semana": "qui",
+      "tipo": "milagre",
+      "feed": "Banneux, 1933: a Virgem dos Pobres",
+      "id_milagre": "banneux",
+      "santo_story": "São Félix de Nola",
       "tambem_hoje": []
     }
   ]
