@@ -1,0 +1,58 @@
+{
+  "tipo": "santo",
+  "titulo": "Lázaro de Betânia, o amigo ressuscitado",
+  "subtitulo": "Betânia, Terra Santa · século I",
+  "status": null,
+  "imagem": "imagem.jpg",
+  "imagem_wikipedia": "en:Lazarus of Bethany",
+  "imagem_busca": [
+    "Raising of Lazarus Giotto",
+    "Raising of Lazarus",
+    "Saint Lazarus of Bethany"
+  ],
+  "reel": [
+    {
+      "kicker": "BETÂNIA, SÉCULO I",
+      "texto": "Quatro dias na sepultura. Jesus mandou tirar a campa e bradou: Lázaro, sai para fora. E o morto saiu.",
+      "imagem": "Raising of Lazarus (Giotto)"
+    },
+    {
+      "texto": "Lázaro vivia em Betânia, perto de Jerusalém, com as irmãs Marta e Maria. Jesus se hospedava na casa deles.",
+      "imagem": "Church of Saint Lazarus, Al-Eizariya"
+    },
+    {
+      "texto": "Para a tradição de Chipre, Lázaro foi bispo em Cítio. Em oitocentos e noventa, achou-se ali um túmulo com seu nome.",
+      "imagem": "Church of Saint Lazarus, Larnaca"
+    },
+    {
+      "texto": "Em dois mil e vinte e um, a Santa Igreja Católica passou a celebrar Lázaro com as irmãs, em vinte e nove de julho.",
+      "imagem": "Autun Cathedral"
+    }
+  ],
+  "imagens_reel": {
+    "artigos": [
+      "en:Raising of Lazarus",
+      "en:Church of Saint Lazarus, Al-Eizariya",
+      "en:Church of Saint Lazarus, Larnaca",
+      "en:Autun Cathedral"
+    ],
+    "categorias": [
+      "Raising of Lazarus",
+      "Church of Saint Lazarus (Al-Eizariya)",
+      "Church of Saint Lazarus, Larnaca",
+      "Cathédrale Saint-Lazare d'Autun"
+    ],
+    "termos": [
+      "Raising of Lazarus",
+      "Tomb of Lazarus Bethany",
+      "Saint Lazarus church Larnaca"
+    ],
+    "citacao": "Lazarus of Bethany"
+  },
+  "stories": {
+    "noite": {
+      "citacao": "A morte do corpo é um sono do qual Deus pode acordar-nos em qualquer momento.",
+      "autor": "BENTO XVI, ANGELUS SOBRE A RESSURREIÇÃO DE LÁZARO (9/3/2008)"
+    }
+  }
+}
