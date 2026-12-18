@@ -1,5 +1,5 @@
 {
- "gerada_em": "2026-12-17",
+ "gerada_em": "2026-12-18",
  "fila": [
   {
    "id": "buenos_aires",
@@ -8,10 +8,10 @@
    "data_sugerida": null
   },
   {
-   "id": "padre_pio_colella",
+   "id": "faustina_pytel",
    "tipo": "canonizacao",
-   "titulo": "Matteo Pio Colella e a canonização de Padre Pio",
-   "data_sugerida": "09-23"
+   "titulo": "Ronald Pytel: o coração que se refez",
+   "data_sugerida": "10-05"
   },
   {
    "id": "banneux",
@@ -20,15 +20,15 @@
    "data_sugerida": "01-15"
   },
   {
-   "id": "faustina_pytel",
-   "tipo": "canonizacao",
-   "titulo": "Ronald Pytel: o coração que se refez",
-   "data_sugerida": "10-05"
-  },
-  {
    "id": "acutis_mattheus",
    "tipo": "canonizacao",
    "titulo": "Mattheus, de Campo Grande: o milagre de Carlo Acutis",
+   "data_sugerida": "10-12"
+  },
+  {
+   "id": "aparecida",
+   "tipo": "devocao",
+   "titulo": "Aparecida: a imagem encontrada no rio Paraíba",
    "data_sugerida": "10-12"
   },
   {
@@ -74,10 +74,10 @@
    "data_sugerida": null
   },
   {
-   "id": "aparecida",
-   "tipo": "devocao",
-   "titulo": "Aparecida: a imagem encontrada no rio Paraíba",
-   "data_sugerida": "10-12"
+   "id": "ratisbonne",
+   "tipo": "aparicao",
+   "titulo": "A conversão de Alphonse Ratisbonne",
+   "data_sugerida": "01-20"
   },
   {
    "id": "zita_corpo",
@@ -110,10 +110,10 @@
    "data_sugerida": null
   },
   {
-   "id": "ratisbonne",
+   "id": "lourdes",
    "tipo": "aparicao",
-   "titulo": "A conversão de Alphonse Ratisbonne",
-   "data_sugerida": "01-20"
+   "titulo": "Lourdes, 1858: as dezoito aparições",
+   "data_sugerida": "02-11"
   },
   {
    "id": "portillo_ureta",
@@ -122,10 +122,10 @@
    "data_sugerida": null
   },
   {
-   "id": "lourdes",
+   "id": "laus",
    "tipo": "aparicao",
-   "titulo": "Lourdes, 1858: as dezoito aparições",
-   "data_sugerida": "02-11"
+   "titulo": "Nossa Senhora do Laus",
+   "data_sugerida": "05-04"
   },
   {
    "id": "charbel_corpo",
@@ -158,12 +158,6 @@
    "data_sugerida": null
   },
   {
-   "id": "laus",
-   "tipo": "aparicao",
-   "titulo": "Nossa Senhora do Laus",
-   "data_sugerida": "05-04"
-  },
-  {
    "id": "fatima",
    "tipo": "aparicao",
    "titulo": "Fátima, 1917, e o Milagre do Sol",
@@ -176,16 +170,22 @@
    "data_sugerida": "08-04"
   },
   {
+   "id": "knock",
+   "tipo": "aparicao",
+   "titulo": "Knock, 1879",
+   "data_sugerida": "08-21"
+  },
+  {
    "id": "teresa_avila_corpo",
    "tipo": "incorrupto",
    "titulo": "Santa Teresa de Ávila em Alba de Tormes",
    "data_sugerida": "10-15"
   },
   {
-   "id": "knock",
+   "id": "la_salette",
    "tipo": "aparicao",
-   "titulo": "Knock, 1879",
-   "data_sugerida": "08-21"
+   "titulo": "Nossa Senhora de La Salette",
+   "data_sugerida": "09-19"
   },
   {
    "id": "lourdes_66",
@@ -200,22 +200,10 @@
    "data_sugerida": null
   },
   {
-   "id": "la_salette",
-   "tipo": "aparicao",
-   "titulo": "Nossa Senhora de La Salette",
-   "data_sugerida": "09-19"
-  },
-  {
    "id": "champion",
    "tipo": "aparicao",
    "titulo": "Our Lady of Good Help: a única aparição aprovada nos EUA",
    "data_sugerida": "10-09"
-  },
-  {
-   "id": "cecilia_corpo",
-   "tipo": "incorrupto",
-   "titulo": "Santa Cecília e a escultura de Maderno",
-   "data_sugerida": "11-22"
   },
   {
    "id": "rue_du_bac",
@@ -224,16 +212,28 @@
    "data_sugerida": "11-27"
   },
   {
-   "id": "laboure_corpo",
+   "id": "cecilia_corpo",
    "tipo": "incorrupto",
-   "titulo": "Santa Catarina Labouré: 57 anos depois",
-   "data_sugerida": "11-28"
+   "titulo": "Santa Cecília e a escultura de Maderno",
+   "data_sugerida": "11-22"
   },
   {
    "id": "kibeho",
    "tipo": "aparicao",
    "titulo": "Kibeho, 1981: a única aparição aprovada na África",
    "data_sugerida": "11-28"
+  },
+  {
+   "id": "laboure_corpo",
+   "tipo": "incorrupto",
+   "titulo": "Santa Catarina Labouré: 57 anos depois",
+   "data_sugerida": "11-28"
+  },
+  {
+   "id": "beauraing",
+   "tipo": "aparicao",
+   "titulo": "Beauraing, 1932–1933",
+   "data_sugerida": "11-29"
   },
   {
    "id": "lourdes_65",
