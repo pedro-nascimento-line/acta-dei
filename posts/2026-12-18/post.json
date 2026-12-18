@@ -1,0 +1,90 @@
+{
+  "tipo": "milagre",
+  "titulo": "Matteo Colella e a canonização de Padre Pio",
+  "subtitulo": "San Giovanni Rotondo, Itália · janeiro de 2000",
+  "status": "reconhecido",
+  "id_milagre": "padre_pio_colella",
+  "imagem": "imagem.jpg",
+  "imagem_wikipedia": "en:Padre Pio",
+  "imagem_busca": [
+    "Padre Pio",
+    "Saint Pio of Pietrelcina",
+    "Padre Pio da Pietrelcina"
+  ],
+  "reel": [
+    {
+      "kicker": "SAN GIOVANNI ROTONDO, 2000",
+      "texto": "Um menino de sete anos, em coma por meningite fulminante, tinha vários órgãos em falência. Os médicos esperavam o pior.",
+      "imagem": "Casa Sollievo della Sofferenza"
+    },
+    {
+      "texto": "Matteo Pio Colella estava no hospital fundado por Padre Pio. A mãe foi rezar no túmulo do frade capuchinho.",
+      "imagem": "Santa Maria delle Grazie San Giovanni Rotondo"
+    },
+    {
+      "texto": "Ele se recuperou e contou ter visto um velho de barba branca. Em dois mil e um, os médicos do Vaticano estudaram o caso.",
+      "imagem": "Padre Pio"
+    },
+    {
+      "texto": "João Paulo II aprovou o milagre em dezembro de dois mil e um. Em junho de dois mil e dois, Padre Pio foi canonizado.",
+      "imagem": "St. Peter's Square"
+    }
+  ],
+  "imagens_reel": {
+    "artigos": [
+      "en:Casa Sollievo della Sofferenza",
+      "en:Sanctuary of Saint Pio of Pietrelcina",
+      "en:Padre Pio"
+    ],
+    "categorias": [
+      "Casa Sollievo della Sofferenza",
+      "Santa Maria delle Grazie (San Giovanni Rotondo)"
+    ],
+    "termos": [
+      "Casa Sollievo della Sofferenza",
+      "Santa Maria delle Grazie San Giovanni Rotondo",
+      "St. Peter's Square"
+    ],
+    "citacao": "Padre Pio"
+  },
+  "stories": {
+    "noite": {
+      "citacao": "A oração é a melhor arma que possuímos, uma chave que abre o coração de Deus.",
+      "autor": "PADRE PIO, CITADO POR JOÃO PAULO II · HOMILIA DA CANONIZAÇÃO, 16/6/2002"
+    }
+  },
+  "coordenadas": [
+    41.70712,
+    15.70303
+  ],
+  "visitar": {
+    "lugar": "Santuário de São Pio de Pietrelcina, com o túmulo de Padre Pio, ao lado da Casa Sollievo della Sofferenza",
+    "cidade": "San Giovanni Rotondo, Foggia, Itália"
+  },
+  "relato_completo": [
+    "Em 20 de janeiro de 2000, Matteo Pio Colella, de 7 anos, adoeceu em San Giovanni Rotondo, no sul da Itália. Foi levado à Casa Sollievo della Sofferenza, o hospital fundado por Padre Pio e inaugurado em 1956. O diagnóstico foi meningite fulminante, de origem bacteriana.",
+    "No dia seguinte, o menino entrou em coma. A infecção atingiu vários órgãos, entre eles os rins, a respiração e a coagulação do sangue. Os médicos o davam como perdido. A mãe, Maria Lucia, foi rezar no túmulo de Padre Pio, morto em 1968 e beatificado em 1999, pedindo a cura do filho.",
+    "Matteo se recuperou. Ao acordar, contou ter visto em sonho um velho de barba branca, com hábito marrom, que lhe disse que não se preocupasse, porque logo estaria curado. Falou também de três anjos. Anos depois, já adulto, resumiu: a cura tinha sido como a ressurreição de Lázaro.",
+    "O tribunal eclesiástico de Manfredonia-Vieste ouviu testemunhas e médicos entre 11 de junho e 17 de outubro de 2000. A documentação seguiu para a Congregação para as Causas dos Santos, cuja junta médica examinou o caso em novembro de 2001. Os consultores teólogos o aprovaram em 11 de dezembro, e os cardeais e bispos, em 18 de dezembro.",
+    "Em 20 de dezembro de 2001, na presença de João Paulo II, foi promulgado o decreto que reconhece o milagre atribuído à intercessão do beato Pio de Pietrelcina. A canonização foi celebrada na Praça de São Pedro em 16 de junho de 2002, diante de mais de 300 mil pessoas."
+  ],
+  "fontes": [
+    "Santa Sé — Padre Pio da Pietrelcina, biografia da canonização (16/6/2002)",
+    "Santa Sé — Homilia de João Paulo II na canonização de Padre Pio (16/6/2002)",
+    "ACI Prensa — Joven curado por el Padre Pío: \"Mi curación fue una resurrección como la de Lázaro\" (19/11/2018)",
+    "MeteoWeb — Il 23 settembre 1968 moriva Padre Pio: la guarigione che lo ha reso santo (23/9/2019)",
+    "The Irish Times — 300,000 pilgrims gather at Vatican for canonisation of Padre Pio (17/6/2002)",
+    "Independent Catholic News — Padre Pio soon to become saint (2001)",
+    "EWTN — Canonización del Padre Pío (VIS, 16/6/2002)"
+  ],
+  "fontes_links": [
+    "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20020616_padre-pio_it.html",
+    "https://www.vatican.va/content/john-paul-ii/pt/homilies/2002/documents/hf_jp-ii_hom_20020616_padre-pio.html",
+    "https://www.aciprensa.com/noticias/72920/joven-curado-por-el-padre-pio-mi-curacion-fue-una-resurreccion-como-la-de-lazaro",
+    "https://www.meteoweb.eu/2019/09/23-settembre-morte-padre-pio-miracolo-santificazione/1317503/",
+    "https://www.irishtimes.com/news/300-000-pilgrims-gather-at-vatican-for-canonisation-of-padre-pio-1.1060795",
+    "https://www.indcatholicnews.com/news/9846",
+    "https://www.ewtn.com/es/catolicismo/santos/canonizacion-del-padre-pio-15777"
+  ],
+  "videos": []
+}
