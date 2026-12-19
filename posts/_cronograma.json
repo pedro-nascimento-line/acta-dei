@@ -1,15 +1,6 @@
 {
-  "gerado_em": "2026-12-18",
+  "gerado_em": "2026-12-19",
   "dias": [
-    {
-      "data": "2026-12-18",
-      "dia_semana": "sex",
-      "tipo": "milagre",
-      "feed": "Buenos Aires, 1996: a hóstia analisada",
-      "id_milagre": "buenos_aires",
-      "santo_story": "São Gaciano de Tours",
-      "tambem_hoje": []
-    },
     {
       "data": "2026-12-19",
       "dia_semana": "sáb",
@@ -41,8 +32,8 @@
       "data": "2026-12-22",
       "dia_semana": "ter",
       "tipo": "milagre",
-      "feed": "Ronald Pytel: o coração que se refez",
-      "id_milagre": "faustina_pytel",
+      "feed": "Buenos Aires, 1996: a hóstia analisada",
+      "id_milagre": "buenos_aires",
       "santo_story": "Santa Francisca Xavier Cabrini (dia da morte)",
       "tambem_hoje": []
     },
@@ -59,8 +50,8 @@
       "data": "2026-12-24",
       "dia_semana": "qui",
       "tipo": "milagre",
-      "feed": "Mattheus, de Campo Grande: o milagre de Carlo Acutis",
-      "id_milagre": "acutis_mattheus",
+      "feed": "Ronald Pytel: o coração que se refez",
+      "id_milagre": "faustina_pytel",
       "santo_story": "Santos Antepassados de Jesus",
       "tambem_hoje": []
     },
@@ -77,8 +68,8 @@
       "data": "2026-12-26",
       "dia_semana": "sáb",
       "tipo": "milagre",
-      "feed": "Aparecida: a imagem encontrada no rio Paraíba",
-      "id_milagre": "aparecida",
+      "feed": "Mattheus, de Campo Grande: o milagre de Carlo Acutis",
+      "id_milagre": "acutis_mattheus",
       "santo_story": "Santo Estêvão, primeiro mártir",
       "tambem_hoje": []
     },
@@ -95,8 +86,8 @@
       "data": "2026-12-28",
       "dia_semana": "seg",
       "tipo": "milagre",
-      "feed": "O corpo de Santa Bernadette",
-      "id_milagre": "bernadette_corpo",
+      "feed": "Aparecida: a imagem encontrada no rio Paraíba",
+      "id_milagre": "aparecida",
       "santo_story": "Santos Inocentes, mártires",
       "tambem_hoje": []
     },
@@ -113,8 +104,8 @@
       "data": "2026-12-30",
       "dia_semana": "qua",
       "tipo": "milagre",
-      "feed": "Maurício Bruno: a visão recuperada e a primeira santa brasileira",
-      "id_milagre": "dulce_mauricio",
+      "feed": "O corpo de Santa Bernadette",
+      "id_milagre": "bernadette_corpo",
       "santo_story": "Sagrada Família (quando não há domingo na oitava)",
       "tambem_hoje": []
     },
@@ -140,8 +131,8 @@
       "data": "2027-01-02",
       "dia_semana": "sáb",
       "tipo": "milagre",
-      "feed": "Lourdes, cura nº 70: Irmã Bernadette Moriau",
-      "id_milagre": "lourdes_70",
+      "feed": "Maurício Bruno: a visão recuperada e a primeira santa brasileira",
+      "id_milagre": "dulce_mauricio",
       "santo_story": "São Basílio Magno e São Gregório Nazianzeno",
       "tambem_hoje": []
     },
@@ -158,8 +149,8 @@
       "data": "2027-01-04",
       "dia_semana": "seg",
       "tipo": "milagre",
-      "feed": "Tixtla, 2006",
-      "id_milagre": "tixtla",
+      "feed": "Lourdes, cura nº 70: Irmã Bernadette Moriau",
+      "id_milagre": "lourdes_70",
       "santo_story": "Santa Isabel Ana Seton",
       "tambem_hoje": []
     },
@@ -194,8 +185,8 @@
       "data": "2027-01-08",
       "dia_semana": "sex",
       "tipo": "milagre",
-      "feed": "A cura de Floribeth Mora e a canonização de João Paulo II",
-      "id_milagre": "jp2_floribeth",
+      "feed": "Tixtla, 2006",
+      "id_milagre": "tixtla",
       "santo_story": "São Severino de Nórica",
       "tambem_hoje": []
     },
@@ -230,8 +221,8 @@
       "data": "2027-01-12",
       "dia_semana": "ter",
       "tipo": "milagre",
-      "feed": "Irmã Marie Simon-Pierre: Parkinson e a beatificação de João Paulo II",
-      "id_milagre": "jp2_simon_pierre",
+      "feed": "A cura de Floribeth Mora e a canonização de João Paulo II",
+      "id_milagre": "jp2_floribeth",
       "santo_story": "Santa Margarida Bourgeoys",
       "tambem_hoje": []
     },
@@ -269,6 +260,15 @@
       "feed": "Nossa Senhora de Pontmain",
       "id_milagre": "pontmain",
       "santo_story": "São Marcelo I, papa",
+      "tambem_hoje": []
+    },
+    {
+      "data": "2027-01-17",
+      "dia_semana": "dom",
+      "tipo": "celebracao",
+      "feed": "Santo Antão, abade",
+      "id_milagre": null,
+      "santo_story": "Santo Antão, abade",
       "tambem_hoje": []
     }
   ]

@@ -1,0 +1,46 @@
+[
+  {
+    "arquivo": "reel_img_01.jpg",
+    "title": "File:Abbaye Saint-Victor Marseille - bell in arched opening - black and white - Marc Julien.jpg",
+    "licenca": "CC0",
+    "autor": "Marc-Julien-Photography",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AAbbaye%20Saint-Victor%20Marseille%20-%20bell%20in%20arched%20opening%20-%20black%20and%20white%20-%20Marc%20Julien.jpg",
+    "credito": "Marc-Julien-Photography · Wikimedia Commons · CC0",
+    "origem": "commons",
+    "cena": 1,
+    "termo": "Abbaye Saint-Victor de Marseille"
+  },
+  {
+    "arquivo": "reel_img_02.jpg",
+    "title": "File:Portrait of Pope Urban V Grimoard (by Henri Serrur) – Palais des Papes d'Avignon.jpg",
+    "licenca": "Public domain",
+    "autor": "Henri Auguste César Serrur",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3APortrait%20of%20Pope%20Urban%20V%20Grimoard%20%28by%20Henri%20Serrur%29%20%E2%80%93%20Palais%20des%20Papes%20d%27Avignon.jpg",
+    "credito": "Henri Auguste César Serrur · Wikimedia Commons · Public domain",
+    "origem": "commons",
+    "cena": 2,
+    "termo": "Ciborium Archbasilica of Saint John Lateran"
+  },
+  {
+    "arquivo": "reel_img_03.jpg",
+    "title": "File:\"Das Palais des Papes diente zwischen 1335 und 1430 als Residenz verschiedener Päpste\". 14.jpg",
+    "licenca": "CC BY-SA 4.0",
+    "autor": "Holger Uwe Schmitt",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3A%22Das%20Palais%20des%20Papes%20diente%20zwischen%201335%20und%201430%20als%20Residenz%20verschiedener%20P%C3%A4pste%22.%2014.jpg",
+    "credito": "Holger Uwe Schmitt · Wikimedia Commons · CC BY-SA 4.0",
+    "origem": "commons",
+    "cena": 3,
+    "termo": "Palais des Papes, Avignon"
+  },
+  {
+    "arquivo": "reel_img_04.jpg",
+    "title": "File:Avignon (palais des papes) gravure anonyme du début du XIX° s.jpg",
+    "licenca": "Public domain",
+    "autor": "Unknown authorUnknown author",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AAvignon%20%28palais%20des%20papes%29%20gravure%20anonyme%20du%20d%C3%A9but%20du%20XIX%C2%B0%20s.jpg",
+    "credito": "Unknown authorUnknown author · Wikimedia Commons · Public domain",
+    "origem": "commons",
+    "cena": 4,
+    "termo": "Pope Urban V"
+  }
+]
