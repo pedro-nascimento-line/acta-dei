@@ -1,0 +1,57 @@
+{
+  "tipo": "santo",
+  "titulo": "Urbano V, o papa que vestia o hábito de monge",
+  "subtitulo": "Avinhão e Roma · 1362-1370",
+  "status": null,
+  "imagem": "imagem.jpg",
+  "imagem_wikipedia": "en:Pope Urban V",
+  "imagem_busca": [
+    "Pope Urban V",
+    "Urbain V pape",
+    "Urbanus V"
+  ],
+  "reel": [
+    {
+      "kicker": "AVINHÃO, 1362",
+      "texto": "Eleito papa sem ser cardeal, o monge Guilherme de Grimoard não deixou o hábito beneditino nem no trono de Pedro.",
+      "imagem": "Pope Urban V"
+    },
+    {
+      "texto": "Nasceu em Grisac, no sul da França, por volta de mil trezentos e dez. Ensinou direito canônico e foi abade em Marselha.",
+      "imagem": "Abbaye Saint-Victor de Marseille"
+    },
+    {
+      "texto": "Em mil trezentos e sessenta e sete, deixou Avinhão e levou a corte papal de volta a Roma. Restaurou as basílicas.",
+      "imagem": "Ciborium Archbasilica of Saint John Lateran"
+    },
+    {
+      "texto": "Morreu em mil trezentos e setenta. Em mil oitocentos e setenta, Pio Nono aprovou seu culto na Santa Igreja Católica.",
+      "imagem": "Palais des Papes, Avignon"
+    }
+  ],
+  "imagens_reel": {
+    "artigos": [
+      "en:Pope Urban V",
+      "fr:Abbaye Saint-Victor de Marseille",
+      "en:Archbasilica of Saint John Lateran",
+      "en:Palais des Papes"
+    ],
+    "categorias": [
+      "Urban V",
+      "Abbaye Saint-Victor de Marseille",
+      "Ciborium of the Archbasilica of Saint John Lateran"
+    ],
+    "termos": [
+      "Pope Urban V",
+      "Urbain V",
+      "Saint-Victor Marseille abbey"
+    ],
+    "citacao": "Pope Urban V"
+  },
+  "stories": {
+    "noite": {
+      "citacao": "Todos os papas que levaram este nome foram santos.",
+      "autor": "URBANO V, AO ESCOLHER O NOME (1362), SEGUNDO A CATHOLIC ENCYCLOPEDIA"
+    }
+  }
+}
