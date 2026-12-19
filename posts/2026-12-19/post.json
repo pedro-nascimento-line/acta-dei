@@ -14,19 +14,19 @@
     {
       "kicker": "AVINHÃO, 1362",
       "texto": "Eleito papa sem ser cardeal, o monge Guilherme de Grimoard não deixou o hábito beneditino nem no trono de Pedro.",
-      "imagem": "Pope Urban V"
+      "imagem": "Portrait of Pope Urban V Grimoard Serrur"
     },
     {
       "texto": "Nasceu em Grisac, no sul da França, por volta de mil trezentos e dez. Ensinou direito canônico e foi abade em Marselha.",
-      "imagem": "Abbaye Saint-Victor de Marseille"
+      "imagem": "Abbaye Saint-Victor Marseille bell"
     },
     {
       "texto": "Em mil trezentos e sessenta e sete, deixou Avinhão e levou a corte papal de volta a Roma. Restaurou as basílicas.",
-      "imagem": "Ciborium Archbasilica of Saint John Lateran"
+      "imagem": "Simone dei crocifissi urbano V"
     },
     {
       "texto": "Morreu em mil trezentos e setenta. Em mil oitocentos e setenta, Pio Nono aprovou seu culto na Santa Igreja Católica.",
-      "imagem": "Palais des Papes, Avignon"
+      "imagem": "Avignon palais des papes gravure"
     }
   ],
   "imagens_reel": {
@@ -46,7 +46,13 @@
       "Urbain V",
       "Saint-Victor Marseille abbey"
     ],
-    "citacao": "Pope Urban V"
+    "citacao": "Pope Urban V",
+    "arquivos": [
+      "File:Portrait of Pope Urban V Grimoard (by Henri Serrur) – Palais des Papes d'Avignon.jpg",
+      "File:Abbaye Saint-Victor Marseille - bell in arched opening - black and white - Marc Julien.jpg",
+      "File:Simone dei crocifissi, urbano V, 1375 ca., forse dalla cattedrale di s. pietro 01 (cropped).jpg",
+      "File:Avignon (palais des papes) gravure anonyme du début du XIX° s.jpg"
+    ]
   },
   "stories": {
     "noite": {
@@ -54,5 +60,6 @@
       "autor": "URBANO V, AO ESCOLHER O NOME (1362), SEGUNDO A CATHOLIC ENCYCLOPEDIA"
     }
   },
-  "imagem_credito": "Sailko · Wikimedia Commons · Public domain"
+  "imagem_credito": "Sailko · Wikimedia Commons · Public domain",
+  "imagem_commons": "File:Simone dei crocifissi, urbano V, 1375 ca., forse dalla cattedrale di s. pietro 01 (cropped).jpg"
 }
