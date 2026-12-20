@@ -1,0 +1,46 @@
+[
+  {
+    "arquivo": "reel_img_01.jpg",
+    "title": "File:Bernat-bermejo fernando I castilla.jpg",
+    "licenca": "Public domain",
+    "autor": "Bartolomé Bermejo / Martín Bernat",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ABernat-bermejo%20fernando%20I%20castilla.jpg",
+    "credito": "Bartolomé Bermejo / Martín Bernat · Wikimedia Commons · Public domain",
+    "origem": "commons",
+    "cena": 1,
+    "termo": "Monasterio de San Millán de Yuso"
+  },
+  {
+    "arquivo": "reel_img_02.jpg",
+    "title": "File:Claustro de Santo Domingo de Silos. Galería sur.jpg",
+    "licenca": "CC BY 3.0",
+    "autor": "Jose Luis Filpo Cabana",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AClaustro%20de%20Santo%20Domingo%20de%20Silos.%20Galer%C3%ADa%20sur.jpg",
+    "credito": "Jose Luis Filpo Cabana · Wikimedia Commons · CC BY 3.0",
+    "origem": "commons",
+    "cena": 2,
+    "termo": "Claustro de Santo Domingo de Silos"
+  },
+  {
+    "arquivo": "reel_img_03.jpg",
+    "title": "File:B.Bermejo ret.St.Domingo Silos Ferran I Castella acollint el Sant 4134.jpg",
+    "licenca": "Public domain",
+    "autor": "Amadalvarez",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AB.Bermejo%20ret.St.Domingo%20Silos%20Ferran%20I%20Castella%20acollint%20el%20Sant%204134.jpg",
+    "credito": "Amadalvarez · Wikimedia Commons · Public domain",
+    "origem": "commons",
+    "cena": 3,
+    "termo": "Bartolomé Bermejo Santo Domingo de Silos"
+  },
+  {
+    "arquivo": "reel_img_04.jpg",
+    "title": "File:B.Bermejo ret.St.Domingo Silos taula central 4131.jpg",
+    "licenca": "Public domain",
+    "autor": "Amadalvarez",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AB.Bermejo%20ret.St.Domingo%20Silos%20taula%20central%204131.jpg",
+    "credito": "Amadalvarez · Wikimedia Commons · Public domain",
+    "origem": "commons",
+    "cena": 4,
+    "termo": "Dominic of Silos"
+  }
+]

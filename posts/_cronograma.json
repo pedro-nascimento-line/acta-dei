@@ -1,15 +1,6 @@
 {
-  "gerado_em": "2026-12-19",
+  "gerado_em": "2026-12-20",
   "dias": [
-    {
-      "data": "2026-12-19",
-      "dia_semana": "sáb",
-      "tipo": "santo",
-      "feed": "Beato Urbano V, papa",
-      "id_milagre": null,
-      "santo_story": "Beato Urbano V, papa",
-      "tambem_hoje": []
-    },
     {
       "data": "2026-12-20",
       "dia_semana": "dom",
@@ -269,6 +260,15 @@
       "feed": "Santo Antão, abade",
       "id_milagre": null,
       "santo_story": "Santo Antão, abade",
+      "tambem_hoje": []
+    },
+    {
+      "data": "2027-01-18",
+      "dia_semana": "seg",
+      "tipo": "milagre",
+      "feed": "A conversão de Alphonse Ratisbonne",
+      "id_milagre": "ratisbonne",
+      "santo_story": "Santa Margarida da Hungria",
       "tambem_hoje": []
     }
   ]
