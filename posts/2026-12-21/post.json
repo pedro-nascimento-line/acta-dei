@@ -1,0 +1,57 @@
+{
+  "tipo": "santo",
+  "titulo": "São Pedro Canísio, o catequista da Alemanha",
+  "subtitulo": "Nimega, Países Baixos · 1521-1597",
+  "status": null,
+  "imagem": "imagem.jpg",
+  "imagem_wikipedia": "en:Peter Canisius",
+  "imagem_busca": [
+    "Petrus Canisius",
+    "Peter Canisius portrait",
+    "Saint Peter Canisius"
+  ],
+  "reel": [
+    {
+      "kicker": "ALEMANHA, SÉCULO XVI",
+      "texto": "Seu catecismo teve cerca de duzentas edições enquanto ele vivia. Na Alemanha, o livro era chamado só de o Canísio.",
+      "imagem": "Summa doctrinae christianae Canisius"
+    },
+    {
+      "texto": "Nasceu em Nimega, em mil quinhentos e vinte e um, e entrou na Companhia de Jesus em Mogúncia, aos vinte e dois anos.",
+      "imagem": "Sint-Stevenskerk Nijmegen"
+    },
+    {
+      "texto": "Ensinou em Ingolstadt, pregou na catedral de Viena e em Augsburgo, fundou colégios e recusou ser bispo de Viena.",
+      "imagem": "Stephansdom Wien"
+    },
+    {
+      "texto": "Em mil novecentos e vinte e cinco, Pio Onze o canonizou e o declarou Doutor da Santa Igreja Católica.",
+      "imagem": "Église Saint-Michel Fribourg"
+    }
+  ],
+  "imagens_reel": {
+    "artigos": [
+      "en:Peter Canisius",
+      "de:Petrus Canisius",
+      "en:St. Stephen's Cathedral, Vienna",
+      "en:Collège Saint-Michel"
+    ],
+    "categorias": [
+      "Petrus Canisius",
+      "Peter Canisius",
+      "Église Saint-Michel (Fribourg)"
+    ],
+    "termos": [
+      "Petrus Canisius",
+      "Canisius Fribourg",
+      "Canisius catechismus"
+    ],
+    "citacao": "Petrus Canisius"
+  },
+  "stories": {
+    "noite": {
+      "citacao": "É característica para a espiritualidade de são Canísio uma profunda amizade pessoal com Jesus.",
+      "autor": "BENTO XVI, AUDIÊNCIA GERAL DE 9 DE FEVEREIRO DE 2011"
+    }
+  }
+}
