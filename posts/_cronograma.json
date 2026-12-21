@@ -1,15 +1,6 @@
 {
-  "gerado_em": "2026-12-20",
+  "gerado_em": "2026-12-21",
   "dias": [
-    {
-      "data": "2026-12-20",
-      "dia_semana": "dom",
-      "tipo": "celebracao",
-      "feed": "São Domingos de Silos",
-      "id_milagre": null,
-      "santo_story": "São Domingos de Silos",
-      "tambem_hoje": []
-    },
     {
       "data": "2026-12-21",
       "dia_semana": "seg",
@@ -269,6 +260,15 @@
       "feed": "A conversão de Alphonse Ratisbonne",
       "id_milagre": "ratisbonne",
       "santo_story": "Santa Margarida da Hungria",
+      "tambem_hoje": []
+    },
+    {
+      "data": "2027-01-19",
+      "dia_semana": "ter",
+      "tipo": "santo",
+      "feed": "São Canuto, rei",
+      "id_milagre": null,
+      "santo_story": "São Canuto, rei",
       "tambem_hoje": []
     }
   ]
