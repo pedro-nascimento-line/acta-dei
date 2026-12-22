@@ -1,0 +1,92 @@
+{
+  "tipo": "milagre",
+  "titulo": "Ronald Pytel: o coração que se refez",
+  "subtitulo": "Baltimore, Estados Unidos · outubro de 1995",
+  "status": "reconhecido",
+  "id_milagre": "faustina_pytel",
+  "imagem": "imagem.jpg",
+  "imagem_wikipedia": "en:Faustina Kowalska",
+  "imagem_busca": [
+    "Faustina Kowalska",
+    "Saint Faustina Kowalska",
+    "Maria Faustyna Kowalska"
+  ],
+  "reel": [
+    {
+      "kicker": "BALTIMORE, 1995",
+      "texto": "Um padre de Baltimore tinha o coração gravemente lesado. Os médicos diziam que ele não voltaria a ter uma vida normal.",
+      "imagem": "Holy Rosary Church (Baltimore)"
+    },
+    {
+      "texto": "Ronald Pytel rezou diante de uma relíquia de Faustina em outubro de mil novecentos e noventa e cinco, na festa dela.",
+      "imagem": "Faustina Kowalska"
+    },
+    {
+      "texto": "Um mês depois, o cardiologista do hospital Johns Hopkins repetiu o exame e disse: seu coração está normal.",
+      "imagem": "Johns Hopkins Hospital"
+    },
+    {
+      "texto": "Em dezembro de mil novecentos e noventa e nove, a Santa Sé reconheceu o milagre. Em dois mil, Faustina foi canonizada.",
+      "imagem": "Sanctuary of Divine Mercy, Kraków"
+    }
+  ],
+  "imagens_reel": {
+    "artigos": [
+      "en:Holy Rosary Church (Baltimore)",
+      "en:Faustina Kowalska",
+      "en:Johns Hopkins Hospital",
+      "en:Divine Mercy Sanctuary, Kraków"
+    ],
+    "categorias": [
+      "Holy Rosary Church (Baltimore, Maryland)",
+      "Faustina Kowalska",
+      "Divine Mercy Sanctuary in Kraków"
+    ],
+    "termos": [
+      "Holy Rosary Church Baltimore",
+      "Johns Hopkins Hospital",
+      "Divine Mercy Sanctuary Kraków"
+    ],
+    "citacao": "Faustina Kowalska"
+  },
+  "stories": {
+    "noite": {
+      "citacao": "A humanidade não encontrará paz enquanto não se voltar com confiança para a misericórdia divina.",
+      "autor": "JOÃO PAULO II, CITANDO O DIÁRIO DE SANTA FAUSTINA · HOMILIA DA CANONIZAÇÃO, 30/4/2000"
+    }
+  },
+  "coordenadas": [
+    39.28657,
+    -76.58727
+  ],
+  "visitar": {
+    "lugar": "Igreja do Santo Rosário (Holy Rosary), santuário arquidiocesano da Divina Misericórdia",
+    "cidade": "Baltimore, Maryland, Estados Unidos"
+  },
+  "relato_completo": [
+    "Em 1995, o padre Ronald Pytel era pároco da igreja do Santo Rosário, paróquia de origem polonesa no bairro de Fells Point, em Baltimore, nos Estados Unidos. Naquele ano, exames mostraram uma doença grave da válvula aórtica, com insuficiência cardíaca. Em junho, foi operado no Hospital Johns Hopkins, mas o ventrículo esquerdo continuou seriamente lesado.",
+    "O cardiologista Nicholas Fortuin, do Johns Hopkins, acompanhava o caso. Segundo o relato de Pytel, o prognóstico era de que ele não voltaria a ter uma vida normal.",
+    "Em 5 de outubro de 1995, festa da então beata Faustina Kowalska, a paróquia, santuário da Divina Misericórdia na arquidiocese, celebrou a data com orações e missa. Pytel venerou uma relíquia de Faustina.",
+    "Em 9 de novembro de 1995, Fortuin repetiu o ecocardiograma e disse a ele: \"Seu coração está normal\". Pytel resumiu: \"Sei no meu coração que Faustina pôs uma palavra junto a Jesus\".",
+    "O caso foi instruído em Baltimore e enviado a Roma. Em 16 de novembro de 1999, os médicos da Congregação para as Causas dos Santos concluíram que não havia explicação médica para a cura. Em 20 de dezembro de 1999 foi promulgado o decreto do milagre. João Paulo II canonizou Faustina em 30 de abril de 2000, na Praça de São Pedro. Pytel morreu de câncer em 3 de novembro de 2003."
+  ],
+  "fontes": [
+    "Santa Sé — Homilia de João Paulo II na canonização de Santa Faustina (30/4/2000)",
+    "Santa Sé — Biografia de Maria Faustina Kowalska (canonização, 2000)",
+    "Santa Sé, Jubileu 2000 — \"Ronald, il tuo cuore è normale\" (D. Murgia)",
+    "Irmãs de Nossa Senhora da Misericórdia — testemunho de Ronald Pytel (Orędzie Miłosierdzia 34, 2000)",
+    "Marian Fathers — Proof that 'Miracles Do Happen' (Marian Helper, 2000)",
+    "National Catholic Register — 'Jesus, We Trust in You' (18/4/2004)",
+    "Catholic Review (Arquidiocese de Baltimore) — Celebrating Divine Mercy (15/4/2010)"
+  ],
+  "fontes_links": [
+    "https://www.vatican.va/content/john-paul-ii/en/homilies/2000/documents/hf_jp-ii_hom_20000430_faustina.html",
+    "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20000430_faustina_po.html",
+    "https://www.vatican.va/jubilee_2000/pilgrim/documents/ju_gp_30042000_p-4b_it.html",
+    "https://sisterfaustina.org/node/60",
+    "https://www.thedivinemercy.org/node/100003879",
+    "https://www.ncregister.com/features/jesus-we-trust-in-you",
+    "https://catholicreview.org/celebrating-divine-mercy-catholics-come-together-at-holy-rosary/"
+  ],
+  "videos": []
+}
