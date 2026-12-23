@@ -1,0 +1,57 @@
+{
+  "tipo": "santo",
+  "titulo": "São João Câncio, o professor de Cracóvia",
+  "subtitulo": "Kęty, Polônia · 1390-1473",
+  "status": null,
+  "imagem": "imagem.jpg",
+  "imagem_wikipedia": "en:John Cantius",
+  "imagem_busca": [
+    "Jan Kanty",
+    "Saint John Cantius",
+    "Święty Jan Kanty"
+  ],
+  "reel": [
+    {
+      "kicker": "CRACÓVIA, SÉCULO XV",
+      "texto": "Foi quatro vezes a Roma a pé e dava aos pobres quase tudo o que tinha. Era professor na universidade de Cracóvia.",
+      "imagem": "Collegium Maius Kraków"
+    },
+    {
+      "texto": "Nasceu em Kęty, perto de Cracóvia, por volta de mil trezentos e noventa, e estudou na Academia de Cracóvia.",
+      "imagem": "Kęty"
+    },
+    {
+      "texto": "Dirigiu a escola do mosteiro de Miechów, ensinou filosofia e teologia e fez uma peregrinação a Jerusalém.",
+      "imagem": "Bazylika Grobu Bożego w Miechowie"
+    },
+    {
+      "texto": "Morreu em mil quatrocentos e setenta e três. Clemente Treze o canonizou em mil setecentos e sessenta e sete.",
+      "imagem": "Kolegiata św. Anny w Krakowie"
+    }
+  ],
+  "imagens_reel": {
+    "artigos": [
+      "en:John Cantius",
+      "pl:Jan Kanty",
+      "pl:Kolegiata św. Anny w Krakowie",
+      "en:Collegium Maius"
+    ],
+    "categorias": [
+      "John Cantius",
+      "Saint Anne's Church, Kraków",
+      "Collegium Maius"
+    ],
+    "termos": [
+      "Jan Kanty",
+      "Jan z Kęt",
+      "Kolegiata św. Anny Kraków"
+    ],
+    "citacao": "Jan Kanty"
+  },
+  "stories": {
+    "noite": {
+      "citacao": "O fiel patrocínio de São João de Kęty, que foi professor aqui há mais de quinhentos anos.",
+      "autor": "SÃO JOÃO PAULO II, CRACÓVIA, 8 DE JUNHO DE 1979"
+    }
+  }
+}
