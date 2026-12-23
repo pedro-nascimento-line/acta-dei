@@ -1,0 +1,107 @@
+{
+ "slug": "sao-joao-cancio",
+ "tipo": "santo",
+ "data": "2026-12-23",
+ "titulo": "São João Câncio, o professor de Cracóvia",
+ "selo": "Santo · memória em 23 de dezembro",
+ "sub": "Kęty, c. 1390 · Cracóvia, 24 de dezembro de 1473",
+ "descricao": "Padre e professor da Universidade de Cracóvia no século XV, foi quatro vezes a Roma a pé e ficou lembrado pela caridade com os pobres. Canonizado em 1767.",
+ "resumo": "João Câncio nasceu em Kęty, perto de Cracóvia, por volta de 1390. Estudou e ensinou durante quase toda a vida na Universidade de Cracóvia, primeiro filosofia, depois teologia. Foi quatro vezes a Roma a pé e uma vez a Jerusalém, e dava aos pobres quase tudo o que tinha. Morreu em 24 de dezembro de 1473 e foi sepultado na igreja de Santa Ana, onde estão suas relíquias. Clemente XIII o canonizou em 1767.",
+ "cartao": {
+  "meta": "Cracóvia, Polônia · 1473",
+  "texto": "Professor da Universidade de Cracóvia por décadas, foi quatro vezes a Roma a pé e dava aos pobres a própria roupa."
+ },
+ "capa": {
+  "img": "/posts/2026-12-23/imagem.jpg",
+  "credito": "Estátua de São João Câncio no Collegium Maius, Cracóvia · S. Woźniak (Flickr: mik Krakow) · Wikimedia Commons · CC BY-SA 2.0",
+  "pos": "center 20%"
+ },
+ "secoes": [
+  {
+   "id": "quem-foi",
+   "titulo": "Quem foi",
+   "html": "<p>João Câncio é a forma portuguesa de Jan Kanty, o nome polonês do padre que a tradição chama também de João de Kęty, a cidade onde nasceu. Kęty fica no sul da Polônia, entre Cracóvia e Bielsko-Biała, na antiga diocese de Cracóvia.</p><p>A data de nascimento não é segura. O Estado da Cidade do Vaticano, a EWTN e a New Catholic Encyclopedia indicam 1390. A Catholic Encyclopedia de 1910 dava 1412, ou 1403. As fontes mais recentes ficam com 1390.</p><p>Viveu quase toda a vida no mesmo lugar: a Universidade de Cracóvia, fundada no século XIV e refundada em 1400, hoje Universidade Jaguelônica. Foi aluno, mestre, decano e professor ali.</p>"
+  },
+  {
+   "id": "estudos",
+   "titulo": "Os estudos e a escola de Miechów",
+   "html": "<p>Segundo a New Catholic Encyclopedia e a Enciclopédia Lituana Universal, matriculou-se na universidade em 1413. Estudou artes liberais e filosofia e obteve o grau de mestre poucos anos depois; as fontes falam em 1417 ou 1418. Foi ordenado sacerdote. A data da ordenação varia conforme a fonte.</p><p>Entre 1421 e 1429 viveu em Miechów, a cerca de 40 quilômetros ao norte de Cracóvia. Ali dirigiu a escola ligada ao mosteiro dos cônegos regulares do Santo Sepulcro. Essa etapa aparece no site do Estado da Cidade do Vaticano, no National Catholic Register e na Enciclopédia Lituana.</p>"
+  },
+  {
+   "id": "professor",
+   "titulo": "Professor em Cracóvia",
+   "html": "<p>Em 1429 voltou a Cracóvia para ensinar na Faculdade de Artes. Lecionou filosofia. Foi decano da faculdade em 1432 e de novo no fim da década, segundo o Vaticano e a New Catholic Encyclopedia.</p><p>Ao mesmo tempo estudou teologia. Chegou ao grau de mestre em teologia em 1443 e passou a ensinar na Faculdade de Teologia, que foi o seu ofício nos últimos anos. Foi também cônego da colegiada de São Floriano, em Cracóvia.</p><p>Por um período deixou a cátedra para ser pároco em Olkusz, cidade mineira a oeste de Cracóvia. As fontes não concordam sobre o motivo. A Enciclopédia Católica diz que ele deixou a paróquia por temor da responsabilidade pelas almas; a EWTN diz que fora afastado da universidade por adversários. Ambas registram que depois voltou a ensinar.</p><h3>O copista</h3><p>Como muitos professores da época, copiava livros à mão. Copiou obras de teologia e dos Santos Padres, além das próprias aulas. Parte desses manuscritos está hoje na Biblioteca Apostólica Vaticana; outros ficaram em Cracóvia.</p>"
+  },
+  {
+   "id": "peregrino",
+   "titulo": "O peregrino e a caridade",
+   "html": "<p>Foi quatro vezes a Roma, sempre a pé, segundo a Enciclopédia Católica, o Estado da Cidade do Vaticano e a EWTN. Fez também uma peregrinação à Terra Santa e chegou a Jerusalém.</p><p>As fontes insistem num ponto: a caridade com os pobres. Dava o dinheiro e a roupa que tinha, e guardava só o necessário. Vivia com austeridade, jejuava e não comia carne.</p>"
+  },
+  {
+   "id": "morte",
+   "titulo": "Morte e culto",
+   "html": "<p>Morreu em Cracóvia em 24 de dezembro de 1473, véspera do Natal. Foi sepultado na igreja de Santa Ana, a igreja da universidade. A Enciclopédia Católica e a Enciclopédia Lituana registram que já tinha fama de milagres em vida e que os relatos se multiplicaram junto ao túmulo.</p><p>A igreja de Santa Ana que se vê hoje é barroca, projetada por Tylman van Gameren. No transepto fica a confissão com as relíquias do santo. Em 1997, João Paulo II descreveu o sarcófago do Mestre João, sustentado nos ombros por figuras que representam as quatro faculdades tradicionais: Medicina, Direito, Filosofia e Teologia.</p>"
+  },
+  {
+   "id": "altares",
+   "titulo": "Beatificação e canonização",
+   "html": "<p>As fontes divergem quanto à beatificação. O site oficial da Małopolska indica 1680; o Estado da Cidade do Vaticano e a New Catholic Encyclopedia, 1690.</p><p>A canonização foi celebrada em Roma em 1767, pelo papa Clemente XIII, como registram a Enciclopédia Católica e o Estado da Cidade do Vaticano.</p><p>A memória era celebrada em 20 de outubro. Com a reforma do calendário romano depois do Concílio Vaticano II, passou para 23 de dezembro, perto do dia da morte, que coincide com a véspera do Natal. É memória facultativa no Calendário Romano Geral. É padroeiro de Cracóvia e da arquidiocese, da cidade de Kęty, dos professores e dos estudantes, e um dos padroeiros da Polônia.</p>"
+  },
+  {
+   "id": "imagens",
+   "titulo": "Como reconhecer nas imagens",
+   "html": "<p>Aparece de dois modos. Como padre, de batina, capa e barrete; como professor, de toga acadêmica e barrete de doutor, às vezes com a gola de arminho, como na imagem vestida de Kęty desta página.</p><p>A cena mais comum é a do jarro quebrado: o leite derramado de uma mulher pobre e o jarro que, ao toque do santo, volta inteiro. Também é frequente vê-lo dando roupa ou sapatos a um pobre. No Collegium Maius, o prédio mais antigo da universidade, a estátua de madeira policromada da capa desta página o mostra ajoelhado, com a mão no peito.</p>"
+  }
+ ],
+ "decisao": "Canonizado por Clemente XIII em 1767. Memória facultativa em 23 de dezembro no Calendário Romano Geral (antes, 20 de outubro). Relíquias na Igreja Colegiada Acadêmica de Santa Ana, em Cracóvia.",
+ "decisao_extra": "<p>Em 8 de junho de 1979, na primeira viagem como papa à Polônia, São João Paulo II falou aos estudantes e professores da Faculdade Pontifícia de Teologia de Cracóvia e lembrou <i>o fiel patrocínio de São João de Kęty, que foi professor aqui há mais de quinhentos anos</i>. Em 8 de junho de 1997, na igreja de Santa Ana, voltou ao tema diante dos reitores das universidades polonesas, ao lado do sarcófago do santo.</p><p>Em 2026, o dia 23 de dezembro cai na quarta-feira da 4ª semana do Advento.</p>",
+ "linha": [
+  ["c. 1390", "Nasce em Kęty, perto de Cracóvia."],
+  ["1413", "Matricula-se na Universidade de Cracóvia."],
+  ["1421-1429", "Dirige a escola do mosteiro do Santo Sepulcro, em Miechów."],
+  ["1429", "Volta a Cracóvia para ensinar filosofia na Faculdade de Artes."],
+  ["1432", "Decano da Faculdade de Artes."],
+  ["1443", "Mestre em teologia; passa a ensinar na Faculdade de Teologia."],
+  ["24/12/1473", "Morre em Cracóvia; sepultado na igreja de Santa Ana."],
+  ["1680 ou 1690", "Beatificação (as fontes divergem quanto ao ano)."],
+  ["1767", "Canonizado por Clemente XIII."],
+  ["8/6/1979", "João Paulo II lembra o santo professor em Cracóvia."]
+ ],
+ "galeria": [
+  {"img": "/posts/2026-12-23/reel_img_01.jpg", "alt": "Imagem vestida de São João Câncio com toga preta e vermelha de professor, gola de arminho e barrete, em Kęty", "credito": "Imagem de São João Câncio, Kęty · Januszk57 · Wikimedia Commons · CC BY-SA 4.0"},
+  {"img": "/posts/2026-12-23/reel_img_02.jpg", "alt": "Nave barroca da igreja de Santa Ana, em Cracóvia, com o altar e o túmulo de São João Câncio ao fundo", "credito": "Igreja de Santa Ana, Cracóvia, com o túmulo de São João Câncio · Zygmunt Put Zetpe0202 · Wikimedia Commons · CC BY-SA 4.0"},
+  {"img": "/posts/2026-12-23/reel_img_03.jpg", "alt": "Busto-relicário de São João Câncio entre duas estátuas brancas, com flores, na igreja de Santa Ana", "credito": "Relíquias de São João Câncio na igreja de Santa Ana, Cracóvia · Donszakal · Wikimedia Commons · CC BY 4.0"}
+ ],
+ "videos": [],
+ "visitar": {
+  "html": "<p><b>Igreja Colegiada Acadêmica de Santa Ana</b> (Kolegiata Akademicka św. Anny), rua Świętej Anny, no centro histórico de Cracóvia, a poucos passos do Collegium Maius e da praça do Mercado. É a igreja da Universidade Jaguelônica. As relíquias de São João Câncio estão na confissão do transepto, com o sarcófago sustentado por figuras das quatro faculdades. Confirme os horários antes da visita.</p><p><b>Collegium Maius</b>, rua Jagiellońska, o prédio mais antigo da universidade, hoje museu. Ali fica a estátua de madeira do santo ajoelhado que abre esta página.</p><p>Em <b>Kęty</b>, a cidade natal, há várias imagens do santo; ele é o padroeiro da cidade.</p>",
+  "maps": "Kolegiata+%C5%9Bw.+Anny+Krak%C3%B3w"
+ },
+ "faq": [
+  ["Quem foi São João Câncio?", "Um padre polonês do século XV, nascido em Kęty por volta de 1390, que ensinou filosofia e teologia na Universidade de Cracóvia por décadas. Ficou conhecido pela caridade com os pobres e pelas peregrinações a pé."],
+  ["Quando é o dia de São João Câncio?", "Em 23 de dezembro, memória facultativa no Calendário Romano Geral. Ele morreu em 24 de dezembro de 1473. Antes da reforma do calendário, a festa era em 20 de outubro."],
+  ["Onde está o corpo de São João Câncio?", "Na Igreja Colegiada Acadêmica de Santa Ana, em Cracóvia, a igreja da Universidade Jaguelônica."],
+  ["São João Câncio é padroeiro de quê?", "Da cidade e da arquidiocese de Cracóvia, de Kęty, dos professores e estudantes. É também um dos padroeiros da Polônia."],
+  ["Por que ele é chamado também de João de Kęty?", "Porque nasceu em Kęty. Câncio vem da forma latina Cantius, derivada do nome da cidade."]
+ ],
+ "fontes": [
+  "Estado da Cidade do Vaticano — <a href='https://vaticanstate.va/en/state-and-government/general-informations/saint-of-the-day/3327-december-23-saint-john-of-kety.html'>December 23: Saint John of Kęty</a> (santo do dia).",
+  "Santa Sé — São João Paulo II, <a href='https://www.vatican.va/content/john-paul-ii/en/speeches/1979/june/documents/hf_jp-ii_spe_19790608_polonia-cracovia-teologia.html'>discurso à Faculdade Pontifícia de Teologia de Cracóvia, 8 de junho de 1979</a>.",
+  "Santa Sé — São João Paulo II, <a href='https://www.vatican.va/content/john-paul-ii/en/speeches/1997/june/documents/hf_jp-ii_spe_19970608_ato-academico.html'>encontro com os reitores das universidades polonesas, igreja de Santa Ana, 8 de junho de 1997</a>.",
+  "Catholic Encyclopedia (1910), J. Godrycz — <a href='https://www.newadvent.org/cathen/08451b.htm'>St. John Cantius</a> (New Advent).",
+  "New Catholic Encyclopedia — <a href='https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/john-cantius-st'>John Cantius, St.</a> (Encyclopedia.com).",
+  "EWTN — <a href='https://www.ewtn.com/learn/saints/john-of-kanty'>St. John of Kanty</a>.",
+  "National Catholic Register — John Grondelski, <a href='https://www.ncregister.com/blog/st-john-cantius-jan-kanty-pray-for-us'>St. John Cantius (Jan Kanty), Pray for Us</a>, 23 de dezembro de 2022.",
+  "Visuotinė lietuvių enciklopedija — <a href='https://www.vle.lt/straipsnis/jonas-kentietis/'>Jonas Kentietis</a>.",
+  "Visit Małopolska — <a href='https://visitmalopolska.pl/en/-/sw-jan-kanty'>St. John of Kanty</a> e <a href='https://visitmalopolska.pl/en/obiekt/-/poi/kolegiata-akademicka-sw-anny-w-krakowie'>Academic Collegiate Church of St. Anne in Krakow</a>."
+ ],
+ "ficha": [
+  ["Nascimento", "c. 1390, Kęty (Polônia)"],
+  ["Ofício", "Padre, professor de filosofia e teologia em Cracóvia"],
+  ["Morte", "24 de dezembro de 1473, Cracóvia"],
+  ["Canonização", "1767, Clemente XIII"],
+  ["Memória", "23 de dezembro (antes, 20 de outubro)"],
+  ["Relíquias", "Igreja de Santa Ana, Cracóvia"]
+ ],
+ "relacionados": ["santo-alberto-magno", "sao-pedro-canisio"]
+}
