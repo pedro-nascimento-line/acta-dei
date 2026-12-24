@@ -1,0 +1,92 @@
+{
+  "tipo": "milagre",
+  "titulo": "Matheus e o milagre de Carlo Acutis",
+  "subtitulo": "Campo Grande, Brasil · 12 de outubro de 2013",
+  "status": "reconhecido",
+  "id_milagre": "acutis_mattheus",
+  "imagem": "imagem.jpg",
+  "imagem_wikipedia": "en:Carlo Acutis",
+  "imagem_busca": [
+    "Carlo Acutis",
+    "Tomb of Carlo Acutis",
+    "Santuario della Spogliazione"
+  ],
+  "reel": [
+    {
+      "kicker": "CAMPO GRANDE, 2013",
+      "texto": "Um menino de três anos vomitava quase tudo o que comia. Tinha uma malformação rara no pâncreas.",
+      "imagem": "Campo Grande (Mato Grosso do Sul)"
+    },
+    {
+      "texto": "Numa missa de doze de outubro, ele tocou uma relíquia de Carlo Acutis e pediu, em voz alta, para parar de vomitar.",
+      "imagem": "Carlo Acutis"
+    },
+    {
+      "texto": "Depois da missa, pediu comida e comeu sem vomitar. O caso foi estudado em Campo Grande e depois em Roma.",
+      "imagem": "Palazzo delle Congregazioni"
+    },
+    {
+      "texto": "Em dois mil e vinte, a Santa Sé reconheceu o milagre. Carlo foi beatificado em Assis e, cinco anos depois, canonizado.",
+      "imagem": "Santuario della Spogliazione"
+    }
+  ],
+  "imagens_reel": {
+    "artigos": [
+      "en:Carlo Acutis",
+      "pt:Campo Grande (Mato Grosso do Sul)",
+      "it:Santuario della Spogliazione",
+      "en:Basilica of San Francesco d'Assisi"
+    ],
+    "categorias": [
+      "Carlo Acutis",
+      "Santuario della Spogliazione (Assisi)",
+      "Basilica of San Francesco (Assisi)"
+    ],
+    "termos": [
+      "Carlo Acutis",
+      "Tomb of Carlo Acutis Assisi",
+      "Santuario della Spogliazione"
+    ],
+    "citacao": "Carlo Acutis"
+  },
+  "stories": {
+    "noite": {
+      "citacao": "Diante do sol, bronzeamos. Diante da Eucaristia, torna-se santo!",
+      "autor": "SÃO CARLO ACUTIS, CITADO POR LEÃO XIV · HOMILIA DA CANONIZAÇÃO, 7/9/2025"
+    }
+  },
+  "coordenadas": [
+    -20.44278,
+    -54.64639
+  ],
+  "visitar": {
+    "lugar": "Santuário Nossa Senhora Aparecida e São Carlo Acutis (Capela do Milagre), Vila Margarida",
+    "cidade": "Campo Grande, Mato Grosso do Sul, Brasil"
+  },
+  "relato_completo": [
+    "Matheus Lins Vianna nasceu com pâncreas anular, uma malformação congênita rara: um anel de tecido do pâncreas aperta o duodeno. Aos três anos, vomitava com frequência, não conseguia se alimentar direito e estava abaixo do peso. A família morava em Campo Grande, capital de Mato Grosso do Sul.",
+    "O padre Marcelo Tenório, da paróquia São Sebastião, conheceu a história de Carlo Acutis, jovem italiano morto de leucemia em 2006, e recebeu da família dele uma relíquia: um fragmento de tecido de uma camiseta. A mãe de Matheus, Luciana Vianna, passou a rezar pedindo a intercessão de Carlo.",
+    "Em 12 de outubro de 2013, festa de Nossa Senhora Aparecida e sétimo aniversário da morte de Carlo, a relíquia foi apresentada numa missa na capela Nossa Senhora Aparecida, ligada à paróquia. Levado pelo avô, Matheus tocou a relíquia e pediu, em voz alta, para parar de vomitar. Depois da missa, pediu comida e comeu uma refeição inteira sem vomitar.",
+    "O caso foi instruído em Campo Grande e enviado à Congregação para as Causas dos Santos. Em 21 de fevereiro de 2020, o papa Francisco autorizou a promulgação do decreto sobre o milagre atribuído à intercessão de Carlo Acutis. A beatificação foi em 10 de outubro de 2020, na Basílica de São Francisco, em Assis.",
+    "Um segundo milagre, a cura de uma estudante costarriquenha ferida num acidente de bicicleta em Florença, foi reconhecido em 23 de maio de 2024. Leão XIV canonizou Carlo Acutis em 7 de setembro de 2025, na Praça de São Pedro. Em 12 de outubro de 2025, a capela de Campo Grande foi elevada a santuário pelo arcebispo Dom Dimas Lara Barbosa."
+  ],
+  "fontes": [
+    "Sala de Imprensa da Santa Sé — Promulgação de decretos da Congregação para as Causas dos Santos (22/2/2020)",
+    "Santa Sé — Homilia de Leão XIV na canonização de Pier Giorgio Frassati e Carlo Acutis (7/9/2025)",
+    "ACI Prensa — Carlo Acutis: este es el milagro que lo hará beato (9/10/2020)",
+    "Gazeta do Povo — A história do milagre do menino brasileiro curado (23/4/2025)",
+    "Vatican News — Faithful in Brazil venerate relic of Carlo Acutis in Campo Grande (3/9/2025)",
+    "Correio do Estado — Ligação de Carlo Acutis com Campo Grande começou em 2011 (5/9/2025)",
+    "Vatican News — Pope Francis approves miracle for Blessed Carlo Acutis (23/5/2024)"
+  ],
+  "fontes_links": [
+    "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2020/02/22/200222a.html",
+    "https://www.vatican.va/content/leo-xiv/pt/homilies/2025/documents/20250907-omelia-frassati-acutis.html",
+    "https://www.aciprensa.com/noticias/79870/carlo-acutis-este-es-el-milagro-que-lo-hara-beato",
+    "https://www.gazetadopovo.com.br/brasil/historia-milagre-menino-brasileiro-curado-pelo-primeiro-santo-era-digital-carlo-acutis/",
+    "https://www.vaticannews.va/en/church/news/2025-09/faithful-in-brazil-venerate-relic-carlo-acutis-in-campo-grande.html",
+    "https://correiodoestado.com.br/cidades/ligacao-de-carlo-acutis-com-campo-grande-comecou-em-2011/453877/",
+    "https://www.vaticannews.va/en/pope/news/2024-05/pope-francis-saints-decrees-miracle-acutis-allamano.html"
+  ],
+  "videos": []
+}
