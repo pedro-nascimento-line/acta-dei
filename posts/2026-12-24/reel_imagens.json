@@ -1,16 +1,5 @@
 [
   {
-    "arquivo": "reel_img_00.jpg",
-    "title": "File:Feira central1.JPG",
-    "licenca": "CC BY-SA 3.0",
-    "autor": "Thiago Costa",
-    "pagina": "https://commons.wikimedia.org/wiki/File%3AFeira%20central1.JPG",
-    "credito": "Thiago Costa · Wikimedia Commons · CC BY-SA 3.0",
-    "origem": "commons",
-    "cena": 0,
-    "termo": "Campo Grande (Mato Grosso do Sul)"
-  },
-  {
     "arquivo": "reel_img_01.jpg",
     "title": "File:Kenotaf Carla Acutis.jpg",
     "licenca": "CC BY-SA 4.0",
@@ -23,11 +12,11 @@
   },
   {
     "arquivo": "reel_img_02.jpg",
-    "title": "File:Tomba Carlo Acutis.jpg",
-    "licenca": "CC BY-SA 4.0",
-    "autor": "Dulceridentem",
-    "pagina": "https://commons.wikimedia.org/wiki/File%3ATomba%20Carlo%20Acutis.jpg",
-    "credito": "Dulceridentem · Wikimedia Commons · CC BY-SA 4.0",
+    "title": "File:Feira central1.JPG",
+    "licenca": "CC BY-SA 3.0",
+    "autor": "Thiago Costa",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AFeira%20central1.JPG",
+    "credito": "Thiago Costa · Wikimedia Commons · CC BY-SA 3.0",
     "origem": "commons",
     "cena": 2,
     "termo": "Palazzo delle Congregazioni"
