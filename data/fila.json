@@ -1,5 +1,5 @@
 {
- "gerada_em": "2026-12-23",
+ "gerada_em": "2026-12-24",
  "fila": [
   {
    "id": "buenos_aires",
@@ -8,10 +8,10 @@
    "data_sugerida": null
   },
   {
-   "id": "acutis_mattheus",
+   "id": "dulce_mauricio",
    "tipo": "canonizacao",
-   "titulo": "Mattheus, de Campo Grande: o milagre de Carlo Acutis",
-   "data_sugerida": "10-12"
+   "titulo": "Maurício Bruno: a visão recuperada e a primeira santa brasileira",
+   "data_sugerida": "10-13"
   },
   {
    "id": "banneux",
@@ -20,10 +20,10 @@
    "data_sugerida": "01-15"
   },
   {
-   "id": "dulce_mauricio",
+   "id": "jp2_floribeth",
    "tipo": "canonizacao",
-   "titulo": "Maurício Bruno: a visão recuperada e a primeira santa brasileira",
-   "data_sugerida": "10-13"
+   "titulo": "A cura de Floribeth Mora e a canonização de João Paulo II",
+   "data_sugerida": "10-22"
   },
   {
    "id": "aparecida",
@@ -38,10 +38,10 @@
    "data_sugerida": "04-16"
   },
   {
-   "id": "jp2_floribeth",
+   "id": "jp2_simon_pierre",
    "tipo": "canonizacao",
-   "titulo": "A cura de Floribeth Mora e a canonização de João Paulo II",
-   "data_sugerida": "10-22"
+   "titulo": "Irmã Marie Simon-Pierre: Parkinson e a beatificação de João Paulo II",
+   "data_sugerida": null
   },
   {
    "id": "lourdes_70",
@@ -56,9 +56,9 @@
    "data_sugerida": null
   },
   {
-   "id": "jp2_simon_pierre",
+   "id": "madre_teresa_besra",
    "tipo": "canonizacao",
-   "titulo": "Irmã Marie Simon-Pierre: Parkinson e a beatificação de João Paulo II",
+   "titulo": "Monica Besra e a beatificação de Madre Teresa",
    "data_sugerida": null
   },
   {
@@ -68,9 +68,9 @@
    "data_sugerida": "01-17"
   },
   {
-   "id": "madre_teresa_besra",
+   "id": "acutis_valeria",
    "tipo": "canonizacao",
-   "titulo": "Monica Besra e a beatificação de Madre Teresa",
+   "titulo": "Valeria Valverde e a canonização de Carlo Acutis",
    "data_sugerida": null
   },
   {
@@ -86,9 +86,9 @@
    "data_sugerida": "04-27"
   },
   {
-   "id": "acutis_valeria",
+   "id": "portillo_ureta",
    "tipo": "canonizacao",
-   "titulo": "Valeria Valverde e a canonização de Carlo Acutis",
+   "titulo": "José Ignacio Ureta: o bebê chileno e o Beato Álvaro del Portillo",
    "data_sugerida": null
   },
   {
@@ -104,9 +104,9 @@
    "data_sugerida": null
   },
   {
-   "id": "portillo_ureta",
+   "id": "jp1_candela",
    "tipo": "canonizacao",
-   "titulo": "José Ignacio Ureta: o bebê chileno e o Beato Álvaro del Portillo",
+   "titulo": "Candela Giarda e a beatificação de João Paulo I",
    "data_sugerida": null
   },
   {
@@ -116,9 +116,9 @@
    "data_sugerida": "02-11"
   },
   {
-   "id": "jp1_candela",
+   "id": "sheen_engstrom",
    "tipo": "canonizacao",
-   "titulo": "Candela Giarda e a beatificação de João Paulo I",
+   "titulo": "James Fulton Engstrom: 61 minutos sem batimentos",
    "data_sugerida": null
   },
   {
@@ -134,10 +134,10 @@
    "data_sugerida": "07-24"
   },
   {
-   "id": "sheen_engstrom",
-   "tipo": "canonizacao",
-   "titulo": "James Fulton Engstrom: 61 minutos sem batimentos",
-   "data_sugerida": null
+   "id": "fatima",
+   "tipo": "aparicao",
+   "titulo": "Fátima, 1917, e o Milagre do Sol",
+   "data_sugerida": "05-13"
   },
   {
    "id": "lourdes_67",
@@ -152,10 +152,10 @@
    "data_sugerida": null
   },
   {
-   "id": "fatima",
-   "tipo": "aparicao",
-   "titulo": "Fátima, 1917, e o Milagre do Sol",
-   "data_sugerida": "05-13"
+   "id": "vianney_corpo",
+   "tipo": "incorrupto",
+   "titulo": "O Cura d'Ars incorrupto",
+   "data_sugerida": "08-04"
   },
   {
    "id": "knock",
@@ -164,16 +164,16 @@
    "data_sugerida": "08-21"
   },
   {
-   "id": "vianney_corpo",
-   "tipo": "incorrupto",
-   "titulo": "O Cura d'Ars incorrupto",
-   "data_sugerida": "08-04"
-  },
-  {
    "id": "la_salette",
    "tipo": "aparicao",
    "titulo": "Nossa Senhora de La Salette",
    "data_sugerida": "09-19"
+  },
+  {
+   "id": "champion",
+   "tipo": "aparicao",
+   "titulo": "Our Lady of Good Help: a única aparição aprovada nos EUA",
+   "data_sugerida": "10-09"
   },
   {
    "id": "teresa_avila_corpo",
@@ -182,10 +182,10 @@
    "data_sugerida": "10-15"
   },
   {
-   "id": "champion",
-   "tipo": "aparicao",
-   "titulo": "Our Lady of Good Help: a única aparição aprovada nos EUA",
-   "data_sugerida": "10-09"
+   "id": "cecilia_corpo",
+   "tipo": "incorrupto",
+   "titulo": "Santa Cecília e a escultura de Maderno",
+   "data_sugerida": "11-22"
   },
   {
    "id": "lourdes_66",
@@ -198,12 +198,6 @@
    "tipo": "eucaristico",
    "titulo": "A Hóstia de Cascia",
    "data_sugerida": null
-  },
-  {
-   "id": "cecilia_corpo",
-   "tipo": "incorrupto",
-   "titulo": "Santa Cecília e a escultura de Maderno",
-   "data_sugerida": "11-22"
   },
   {
    "id": "rue_du_bac",
@@ -233,6 +227,12 @@
    "id": "akita",
    "tipo": "aparicao",
    "titulo": "Akita, 1973: as lágrimas da imagem",
+   "data_sugerida": null
+  },
+  {
+   "id": "cuapa",
+   "tipo": "aparicao",
+   "titulo": "Cuapa, 1980",
    "data_sugerida": null
   },
   {

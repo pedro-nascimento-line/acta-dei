@@ -1,0 +1,57 @@
+[
+  {
+    "arquivo": "reel_img_00.jpg",
+    "title": "File:Feira central1.JPG",
+    "licenca": "CC BY-SA 3.0",
+    "autor": "Thiago Costa",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AFeira%20central1.JPG",
+    "credito": "Thiago Costa · Wikimedia Commons · CC BY-SA 3.0",
+    "origem": "commons",
+    "cena": 0,
+    "termo": "Campo Grande (Mato Grosso do Sul)"
+  },
+  {
+    "arquivo": "reel_img_01.jpg",
+    "title": "File:Kenotaf Carla Acutis.jpg",
+    "licenca": "CC BY-SA 4.0",
+    "autor": "Dobroš",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AKenotaf%20Carla%20Acutis.jpg",
+    "credito": "Dobroš · Wikimedia Commons · CC BY-SA 4.0",
+    "origem": "commons",
+    "cena": 1,
+    "termo": "Carlo Acutis"
+  },
+  {
+    "arquivo": "reel_img_02.jpg",
+    "title": "File:Tomba Carlo Acutis.jpg",
+    "licenca": "CC BY-SA 4.0",
+    "autor": "Dulceridentem",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ATomba%20Carlo%20Acutis.jpg",
+    "credito": "Dulceridentem · Wikimedia Commons · CC BY-SA 4.0",
+    "origem": "commons",
+    "cena": 2,
+    "termo": "Palazzo delle Congregazioni"
+  },
+  {
+    "arquivo": "reel_img_03.jpg",
+    "title": "File:Tumba Carlo Acutis (cropped).jpg",
+    "licenca": "CC BY-SA 4.0",
+    "autor": "Esthappanos Bar Geevarghese",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ATumba%20Carlo%20Acutis%20%28cropped%29.jpg",
+    "credito": "Esthappanos Bar Geevarghese · Wikimedia Commons · CC BY-SA 4.0",
+    "origem": "commons",
+    "cena": 3,
+    "termo": "Santuario della Spogliazione"
+  },
+  {
+    "arquivo": "reel_img_04.jpg",
+    "title": "File:Reliquary with the heart of Carlo Acutis.jpg",
+    "licenca": "CC BY-SA 4.0",
+    "autor": "Dobroš",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AReliquary%20with%20the%20heart%20of%20Carlo%20Acutis.jpg",
+    "credito": "Dobroš · Wikimedia Commons · CC BY-SA 4.0",
+    "origem": "commons",
+    "cena": 4,
+    "termo": "Carlo Acutis"
+  }
+]
