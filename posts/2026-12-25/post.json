@@ -1,0 +1,58 @@
+{
+ "tipo": "celebracao",
+ "titulo": "Natal do Senhor: de Belém a Greccio",
+ "subtitulo": "Belém, Terra Santa · 25 de dezembro",
+ "status": null,
+ "imagem": "imagem.jpg",
+ "imagem_wikipedia": "en:Nativity of Jesus",
+ "imagem_busca": [
+  "Grotto of the Nativity silver star",
+  "Nativity Giotto Scrovegni",
+  "Church of the Nativity Bethlehem"
+ ],
+ "reel": [
+  {
+   "kicker": "BELÉM",
+   "texto": "Em Belém, uma estrela de prata de 14 pontas marca o lugar onde a tradição situa o nascimento de Jesus.",
+   "imagem": "Grotto of the Nativity"
+  },
+  {
+   "texto": "Sobre a gruta, Constantino mandou erguer uma basílica, dedicada em 339. A atual vem da época de Justiniano.",
+   "imagem": "Church of the Nativity"
+  },
+  {
+   "kicker": "GRECCIO, 1223",
+   "texto": "Em 1223, em Greccio, São Francisco de Assis reviveu a cena com feno, um boi e um burro. Nascia o presépio.",
+   "imagem": "Institution of the Crib at Greccio (Giotto)"
+  },
+  {
+   "texto": "A Santa Igreja Católica celebra o Natal em 25 de dezembro com três missas: da noite, da aurora e do dia.",
+   "imagem": "Santa Maria Maggiore"
+  }
+ ],
+ "imagens_reel": {
+  "artigos": [
+   "en:Church of the Nativity",
+   "en:Greccio",
+   "en:Santa Maria Maggiore",
+   "en:Nativity scene"
+  ],
+  "categorias": [
+   "Grotto of the Nativity",
+   "Church of the Nativity",
+   "Santa Maria Maggiore (Rome)"
+  ],
+  "termos": [
+   "Star of Bethlehem Grotto of the Nativity",
+   "Giotto Crib at Greccio",
+   "Santa Maria Maggiore nave"
+  ],
+  "citacao": "Nativity of Jesus"
+ },
+ "stories": {
+  "noite": {
+   "citacao": "O presépio é como um Evangelho vivo que brota das páginas da Sagrada Escritura.",
+   "autor": "PAPA FRANCISCO, CARTA ADMIRABILE SIGNUM, 2019"
+  }
+ }
+}
