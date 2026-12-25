@@ -1,15 +1,6 @@
 {
-  "gerado_em": "2026-12-24",
+  "gerado_em": "2026-12-25",
   "dias": [
-    {
-      "data": "2026-12-24",
-      "dia_semana": "qui",
-      "tipo": "milagre",
-      "feed": "Buenos Aires, 1996: a hóstia analisada",
-      "id_milagre": "buenos_aires",
-      "santo_story": "Santos Antepassados de Jesus",
-      "tambem_hoje": []
-    },
     {
       "data": "2026-12-25",
       "dia_semana": "sex",
@@ -23,8 +14,8 @@
       "data": "2026-12-26",
       "dia_semana": "sáb",
       "tipo": "milagre",
-      "feed": "Maurício Bruno: a visão recuperada e a primeira santa brasileira",
-      "id_milagre": "dulce_mauricio",
+      "feed": "Buenos Aires, 1996: a hóstia analisada",
+      "id_milagre": "buenos_aires",
       "santo_story": "Santo Estêvão, primeiro mártir",
       "tambem_hoje": []
     },
@@ -41,8 +32,8 @@
       "data": "2026-12-28",
       "dia_semana": "seg",
       "tipo": "milagre",
-      "feed": "A cura de Floribeth Mora e a canonização de João Paulo II",
-      "id_milagre": "jp2_floribeth",
+      "feed": "Maurício Bruno: a visão recuperada e a primeira santa brasileira",
+      "id_milagre": "dulce_mauricio",
       "santo_story": "Santos Inocentes, mártires",
       "tambem_hoje": []
     },
@@ -59,8 +50,8 @@
       "data": "2026-12-30",
       "dia_semana": "qua",
       "tipo": "milagre",
-      "feed": "Aparecida: a imagem encontrada no rio Paraíba",
-      "id_milagre": "aparecida",
+      "feed": "A cura de Floribeth Mora e a canonização de João Paulo II",
+      "id_milagre": "jp2_floribeth",
       "santo_story": "Sagrada Família (quando não há domingo na oitava)",
       "tambem_hoje": []
     },
@@ -86,8 +77,8 @@
       "data": "2027-01-02",
       "dia_semana": "sáb",
       "tipo": "milagre",
-      "feed": "O corpo de Santa Bernadette",
-      "id_milagre": "bernadette_corpo",
+      "feed": "Aparecida: a imagem encontrada no rio Paraíba",
+      "id_milagre": "aparecida",
       "santo_story": "São Basílio Magno e São Gregório Nazianzeno",
       "tambem_hoje": []
     },
@@ -104,8 +95,8 @@
       "data": "2027-01-04",
       "dia_semana": "seg",
       "tipo": "milagre",
-      "feed": "Irmã Marie Simon-Pierre: Parkinson e a beatificação de João Paulo II",
-      "id_milagre": "jp2_simon_pierre",
+      "feed": "O corpo de Santa Bernadette",
+      "id_milagre": "bernadette_corpo",
       "santo_story": "Santa Isabel Ana Seton",
       "tambem_hoje": []
     },
@@ -140,8 +131,8 @@
       "data": "2027-01-08",
       "dia_semana": "sex",
       "tipo": "milagre",
-      "feed": "Lourdes, cura nº 70: Irmã Bernadette Moriau",
-      "id_milagre": "lourdes_70",
+      "feed": "Irmã Marie Simon-Pierre: Parkinson e a beatificação de João Paulo II",
+      "id_milagre": "jp2_simon_pierre",
       "santo_story": "São Severino de Nórica",
       "tambem_hoje": []
     },
@@ -176,8 +167,8 @@
       "data": "2027-01-12",
       "dia_semana": "ter",
       "tipo": "milagre",
-      "feed": "Tixtla, 2006",
-      "id_milagre": "tixtla",
+      "feed": "Lourdes, cura nº 70: Irmã Bernadette Moriau",
+      "id_milagre": "lourdes_70",
       "santo_story": "Santa Margarida Bourgeoys",
       "tambem_hoje": []
     },
@@ -230,8 +221,8 @@
       "data": "2027-01-18",
       "dia_semana": "seg",
       "tipo": "milagre",
-      "feed": "Monica Besra e a beatificação de Madre Teresa",
-      "id_milagre": "madre_teresa_besra",
+      "feed": "Tixtla, 2006",
+      "id_milagre": "tixtla",
       "santo_story": "Santa Margarida da Hungria",
       "tambem_hoje": []
     },
@@ -266,9 +257,18 @@
       "data": "2027-01-22",
       "dia_semana": "sex",
       "tipo": "milagre",
-      "feed": "Valeria Valverde e a canonização de Carlo Acutis",
-      "id_milagre": "acutis_valeria",
+      "feed": "Monica Besra e a beatificação de Madre Teresa",
+      "id_milagre": "madre_teresa_besra",
       "santo_story": "São Vicente, diácono e mártir",
+      "tambem_hoje": []
+    },
+    {
+      "data": "2027-01-23",
+      "dia_semana": "sáb",
+      "tipo": "santo",
+      "feed": "Santa Emerenciana",
+      "id_milagre": null,
+      "santo_story": "Santa Emerenciana",
       "tambem_hoje": []
     }
   ]
