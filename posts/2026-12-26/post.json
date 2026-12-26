@@ -1,0 +1,99 @@
+{
+  "tipo": "milagre",
+  "titulo": "O maestro cego e a canonização de Irmã Dulce",
+  "subtitulo": "Recife, Brasil · 10 de dezembro de 2014",
+  "status": "reconhecido",
+  "id_milagre": "dulce_mauricio",
+  "imagem": "imagem.jpg",
+  "imagem_commons": "File:Santa Dulce dos Pobres.jpg",
+  "imagem_wikipedia": "pt:Irmã Dulce",
+  "imagem_busca": [
+    "Santa Dulce dos Pobres",
+    "Irmã Dulce",
+    "Obras Sociais Irmã Dulce"
+  ],
+  "reel": [
+    {
+      "kicker": "RECIFE, 2014",
+      "texto": "Um maestro estava cego havia catorze anos, por causa de um glaucoma. Os médicos diziam que ele não voltaria a enxergar.",
+      "imagem": "Santa Dulce dos Pobres"
+    },
+    {
+      "texto": "Numa madrugada de dezembro, com conjuntivite e dor forte, ele pôs uma imagem de Irmã Dulce sobre os olhos e rezou.",
+      "imagem": "Irmã Dulce"
+    },
+    {
+      "texto": "Ao acordar, viu a própria mão. Os exames ainda mostravam o nervo óptico lesado. Médicos e teólogos estudaram o caso.",
+      "imagem": "Obras Sociais Irmã Dulce"
+    },
+    {
+      "texto": "Em maio de dois mil e dezenove, o Papa Francisco aprovou o milagre. Em outubro, Irmã Dulce foi proclamada santa.",
+      "imagem": "Saint Peter's Square"
+    }
+  ],
+  "imagens_reel": {
+    "artigos": [
+      "pt:Irmã Dulce",
+      "pt:Obras Sociais Irmã Dulce",
+      "en:Saint Peter's Square"
+    ],
+    "categorias": [
+      "Dulce Lopes Pontes",
+      "Obras Sociais Irmã Dulce"
+    ],
+    "termos": [
+      "Santa Dulce dos Pobres",
+      "Irmã Dulce",
+      "Memorial Irmã Dulce"
+    ],
+    "arquivos": [
+      "File:Santa Dulce dos Pobres.jpg",
+      "File:OSID.jpg",
+      "File:Capela Santo Antônio e Memorial Irmã Dulce.jpg",
+      "File:Obras Sociais Irmã Dulce.jpg"
+    ],
+    "citacao": "Irmã Dulce"
+  },
+  "stories": {
+    "noite": {
+      "citacao": "Três deles são freiras e mostram-nos que a vida religiosa é um caminho de amor nas periferias existenciais do mundo.",
+      "autor": "PAPA FRANCISCO · HOMILIA DA CANONIZAÇÃO DE SANTA DULCE DOS POBRES, 13/10/2019"
+    }
+  },
+  "coordenadas": [
+    -12.93,
+    -38.505
+  ],
+  "visitar": {
+    "lugar": "Santuário Santa Dulce dos Pobres (Largo de Roma)",
+    "cidade": "Salvador, Bahia, Brasil"
+  },
+  "relato_completo": [
+    "José Maurício Bragança Moreira, músico e maestro nascido em Salvador, descobriu um glaucoma aos 23 anos, em 1992. A doença atingiu o nervo óptico e, em 2000, ele estava completamente cego. Aprendeu braile e passou a formar corais, alguns deles de pessoas cegas.",
+    "Em dezembro de 2014, catorze anos depois de perder a visão, ele teve uma conjuntivite forte e passou dias sem dormir por causa da dor. Na madrugada de 10 de dezembro, por volta das quatro horas, pegou uma imagem de Irmã Dulce que guardava junto à cama, colocou-a sobre os olhos e pediu alívio para a dor. Disse depois que não pediu para voltar a enxergar, porque os médicos tinham dito que isso era impossível.",
+    "Adormeceu. Ao acordar, com compressas de gelo nos olhos, viu o gelo e a própria mão. A visão voltou aos poucos. Os exames feitos depois continuaram a mostrar o nervo óptico lesado, o quadro de um paciente cego.",
+    "O relato foi enviado às Obras Sociais Irmã Dulce, e o caso seguiu em processo sigiloso. Como em toda causa de canonização, passou pela avaliação de peritos médicos, depois pelo parecer de teólogos e, por fim, pela aprovação dos cardeais da Congregação para as Causas dos Santos.",
+    "Em 13 de maio de 2019, o Papa Francisco recebeu o cardeal Angelo Becciu, prefeito da Congregação para as Causas dos Santos, e autorizou o decreto sobre o milagre atribuído à intercessão da Beata Dulce Lopes Pontes. A identidade do curado foi revelada em 1º de julho de 2019, em Salvador. Em 13 de outubro de 2019, na Praça de São Pedro, Irmã Dulce foi canonizada como Santa Dulce dos Pobres."
+  ],
+  "fontes": [
+    "Sala de Imprensa da Santa Sé — Promulgação de decretos da Congregação para as Causas dos Santos (14/5/2019)",
+    "Vatican News — Pope Francis decrees miracles, virtues (14/5/2019)",
+    "Santa Sé — Homilia do Papa Francisco na missa de canonização (13/10/2019)",
+    "Vatican News — José Maurício: Irmã Dulce representa a luz e a força de Deus (3/7/2019)",
+    "CNBB — Por intercessão de Irmã Dulce, o maestro José Maurício voltou a enxergar (11/10/2019)",
+    "ACI Digital — Após 14 anos cego, voltou a enxergar: o milagre da canonização de Ir. Dulce (2/7/2019)",
+    "Tribuna do Paraná / Estadão Conteúdo — Homem relata graça recebida de Irmã Dulce (2/7/2019)",
+    "Folha de Pernambuco — Entrevista com José Maurício (13/10/2024)"
+  ],
+  "fontes_links": [
+    "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2019/05/14/190514a.html",
+    "https://www.vaticannews.va/en/pope/news/2019-05/pope-francis-decrees-miracles-virtues-saints-blessed-venerable.html",
+    "https://c.vatican.va/content/francesco/pt/homilies/2019/documents/papa-francesco_20191013_omelia-canonizzazione.pdf",
+    "https://www.vaticannews.va/pt/igreja/news/2019-07/jose-mauricio.html",
+    "https://www.cnbb.org.br/por-intercessao-de-irma-dulce-o-maestro-jose-mauricio-voltou-a-enxergar/",
+    "https://www.acidigital.com/noticias/apos-14-anos-cego-voltou-a-enxergar-o-milagre-da-canonizacao-de-ir-dulce-71824",
+    "https://www.tribunapr.com.br/noticias/brasil/homem-relata-graca-recebida-de-irma-dulce-que-vai-virar-santa-em-outubro/",
+    "https://www.folhape.com.br/noticias/irma-dulce-confira-entrevista-com-jose-mauricio-miraculado-da-santa/365233/"
+  ],
+  "videos": []
+}
