@@ -1,0 +1,46 @@
+[
+  {
+    "arquivo": "reel_img_01.jpg",
+    "title": "File:OSID.jpg",
+    "licenca": "CC BY 2.0",
+    "autor": "Fotos GOVBA from Bahia/Brasil",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AOSID.jpg",
+    "credito": "Fotos GOVBA from Bahia/Brasil · Wikimedia Commons · CC BY 2.0",
+    "origem": "commons",
+    "cena": 1,
+    "termo": "Irmã Dulce"
+  },
+  {
+    "arquivo": "reel_img_02.jpg",
+    "title": "File:Obras Sociais Irmã Dulce.jpg",
+    "licenca": "CC BY 2.0",
+    "autor": "Fotos GOVBA from Bahia/Brasil",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3AObras%20Sociais%20Irm%C3%A3%20Dulce.jpg",
+    "credito": "Fotos GOVBA from Bahia/Brasil · Wikimedia Commons · CC BY 2.0",
+    "origem": "commons",
+    "cena": 2,
+    "termo": "Obras Sociais Irmã Dulce"
+  },
+  {
+    "arquivo": "reel_img_03.jpg",
+    "title": "File:St. Peter's Square Newlyweds.jpg",
+    "licenca": "Public domain",
+    "autor": "Thomas J. O'Halloran",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ASt.%20Peter%27s%20Square%20Newlyweds.jpg",
+    "credito": "Thomas J. O'Halloran · Wikimedia Commons · Public domain",
+    "origem": "commons",
+    "cena": 3,
+    "termo": "Saint Peter's Square"
+  },
+  {
+    "arquivo": "reel_img_04.jpg",
+    "title": "File:Capela Santo Antônio e Memorial Irmã Dulce.jpg",
+    "licenca": "CC BY-SA 2.0",
+    "autor": "Turismo Bahia",
+    "pagina": "https://commons.wikimedia.org/wiki/File%3ACapela%20Santo%20Ant%C3%B4nio%20e%20Memorial%20Irm%C3%A3%20Dulce.jpg",
+    "credito": "Turismo Bahia · Wikimedia Commons · CC BY-SA 2.0",
+    "origem": "commons",
+    "cena": 4,
+    "termo": "Irmã Dulce"
+  }
+]

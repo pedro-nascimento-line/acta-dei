@@ -1,15 +1,6 @@
 {
-  "gerado_em": "2026-12-25",
+  "gerado_em": "2026-12-26",
   "dias": [
-    {
-      "data": "2026-12-25",
-      "dia_semana": "sex",
-      "tipo": "celebracao",
-      "feed": "Natal do Senhor",
-      "id_milagre": null,
-      "santo_story": "Natal do Senhor",
-      "tambem_hoje": []
-    },
     {
       "data": "2026-12-26",
       "dia_semana": "sáb",
@@ -32,8 +23,8 @@
       "data": "2026-12-28",
       "dia_semana": "seg",
       "tipo": "milagre",
-      "feed": "Maurício Bruno: a visão recuperada e a primeira santa brasileira",
-      "id_milagre": "dulce_mauricio",
+      "feed": "A cura de Floribeth Mora e a canonização de João Paulo II",
+      "id_milagre": "jp2_floribeth",
       "santo_story": "Santos Inocentes, mártires",
       "tambem_hoje": []
     },
@@ -50,8 +41,8 @@
       "data": "2026-12-30",
       "dia_semana": "qua",
       "tipo": "milagre",
-      "feed": "A cura de Floribeth Mora e a canonização de João Paulo II",
-      "id_milagre": "jp2_floribeth",
+      "feed": "Irmã Marie Simon-Pierre: Parkinson e a beatificação de João Paulo II",
+      "id_milagre": "jp2_simon_pierre",
       "santo_story": "Sagrada Família (quando não há domingo na oitava)",
       "tambem_hoje": []
     },
@@ -131,8 +122,8 @@
       "data": "2027-01-08",
       "dia_semana": "sex",
       "tipo": "milagre",
-      "feed": "Irmã Marie Simon-Pierre: Parkinson e a beatificação de João Paulo II",
-      "id_milagre": "jp2_simon_pierre",
+      "feed": "Monica Besra e a beatificação de Madre Teresa",
+      "id_milagre": "madre_teresa_besra",
       "santo_story": "São Severino de Nórica",
       "tambem_hoje": []
     },
@@ -257,8 +248,8 @@
       "data": "2027-01-22",
       "dia_semana": "sex",
       "tipo": "milagre",
-      "feed": "Monica Besra e a beatificação de Madre Teresa",
-      "id_milagre": "madre_teresa_besra",
+      "feed": "Valeria Valverde e a canonização de Carlo Acutis",
+      "id_milagre": "acutis_valeria",
       "santo_story": "São Vicente, diácono e mártir",
       "tambem_hoje": []
     },
@@ -269,6 +260,15 @@
       "feed": "Santa Emerenciana",
       "id_milagre": null,
       "santo_story": "Santa Emerenciana",
+      "tambem_hoje": []
+    },
+    {
+      "data": "2027-01-24",
+      "dia_semana": "dom",
+      "tipo": "celebracao",
+      "feed": "São Francisco de Sales",
+      "id_milagre": null,
+      "santo_story": "São Francisco de Sales",
       "tambem_hoje": []
     }
   ]
