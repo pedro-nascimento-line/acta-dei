@@ -1,0 +1,58 @@
+{
+  "tipo": "celebracao",
+  "titulo": "Sagrada Família: a casa de Nazaré",
+  "subtitulo": "Nazaré, Terra Santa · 27 de dezembro",
+  "status": null,
+  "imagem": "imagem.jpg",
+  "imagem_wikipedia": "en:Holy Family",
+  "imagem_busca": [
+    "Murillo The Heavenly and Earthly Trinities",
+    "Holy Family painting Murillo",
+    "Basilica of the Annunciation Nazareth"
+  ],
+  "reel": [
+    {
+      "kicker": "NAZARÉ, 1964",
+      "texto": "Em 1964, o papa Paulo VI rezou em Nazaré e chamou a casa de Jesus, Maria e José de escola do Evangelho.",
+      "imagem": "Basilica of the Annunciation"
+    },
+    {
+      "texto": "O Evangelho do dia conta a apresentação de Jesus no Templo e a volta da família para Nazaré, na Galileia.",
+      "imagem": "Presentation of Christ in the Temple (Giotto)"
+    },
+    {
+      "kicker": "LEÃO XIII, 1893",
+      "texto": "A devoção cresceu no Canadá no século XVII. Em 1893, o papa Leão XIII deu à festa uma liturgia própria.",
+      "imagem": "The Heavenly and Earthly Trinities"
+    },
+    {
+      "texto": "Em 1921, Bento XV estendeu a festa a toda a Santa Igreja Católica. Hoje ela cai no domingo depois do Natal.",
+      "imagem": "Church of Saint Joseph, Nazareth"
+    }
+  ],
+  "imagens_reel": {
+    "artigos": [
+      "en:Basilica of the Annunciation",
+      "en:Presentation of Jesus",
+      "en:The Heavenly and Earthly Trinities",
+      "en:Church of Saint Joseph, Nazareth"
+    ],
+    "categorias": [
+      "Basilica of the Annunciation (Nazareth)",
+      "The Heavenly and Earthly Trinities by Murillo",
+      "Church of Saint Joseph (Nazareth)"
+    ],
+    "termos": [
+      "Basilica of the Annunciation Nazareth",
+      "Murillo Holy Family",
+      "Giotto Presentation in the Temple"
+    ],
+    "citacao": "Holy Family"
+  },
+  "stories": {
+    "noite": {
+      "citacao": "Nazaré é a escola onde se começa a compreender a vida de Jesus: a escola do Evangelho.",
+      "autor": "SÃO PAULO VI, ALOCUÇÃO EM NAZARÉ, 5 DE JANEIRO DE 1964"
+    }
+  }
+}
