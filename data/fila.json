@@ -1,5 +1,5 @@
 {
- "gerada_em": "2026-12-27",
+ "gerada_em": "2026-12-28",
  "fila": [
   {
    "id": "buenos_aires",
@@ -8,10 +8,10 @@
    "data_sugerida": null
   },
   {
-   "id": "jp2_floribeth",
+   "id": "jp2_simon_pierre",
    "tipo": "canonizacao",
-   "titulo": "A cura de Floribeth Mora e a canonização de João Paulo II",
-   "data_sugerida": "10-22"
+   "titulo": "Irmã Marie Simon-Pierre: Parkinson e a beatificação de João Paulo II",
+   "data_sugerida": null
   },
   {
    "id": "banneux",
@@ -20,9 +20,9 @@
    "data_sugerida": "01-15"
   },
   {
-   "id": "jp2_simon_pierre",
+   "id": "madre_teresa_besra",
    "tipo": "canonizacao",
-   "titulo": "Irmã Marie Simon-Pierre: Parkinson e a beatificação de João Paulo II",
+   "titulo": "Monica Besra e a beatificação de Madre Teresa",
    "data_sugerida": null
   },
   {
@@ -38,9 +38,9 @@
    "data_sugerida": "04-16"
   },
   {
-   "id": "madre_teresa_besra",
+   "id": "acutis_valeria",
    "tipo": "canonizacao",
-   "titulo": "Monica Besra e a beatificação de Madre Teresa",
+   "titulo": "Valeria Valverde e a canonização de Carlo Acutis",
    "data_sugerida": null
   },
   {
@@ -56,9 +56,9 @@
    "data_sugerida": null
   },
   {
-   "id": "acutis_valeria",
+   "id": "portillo_ureta",
    "tipo": "canonizacao",
-   "titulo": "Valeria Valverde e a canonização de Carlo Acutis",
+   "titulo": "José Ignacio Ureta: o bebê chileno e o Beato Álvaro del Portillo",
    "data_sugerida": null
   },
   {
@@ -68,9 +68,9 @@
    "data_sugerida": "01-17"
   },
   {
-   "id": "portillo_ureta",
+   "id": "jp1_candela",
    "tipo": "canonizacao",
-   "titulo": "José Ignacio Ureta: o bebê chileno e o Beato Álvaro del Portillo",
+   "titulo": "Candela Giarda e a beatificação de João Paulo I",
    "data_sugerida": null
   },
   {
@@ -86,9 +86,9 @@
    "data_sugerida": "04-27"
   },
   {
-   "id": "jp1_candela",
+   "id": "sheen_engstrom",
    "tipo": "canonizacao",
-   "titulo": "Candela Giarda e a beatificação de João Paulo I",
+   "titulo": "James Fulton Engstrom: 61 minutos sem batimentos",
    "data_sugerida": null
   },
   {
@@ -101,12 +101,6 @@
    "id": "sokolka",
    "tipo": "eucaristico",
    "titulo": "Sokółka, 2008",
-   "data_sugerida": null
-  },
-  {
-   "id": "sheen_engstrom",
-   "tipo": "canonizacao",
-   "titulo": "James Fulton Engstrom: 61 minutos sem batimentos",
    "data_sugerida": null
   },
   {
@@ -140,6 +134,12 @@
    "data_sugerida": "08-04"
   },
   {
+   "id": "knock",
+   "tipo": "aparicao",
+   "titulo": "Knock, 1879",
+   "data_sugerida": "08-21"
+  },
+  {
    "id": "lourdes_67",
    "tipo": "lourdes",
    "titulo": "Lourdes, cura nº 67: Anna Santaniello",
@@ -150,12 +150,6 @@
    "tipo": "eucaristico",
    "titulo": "Legnica, 2013",
    "data_sugerida": null
-  },
-  {
-   "id": "knock",
-   "tipo": "aparicao",
-   "titulo": "Knock, 1879",
-   "data_sugerida": "08-21"
   },
   {
    "id": "la_salette",
@@ -180,6 +174,12 @@
    "tipo": "incorrupto",
    "titulo": "Santa Cecília e a escultura de Maderno",
    "data_sugerida": "11-22"
+  },
+  {
+   "id": "laboure_corpo",
+   "tipo": "incorrupto",
+   "titulo": "Santa Catarina Labouré: 57 anos depois",
+   "data_sugerida": "11-28"
   },
   {
    "id": "rue_du_bac",
@@ -212,12 +212,6 @@
    "data_sugerida": "11-29"
   },
   {
-   "id": "laboure_corpo",
-   "tipo": "incorrupto",
-   "titulo": "Santa Catarina Labouré: 57 anos depois",
-   "data_sugerida": "11-28"
-  },
-  {
    "id": "akita",
    "tipo": "aparicao",
    "titulo": "Akita, 1973: as lágrimas da imagem",
@@ -239,6 +233,12 @@
    "id": "lourdes_65",
    "tipo": "lourdes",
    "titulo": "Lourdes, cura nº 65: Delizia Cirolli",
+   "data_sugerida": null
+  },
+  {
+   "id": "lourdes_01",
+   "tipo": "lourdes",
+   "titulo": "Lourdes, cura nº 1: Catherine Latapie",
    "data_sugerida": null
   }
  ]
