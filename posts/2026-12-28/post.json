@@ -1,0 +1,97 @@
+{
+  "tipo": "milagre",
+  "titulo": "Floribeth Mora e a canonização de João Paulo II",
+  "subtitulo": "Cartago, Costa Rica · 1º de maio de 2011",
+  "status": "reconhecido",
+  "id_milagre": "jp2_floribeth",
+  "imagem": "imagem.jpg",
+  "imagem_wikipedia": "en:Pope John Paul II",
+  "imagem_busca": [
+    "Pope John Paul II",
+    "Ioannes Paulus II",
+    "Tomb of Pope John Paul II"
+  ],
+  "reel": [
+    {
+      "kicker": "COSTA RICA, 2011",
+      "texto": "Um aneurisma no cérebro, considerado inoperável. Os médicos mandaram Floribeth Mora para casa, à espera da morte.",
+      "imagem": "Pope John Paul II"
+    },
+    {
+      "texto": "No dia primeiro de maio de dois mil e onze, ela acompanhou pela televisão a beatificação de João Paulo II.",
+      "imagem": "Beatification of Pope John Paul II"
+    },
+    {
+      "texto": "Em novembro, uma ressonância não mostrou mais o aneurisma. Médicos consultados pelo Vaticano não acharam explicação.",
+      "imagem": "Tomb of Pope John Paul II"
+    },
+    {
+      "texto": "Francisco aprovou o milagre em julho de dois mil e treze. João Paulo II foi canonizado em abril de dois mil e catorze.",
+      "imagem": "Canonization of John XXIII and John Paul II"
+    }
+  ],
+  "imagens_reel": {
+    "artigos": [
+      "en:Pope John Paul II",
+      "en:Beatification and canonization of Pope John Paul II",
+      "en:Canonization of Pope John XXIII and Pope John Paul II",
+      "en:Floribeth Mora Diaz"
+    ],
+    "categorias": [
+      "Ioannes Paulus II",
+      "Canonization of John XXIII and John Paul II",
+      "Tomb of John Paul II"
+    ],
+    "termos": [
+      "Pope John Paul II",
+      "Canonization of John XXIII and John Paul II",
+      "Tomb of Pope John Paul II"
+    ],
+    "citacao": "Pope John Paul II"
+  },
+  "stories": {
+    "noite": {
+      "citacao": "Neste serviço ao Povo de Deus, São João Paulo II foi o Papa da família.",
+      "autor": "PAPA FRANCISCO · HOMILIA DA CANONIZAÇÃO, 27/4/2014"
+    }
+  },
+  "coordenadas": [
+    41.90222,
+    12.45333
+  ],
+  "visitar": {
+    "lugar": "Túmulo de São João Paulo II, Capela de São Sebastião, Basílica de São Pedro",
+    "cidade": "Vaticano"
+  },
+  "relato_completo": [
+    "Floribeth Mora Díaz, costarriquenha de 50 anos, mora com a família na província de Cartago, a leste de San José. Em abril de 2011, começou a sentir dores de cabeça fortes. Os exames mostraram um aneurisma no lado direito do cérebro.",
+    "O neurocirurgião Alejandro Vargas, que acompanhou o caso, consultou colegas de outros países. A cirurgia foi desaconselhada pela dificuldade de acesso ao ponto afetado. Floribeth voltou para casa com a perspectiva de morrer em pouco tempo.",
+    "Em 1º de maio de 2011, João Paulo II foi beatificado em Roma. Floribeth acompanhou a cerimônia pela televisão e situa a cura nesse dia. Contou depois que, diante da foto do papa numa revista comemorativa, ouviu uma voz: \"Levanta-te, não tenhas medo\". Levantou-se e disse ao marido que se sentia melhor.",
+    "Em novembro de 2011, um novo exame não mostrou mais o aneurisma. O doutor Vargas declarou que não tinha explicação médica para o desaparecimento. O caso foi enviado a Roma e examinado por médicos consultados pela Santa Sé, que também não encontraram explicação científica.",
+    "Em 5 de julho de 2013, o Papa Francisco recebeu o cardeal Angelo Amato, prefeito da Congregação para as Causas dos Santos, e autorizou o decreto sobre o milagre atribuído à intercessão do Beato João Paulo II. No mesmo dia, em San José, Floribeth deu seu testemunho ao lado do arcebispo Hugo Barrantes.",
+    "Em 27 de abril de 2014, Domingo da Divina Misericórdia, Francisco canonizou João XXIII e João Paulo II na Praça de São Pedro. Floribeth levou ao altar a relíquia do sangue de João Paulo II e a entregou ao papa."
+  ],
+  "fontes": [
+    "Sala de Imprensa da Santa Sé — Promulgação de decretos da Congregação para as Causas dos Santos (5/7/2013)",
+    "Santa Sé — Homilia do Papa Francisco na canonização de João XXIII e João Paulo II (27/4/2014)",
+    "Voz da América — Juan Pablo II será santo junto a Juan XXIII (5/7/2013)",
+    "Telemetro / EFE — Floribeth, la costarricense del milagro de Juan Pablo II (5/7/2013)",
+    "National Catholic Reporter — Costa Rican woman details miracle credited to Blessed John Paul (9/7/2013)",
+    "UCA News / AP — The miracle that ensured Pope John Paul's sainthood (9/7/2013)",
+    "Infobae / AFP — La mujer que hizo santo a Juan Pablo II relata cómo fue su sanación (12/4/2014)",
+    "La Nación (Costa Rica) — Tica del milagro cargó la reliquia de Juan Pablo II (28/4/2014)",
+    "NBC News / AP — Miracle woman Floribeth Mora carries John Paul II relic (27/4/2014)"
+  ],
+  "fontes_links": [
+    "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2013/07/05/0450.pdf",
+    "https://www.vatican.va/content/francesco/pt/homilies/2014/documents/papa-francesco_20140427_omelia-canonizzazioni.html",
+    "https://www.vozdeamerica.com/a/internacionales-juan-pablo-ii-sera-santo-junto-a-juan-xxiii-vaticano-iglesia-catolica/1695653.html",
+    "https://www.telemetro.com/internacionales/2013/07/05/floribeth-costarricense-juan-pablo-ii/1856024.html",
+    "https://ncronline.org/news/world/costa-rican-woman-details-miracle-credited-blessed-john-paul",
+    "https://www.ucanews.com/news/the-miracle-that-ensured-pope-john-pauls-sainthood/68697",
+    "https://www.infobae.com/2014/04/12/1556795-la-mujer-que-hizo-santo-juan-pablo-ii-relata-como-fue-su-sanacion/",
+    "https://www.nacion.com/el-pais/tica-del-milagro-cargo-la-reliquia-de-juan-pablo-ii/KK6IZPFNY5CQJKDVDYASVG6BXI/story/",
+    "https://www.nbcnews.com/storyline/new-saints/miracle-woman-floribeth-mora-carries-john-paul-ii-relic-n90681"
+  ],
+  "videos": []
+}
