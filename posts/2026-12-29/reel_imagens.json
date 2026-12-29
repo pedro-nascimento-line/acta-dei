@@ -1,22 +1,11 @@
 [
   {
-    "arquivo": "reel_img_00.jpg",
+    "arquivo": "reel_img_01.jpg",
     "title": "File:Chichestercathedralstedmundstbecketwindow.jpg",
     "licenca": "CC BY-SA 3.0",
     "autor": "Ealdgyth",
     "pagina": "https://commons.wikimedia.org/wiki/File%3AChichestercathedralstedmundstbecketwindow.jpg",
     "credito": "Ealdgyth · Wikimedia Commons · CC BY-SA 3.0",
-    "origem": "commons",
-    "cena": 0,
-    "termo": "Canterbury Cathedral"
-  },
-  {
-    "arquivo": "reel_img_01.jpg",
-    "title": "File:Canterbury Cathedral 092 Murder of St Thomas.JPG",
-    "licenca": "Public domain",
-    "autor": "Medieval artist, 19th century restorer",
-    "pagina": "https://commons.wikimedia.org/wiki/File%3ACanterbury%20Cathedral%20092%20Murder%20of%20St%20Thomas.JPG",
-    "credito": "Medieval artist, 19th century restorer · Wikimedia Commons · Public domain",
     "origem": "commons",
     "cena": 1,
     "termo": "Thomas Becket"
