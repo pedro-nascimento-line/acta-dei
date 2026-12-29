@@ -1,0 +1,58 @@
+{
+  "tipo": "santo",
+  "titulo": "São Tomás Becket, o arcebispo morto na catedral",
+  "subtitulo": "Cantuária, Inglaterra · 1118-1170",
+  "status": null,
+  "imagem": "imagem.jpg",
+  "imagem_wikipedia": "en:Thomas Becket",
+  "imagem_busca": [
+    "Thomas Becket",
+    "Martyrdom of Thomas Becket",
+    "Thomas Becket stained glass Canterbury"
+  ],
+  "reel": [
+    {
+      "kicker": "CANTUÁRIA, 1170",
+      "texto": "Em vinte e nove de dezembro de mil cento e setenta, o arcebispo de Cantuária foi morto dentro da própria catedral.",
+      "imagem": "Canterbury Cathedral"
+    },
+    {
+      "texto": "Tomás Becket nasceu em Londres. Foi chanceler do rei Henrique Segundo e, em mil cento e sessenta e dois, arcebispo.",
+      "imagem": "Thomas Becket"
+    },
+    {
+      "texto": "Recusou as Constituições de Clarendon, que submetiam o clero ao rei, e passou seis anos exilado na França.",
+      "imagem": "Abbaye de Pontigny"
+    },
+    {
+      "texto": "Foi morto um mês após voltar do exílio. O Papa Alexandre Terceiro o canonizou em mil cento e setenta e três.",
+      "imagem": "Martyrdom of Thomas Becket"
+    }
+  ],
+  "imagens_reel": {
+    "artigos": [
+      "en:Thomas Becket",
+      "en:Canterbury Cathedral",
+      "fr:Abbaye de Pontigny",
+      "en:Shrine of Thomas Becket"
+    ],
+    "categorias": [
+      "Thomas Becket",
+      "Martyrdom of Thomas Becket",
+      "Canterbury Cathedral",
+      "Pontigny Abbey"
+    ],
+    "termos": [
+      "Thomas Becket",
+      "Becket martyrdom",
+      "Canterbury Cathedral Martyrdom"
+    ],
+    "citacao": "Thomas Becket"
+  },
+  "stories": {
+    "noite": {
+      "citacao": "Debaixo deste tecto São Tomás Becket sofreu o martírio.",
+      "autor": "SÃO JOÃO PAULO II, HOMILIA NA CATEDRAL DE CANTUÁRIA, 29/5/1982"
+    }
+  }
+}
