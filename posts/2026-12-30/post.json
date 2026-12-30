@@ -1,0 +1,100 @@
+{
+  "tipo": "milagre",
+  "titulo": "A cura da Irmã Marie Simon-Pierre",
+  "subtitulo": "Aix-en-Provence, França · 3 de junho de 2005",
+  "status": "reconhecido",
+  "id_milagre": "jp2_simon_pierre",
+  "imagem": "imagem.jpg",
+  "imagem_wikipedia": "en:Marie Simon-Pierre",
+  "imagem_busca": [
+    "Beatification of Pope John Paul II",
+    "Ioannes Paulus II",
+    "Tomb of Pope John Paul II"
+  ],
+  "reel": [
+    {
+      "kicker": "FRANÇA, 2005",
+      "texto": "Uma religiosa francesa com Parkinson, a doença de João Paulo Segundo, já não conseguia escrever o nome do papa.",
+      "imagem": "Pope John Paul II"
+    },
+    {
+      "texto": "Na madrugada de três de junho de dois mil e cinco, acordou sem dores e sem tremores. No mesmo dia, parou os remédios.",
+      "imagem": "Tomb of Pope John Paul II"
+    },
+    {
+      "texto": "O arcebispo de Aix mandou investigar. Em Roma, médicos peritos declararam a cura cientificamente inexplicável.",
+      "imagem": "Cathédrale Saint-Sauveur d'Aix-en-Provence"
+    },
+    {
+      "texto": "Bento Dezesseis aprovou o milagre em janeiro de dois mil e onze. João Paulo Segundo foi beatificado em primeiro de maio.",
+      "imagem": "Beatification of Pope John Paul II"
+    }
+  ],
+  "imagens_reel": {
+    "artigos": [
+      "en:Marie Simon-Pierre",
+      "en:Beatification and canonization of Pope John Paul II",
+      "fr:Cathédrale Saint-Sauveur d'Aix-en-Provence",
+      "en:Pope John Paul II"
+    ],
+    "categorias": [
+      "Beatification of John Paul II",
+      "Ioannes Paulus II",
+      "Cathédrale Saint-Sauveur d'Aix-en-Provence",
+      "Tomb of John Paul II"
+    ],
+    "termos": [
+      "Beatification of Pope John Paul II",
+      "Tomb of Pope John Paul II",
+      "Aix-en-Provence cathedral"
+    ],
+    "citacao": "Pope John Paul II"
+  },
+  "stories": {
+    "noite": {
+      "citacao": "Tudo o que posso dizer é que eu estava doente e agora estou curada.",
+      "autor": "IRMÃ MARIE SIMON-PIERRE · COLETIVA EM AIX-EN-PROVENCE, 30/3/2007"
+    }
+  },
+  "coordenadas": [
+    41.90222,
+    12.45333
+  ],
+  "visitar": {
+    "lugar": "Túmulo de São João Paulo II, Capela de São Sebastião, Basílica de São Pedro",
+    "cidade": "Vaticano"
+  },
+  "relato_completo": [
+    "Marie Simon-Pierre Normand é religiosa da congregação das Pequenas Irmãs das Maternidades Católicas e trabalhava numa maternidade em Puyricard, na arquidiocese de Aix-en-Provence, no sul da França. Em junho de 2001, recebeu o diagnóstico de doença de Parkinson, a mesma de que sofria João Paulo II.",
+    "João Paulo II morreu em 2 de abril de 2005. Nas semanas seguintes, a doença da irmã piorou, e ela já mal conseguia escrever. Na tarde de 2 de junho, pediu à superiora para deixar o trabalho. A superiora lhe pediu que escrevesse o nome \"João Paulo II\" num papel. A letra saiu quase ilegível. A superiora respondeu, segundo o relato da irmã: \"João Paulo II ainda não disse a última palavra\".",
+    "Por volta das 4h30 de 3 de junho de 2005, festa do Sagrado Coração de Jesus, a irmã acordou sem dores. Convenceu-se de que estava curada e suspendeu os remédios. Cinco dias depois, o neurologista que a acompanhava havia quatro anos não encontrou mais os sinais clínicos da doença.",
+    "O arcebispo de Aix, Claude Feidt, mandou investigar o caso. Em 30 de março de 2007, ao lado dele, a irmã contou a história à imprensa em Aix-en-Provence. Tinha 46 anos. Três dias depois, em 2 de abril de 2007, a Diocese de Roma encerrou a fase diocesana da causa de João Paulo II, aberta em junho de 2005 com dispensa do prazo de cinco anos após a morte.",
+    "Na Congregação para as Causas dos Santos, a Consulta Médica deu parecer favorável sobre o caráter cientificamente inexplicável da cura em 21 de outubro de 2010. Os teólogos votaram em 14 de dezembro de 2010 e os cardeais e bispos, por unanimidade, em 11 de janeiro de 2011. Em 14 de janeiro de 2011, Bento XVI autorizou o decreto sobre o milagre, apresentado pelo cardeal Angelo Amato.",
+    "João Paulo II foi beatificado em 1º de maio de 2011, Domingo da Divina Misericórdia, na Praça de São Pedro. A Irmã Marie Simon-Pierre esteve presente na cerimônia."
+  ],
+  "fontes": [
+    "Congregação para as Causas dos Santos — Nota sobre a beatificação de João Paulo II (14/1/2011), via EWTN",
+    "Rádio Vaticano — Pope John Paul II to be beatified May 1, 2011 (14/1/2011)",
+    "AsiaNews — Beatification of John Paul II on May 1st (14/1/2011)",
+    "Opus Dei — Beatificazione di Giovanni Paolo II (14/1/2011)",
+    "EWTN News / CNA — Sister Marie Simon-Pierre speaks of miraculous cure at press conference (30/3/2007)",
+    "Catholic Review / CNS — French nun says life has changed since healing",
+    "NBC News / AP — A healing worthy of a saint (2007)",
+    "National Catholic Reporter — 'I was cured during the night between the second and third of June' (1/5/2011)",
+    "Avvenire — Suor Marie: ecco come sono guarita (29/4/2011)",
+    "The Divine Mercy (Marian Fathers) — My Miraculous Cure, testemunho da Irmã Marie Simon-Pierre"
+  ],
+  "fontes_links": [
+    "https://www.ewtn.com/catholicism/library/note-on-the-beatification-of-john-paul-ii-29539",
+    "https://www.archivioradiovaticana.va/storico/2011/01/14/pope_john_paul_ii_to_be_beatified_may_1,_2011/en1-454164",
+    "https://www.asianews.it/news-en/Beatification-of-John-Paul-II-on-May-1st-20506.html",
+    "https://opusdei.org/it/article/beatificazione-di-giovanni-paolo-ii/",
+    "https://www.ewtnnews.com/world/europe/sister-marie-simon-pierre-speaks-of-miraculous-cure-at-press-conference",
+    "https://archbalt.org/french-nun-says-life-has-changed-since-healing",
+    "https://www.nbcnews.com/news/amp/wbna17884538",
+    "https://www.ncronline.org/blogs/ncr-today/i-was-cured-during-night-between-second-and-third-june",
+    "https://www.avvenire.it/chiesa/chiesa-italiana/suor-marie-ecco-come-sono-guarita_7458",
+    "https://www.thedivinemercy.org/news/4917"
+  ],
+  "videos": []
+}
