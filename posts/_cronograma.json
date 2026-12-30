@@ -1,15 +1,6 @@
 {
-  "gerado_em": "2026-12-29",
+  "gerado_em": "2026-12-30",
   "dias": [
-    {
-      "data": "2026-12-29",
-      "dia_semana": "ter",
-      "tipo": "santo",
-      "feed": "São Tomás Becket, bispo e mártir",
-      "id_milagre": null,
-      "santo_story": "São Tomás Becket, bispo e mártir",
-      "tambem_hoje": []
-    },
     {
       "data": "2026-12-30",
       "dia_semana": "qua",
@@ -41,8 +32,8 @@
       "data": "2027-01-02",
       "dia_semana": "sáb",
       "tipo": "milagre",
-      "feed": "Irmã Marie Simon-Pierre: Parkinson e a beatificação de João Paulo II",
-      "id_milagre": "jp2_simon_pierre",
+      "feed": "Monica Besra e a beatificação de Madre Teresa",
+      "id_milagre": "madre_teresa_besra",
       "santo_story": "São Basílio Magno e São Gregório Nazianzeno",
       "tambem_hoje": []
     },
@@ -59,8 +50,8 @@
       "data": "2027-01-04",
       "dia_semana": "seg",
       "tipo": "milagre",
-      "feed": "Monica Besra e a beatificação de Madre Teresa",
-      "id_milagre": "madre_teresa_besra",
+      "feed": "Valeria Valverde e a canonização de Carlo Acutis",
+      "id_milagre": "acutis_valeria",
       "santo_story": "Santa Isabel Ana Seton",
       "tambem_hoje": []
     },
@@ -185,8 +176,8 @@
       "data": "2027-01-18",
       "dia_semana": "seg",
       "tipo": "milagre",
-      "feed": "Valeria Valverde e a canonização de Carlo Acutis",
-      "id_milagre": "acutis_valeria",
+      "feed": "José Ignacio Ureta: o bebê chileno e o Beato Álvaro del Portillo",
+      "id_milagre": "portillo_ureta",
       "santo_story": "Santa Margarida da Hungria",
       "tambem_hoje": []
     },
@@ -269,6 +260,15 @@
       "feed": "Santa Ângela Merici",
       "id_milagre": null,
       "santo_story": "Santa Ângela Merici",
+      "tambem_hoje": []
+    },
+    {
+      "data": "2027-01-28",
+      "dia_semana": "qui",
+      "tipo": "milagre",
+      "feed": "Candela Giarda e a beatificação de João Paulo I",
+      "id_milagre": "jp1_candela",
+      "santo_story": "São Tomás de Aquino",
       "tambem_hoje": []
     }
   ]
