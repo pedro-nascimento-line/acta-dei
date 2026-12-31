@@ -1,0 +1,58 @@
+{
+  "tipo": "santo",
+  "titulo": "São Silvestre I, o papa do tempo de Niceia",
+  "subtitulo": "Roma, Itália · 314-335",
+  "status": null,
+  "imagem": "imagem.jpg",
+  "imagem_wikipedia": "en:Pope Sylvester I",
+  "imagem_busca": [
+    "Pope Sylvester I",
+    "Sylvester I Constantine fresco Santi Quattro Coronati",
+    "Saint Sylvester pope painting"
+  ],
+  "reel": [
+    {
+      "kicker": "ROMA, 314",
+      "texto": "Em trezentos e catorze, um ano depois do Edito de Milão, o padre romano Silvestre foi eleito bispo de Roma.",
+      "imagem": "Pope Sylvester I"
+    },
+    {
+      "texto": "No seu pontificado, o imperador Constantino mandou erguer as basílicas de Latrão e de São Pedro, no Vaticano.",
+      "imagem": "Archbasilica of Saint John Lateran"
+    },
+    {
+      "texto": "Em trezentos e vinte e cinco, não foi ao Concílio de Niceia. Enviou dois presbíteros romanos.",
+      "imagem": "First Council of Nicaea"
+    },
+    {
+      "texto": "Morreu em trinta e um de dezembro de trezentos e trinta e cinco. Foi venerado como santo sem ter sido mártir.",
+      "imagem": "San Silvestro in Capite"
+    }
+  ],
+  "imagens_reel": {
+    "artigos": [
+      "en:Pope Sylvester I",
+      "en:Archbasilica of Saint John Lateran",
+      "en:First Council of Nicaea",
+      "en:San Silvestro in Capite"
+    ],
+    "categorias": [
+      "Pope Sylvester I",
+      "Archbasilica of St. John Lateran",
+      "First Council of Nicaea",
+      "San Silvestro in Capite (Rome)"
+    ],
+    "termos": [
+      "Pope Sylvester I",
+      "Sylvester Constantine fresco",
+      "San Silvestro in Capite"
+    ],
+    "citacao": "Pope Sylvester I"
+  },
+  "stories": {
+    "noite": {
+      "citacao": "O Papa Silvestre confiou na figura […] do Bispo Ósio de Córdova e enviou dois presbíteros romanos.",
+      "autor": "PAPA LEÃO XIV, CARTA APOSTÓLICA IN UNITATE FIDEI, 2025"
+    }
+  }
+}
