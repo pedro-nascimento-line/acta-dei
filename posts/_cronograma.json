@@ -1,15 +1,6 @@
 {
-  "gerado_em": "2026-12-31",
+  "gerado_em": "2027-01-01",
   "dias": [
-    {
-      "data": "2026-12-31",
-      "dia_semana": "qui",
-      "tipo": "santo",
-      "feed": "São Silvestre I, papa",
-      "id_milagre": null,
-      "santo_story": "São Silvestre I, papa",
-      "tambem_hoje": []
-    },
     {
       "data": "2027-01-01",
       "dia_semana": "sex",
@@ -269,6 +260,15 @@
       "feed": "São Gildas",
       "id_milagre": null,
       "santo_story": "São Gildas",
+      "tambem_hoje": []
+    },
+    {
+      "data": "2027-01-30",
+      "dia_semana": "sáb",
+      "tipo": "milagre",
+      "feed": "Candela Giarda e a beatificação de João Paulo I",
+      "id_milagre": "jp1_candela",
+      "santo_story": "Santa Jacinta Marescotti",
       "tambem_hoje": []
     }
   ]
