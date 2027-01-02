@@ -7,25 +7,65 @@
   "imagem": "imagem.jpg",
   "imagem_commons": "File:Mother Teresa 1.jpg",
   "imagem_wikipedia": "en:Mother Teresa",
-  "imagem_busca": ["Mother Teresa", "Saint Teresa of Calcutta", "Mother House Kolkata"],
+  "imagem_busca": [
+    "Mother Teresa",
+    "Saint Teresa of Calcutta",
+    "Mother House Kolkata"
+  ],
   "reel": [
-    {"kicker": "BENGALA OCIDENTAL, 1998", "texto": "Um tumor no abdômen não a deixava dormir. Na noite do aniversário da morte de Madre Teresa, ele desapareceu.", "imagem": "Mother Teresa"},
-    {"texto": "Monica Besra era cuidada pelas Missionárias da Caridade. As irmãs puseram sobre ela uma medalha e rezaram.", "imagem": "Mother House Kolkata"},
-    {"texto": "A Arquidiocese de Calcutá ouviu testemunhas. Em Roma, os médicos consultores julgaram a cura inexplicável.", "imagem": "Tomb of Mother Teresa"},
-    {"texto": "João Paulo II aprovou o milagre em dezembro de dois mil e dois e beatificou Madre Teresa em outubro de dois mil e três.", "imagem": "Saint Peter's Square"}
+    {
+      "kicker": "BENGALA OCIDENTAL, 1998",
+      "texto": "Um tumor no abdômen não a deixava dormir. Na noite do aniversário da morte de Madre Teresa, ele desapareceu.",
+      "imagem": "Mother Teresa"
+    },
+    {
+      "texto": "Monica Besra era cuidada pelas Missionárias da Caridade. As irmãs puseram sobre ela uma medalha e rezaram.",
+      "imagem": "Mother House Kolkata"
+    },
+    {
+      "texto": "A Arquidiocese de Calcutá ouviu testemunhas. Em Roma, os médicos consultores julgaram a cura inexplicável.",
+      "imagem": "Tomb of Mother Teresa"
+    },
+    {
+      "texto": "João Paulo II aprovou o milagre em dezembro de dois mil e dois e beatificou Madre Teresa em outubro de dois mil e três.",
+      "imagem": "Saint Peter's Square"
+    }
   ],
   "imagens_reel": {
-    "artigos": ["en:Mother Teresa", "en:Missionaries of Charity", "en:Saint Peter's Square"],
-    "categorias": ["Mother Teresa", "Missionaries of Charity"],
-    "termos": ["Mother House Kolkata", "Tomb of Mother Teresa", "Saint Peter's Square"],
-    "arquivos": ["File:Mother Teresa 1.jpg", "File:Nirmal Hriday facade.jpg"],
+    "artigos": [
+      "en:Mother Teresa",
+      "en:Missionaries of Charity",
+      "en:Saint Peter's Square"
+    ],
+    "categorias": [
+      "Mother Teresa",
+      "Missionaries of Charity"
+    ],
+    "termos": [
+      "Mother House Kolkata",
+      "Tomb of Mother Teresa",
+      "Saint Peter's Square"
+    ],
+    "arquivos": [
+      "File:Mother Teresa 1.jpg",
+      "File:Nirmal Hriday facade.jpg"
+    ],
     "citacao": "Mother Teresa"
   },
   "stories": {
-    "noite": {"citacao": "Madre Teresa, ícone do Bom Samaritano, ia a toda parte para servir Cristo nos mais pobres dos pobres.", "autor": "SÃO JOÃO PAULO II · HOMILIA DA BEATIFICAÇÃO, 19/10/2003"}
+    "noite": {
+      "citacao": "Madre Teresa, ícone do Bom Samaritano, ia a toda parte para servir Cristo nos mais pobres dos pobres.",
+      "autor": "SÃO JOÃO PAULO II · HOMILIA DA BEATIFICAÇÃO, 19/10/2003"
+    }
   },
-  "coordenadas": [22.545, 88.361],
-  "visitar": {"lugar": "Casa Mãe das Missionárias da Caridade, túmulo de Santa Teresa de Calcutá", "cidade": "Calcutá, Bengala Ocidental, Índia"},
+  "coordenadas": [
+    22.545,
+    88.361
+  ],
+  "visitar": {
+    "lugar": "Casa Mãe das Missionárias da Caridade, túmulo de Santa Teresa de Calcutá",
+    "cidade": "Calcutá, Bengala Ocidental, Índia"
+  },
   "relato_completo": [
     "Monica Besra, do distrito de Dinajpur Sul, em Bengala Ocidental, no leste da Índia, sofria com um tumor no abdômen. A dor não a deixava dormir. O tratamento não trazia melhora, e ela passou aos cuidados das Missionárias da Caridade, a congregação fundada por Madre Teresa.",
     "Na noite de 4 para 5 de setembro de 1998, primeiro aniversário da morte de Madre Teresa, as irmãs rezaram com ela e colocaram sobre o abdômen uma medalha que havia tocado o corpo da fundadora. Monica adormeceu. Segundo o relato dela e das irmãs, ao acordar o abdômen estava plano e a dor tinha passado. Os exames seguintes não encontraram o tumor.",
@@ -53,5 +93,6 @@
     "https://time.com/4154838/mother-teresa-first-miracle/",
     "https://www.business-standard.com/article/pti-stories/monica-besra-to-pray-at-her-home-on-mother-s-sainthood-day-116090200945_1.html"
   ],
-  "videos": []
+  "videos": [],
+  "imagem_credito": "Kingkongphoto &amp; www.celebrity-photos.com from Laurel Mar… · Wikimedia Commons · CC BY-SA 2.0"
 }
