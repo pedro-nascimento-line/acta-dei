@@ -1,0 +1,57 @@
+{
+  "tipo": "milagre",
+  "titulo": "Monica Besra: o primeiro milagre de Madre Teresa",
+  "subtitulo": "Bengala Ocidental, Índia · 5 de setembro de 1998",
+  "status": "reconhecido",
+  "id_milagre": "madre_teresa_besra",
+  "imagem": "imagem.jpg",
+  "imagem_commons": "File:Mother Teresa 1.jpg",
+  "imagem_wikipedia": "en:Mother Teresa",
+  "imagem_busca": ["Mother Teresa", "Saint Teresa of Calcutta", "Mother House Kolkata"],
+  "reel": [
+    {"kicker": "BENGALA OCIDENTAL, 1998", "texto": "Um tumor no abdômen não a deixava dormir. Na noite do aniversário da morte de Madre Teresa, ele desapareceu.", "imagem": "Mother Teresa"},
+    {"texto": "Monica Besra era cuidada pelas Missionárias da Caridade. As irmãs puseram sobre ela uma medalha e rezaram.", "imagem": "Mother House Kolkata"},
+    {"texto": "A Arquidiocese de Calcutá ouviu testemunhas. Em Roma, os médicos consultores julgaram a cura inexplicável.", "imagem": "Tomb of Mother Teresa"},
+    {"texto": "João Paulo II aprovou o milagre em dezembro de dois mil e dois e beatificou Madre Teresa em outubro de dois mil e três.", "imagem": "Saint Peter's Square"}
+  ],
+  "imagens_reel": {
+    "artigos": ["en:Mother Teresa", "en:Missionaries of Charity", "en:Saint Peter's Square"],
+    "categorias": ["Mother Teresa", "Missionaries of Charity"],
+    "termos": ["Mother House Kolkata", "Tomb of Mother Teresa", "Saint Peter's Square"],
+    "arquivos": ["File:Mother Teresa 1.jpg", "File:Nirmal Hriday facade.jpg"],
+    "citacao": "Mother Teresa"
+  },
+  "stories": {
+    "noite": {"citacao": "Madre Teresa, ícone do Bom Samaritano, ia a toda parte para servir Cristo nos mais pobres dos pobres.", "autor": "SÃO JOÃO PAULO II · HOMILIA DA BEATIFICAÇÃO, 19/10/2003"}
+  },
+  "coordenadas": [22.545, 88.361],
+  "visitar": {"lugar": "Casa Mãe das Missionárias da Caridade, túmulo de Santa Teresa de Calcutá", "cidade": "Calcutá, Bengala Ocidental, Índia"},
+  "relato_completo": [
+    "Monica Besra, do distrito de Dinajpur Sul, em Bengala Ocidental, no leste da Índia, sofria com um tumor no abdômen. A dor não a deixava dormir. O tratamento não trazia melhora, e ela passou aos cuidados das Missionárias da Caridade, a congregação fundada por Madre Teresa.",
+    "Na noite de 4 para 5 de setembro de 1998, primeiro aniversário da morte de Madre Teresa, as irmãs rezaram com ela e colocaram sobre o abdômen uma medalha que havia tocado o corpo da fundadora. Monica adormeceu. Segundo o relato dela e das irmãs, ao acordar o abdômen estava plano e a dor tinha passado. Os exames seguintes não encontraram o tumor.",
+    "A causa de beatificação de Madre Teresa foi aberta na Arquidiocese de Calcutá em 1999, e a cura foi examinada no processo diocesano, com o testemunho das irmãs. O postulador, padre Brian Kolodiejchuk, explicou que peritos médicos são chamados para dizer se uma cura pode ser explicada pela ciência.",
+    "Em Roma, a junta de médicos consultores da Congregação para as Causas dos Santos concluiu que a cura não tinha explicação médica. Em 20 de dezembro de 2002, São João Paulo II aprovou os decretos sobre as virtudes heroicas e sobre o milagre. O marido de Monica e alguns médicos que a trataram atribuíram publicamente a melhora ao tratamento; a decisão da Santa Sé se apoiou no parecer da junta médica.",
+    "Madre Teresa foi beatificada por São João Paulo II em 19 de outubro de 2003, Dia Mundial das Missões, em Roma. Monica Besra viajou a Roma para a cerimônia. Um segundo milagre, a cura do engenheiro Marcílio Haddad Andrino em Santos, levou à canonização em 4 de setembro de 2016."
+  ],
+  "fontes": [
+    "Santa Sé — Biografia de Madre Teresa de Calcutá (beatificação, 19/10/2003)",
+    "Santa Sé — Homilia de São João Paulo II na beatificação (19/10/2003)",
+    "National Catholic Register — Miracle Clears Way to Mother Teresa's Beatification (2003)",
+    "National Catholic Register — Archdiocese Studies Miracle Ascribed to Mother Teresa (1999)",
+    "National Catholic Register — The Miracles That Made Mother Teresa (2016)",
+    "Agência Fides — India: woman cured by Mother Teresa's intercession will attend beatification (30/9/2003)",
+    "TIME — This Was Mother Teresa's First Miracle (2015)",
+    "Business Standard / PTI — Monica Besra to pray at her home on Mother's sainthood day (2/9/2016)"
+  ],
+  "fontes_links": [
+    "https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20031019_madre-teresa_en.html",
+    "https://www.vatican.va/content/john-paul-ii/en/homilies/2003/documents/hf_jp-ii_hom_20031019_mother-theresa.html",
+    "https://www.ncregister.com/news/miracle-clears-way-to-mother-teresas-beatification",
+    "https://www.ncregister.com/news/archdiocese-studies-miracle-ascribed-to-mother-teresa",
+    "https://www.ncregister.com/news/the-miracles-that-made-mother-teresa",
+    "https://fides.org/en/news/805-ASIA_INDIA_WOMAN_CURED_OF_CANCER_BY_MOTHER_TERESA_S_INTERCESSION_WILL_ATTEND_BEATIFICATION_IN_ROME",
+    "https://time.com/4154838/mother-teresa-first-miracle/",
+    "https://www.business-standard.com/article/pti-stories/monica-besra-to-pray-at-her-home-on-mother-s-sainthood-day-116090200945_1.html"
+  ],
+  "videos": []
+}
